@@ -291,23 +291,23 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
     if not legs:
         return round_data
 
-    # Välj en mål-faktorisering av target_rows (t.ex. 320 = 4*1*2*4*1*5*2)
     rank_order = {"A": 0, "B": 1, "C": 2}
-    caps = []
-    for leg in legs:
-        available = [h for h in leg.get("horses", []) if not h.get("scratch")]
-        caps.append(len(available))
+    caps = [sum(1 for h in leg.get("horses", []) if not h.get("scratch")) for leg in legs]
+    n_legs = len(legs)
+    ideal_k = target_rows ** (1.0 / n_legs)
 
-    # Gredigt + rekursivt försök att hitta exakt produkt == target_rows
     def find_counts(idx: int, remaining: int) -> list[int] | None:
-        if idx == len(legs):
+        if idx == n_legs:
             return [] if remaining == 1 else None
         max_k = min(caps[idx], remaining)
-        for k in range(max_k, 0, -1):
-            if remaining % k == 0:
-                rest = find_counts(idx + 1, remaining // k)
-                if rest is not None:
-                    return [k] + rest
+        # Prioritera balanserade värden nära geometriska medelvärdet (t.ex. 2–4 per lopp)
+        # och undvik onödiga spikar/maxgarderingar
+        candidates = [k for k in range(1, max_k + 1) if remaining % k == 0]
+        candidates.sort(key=lambda k: (abs(k - ideal_k), 1 if k == 1 else 0, -k))
+        for k in candidates:
+            rest = find_counts(idx + 1, remaining // k)
+            if rest is not None:
+                return [k] + rest
         return None
 
     counts = find_counts(0, target_rows)
