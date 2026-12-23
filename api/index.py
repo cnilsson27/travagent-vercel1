@@ -493,7 +493,7 @@ class handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = urllib.parse.urlparse(self.path).path
 
-        if path == "/api/cron":
+        if path in ("/api/cron", "/cron"):
             cron_secret = os.getenv("CRON_SECRET")
             if cron_secret and self.headers.get("Authorization", "") != f"Bearer {cron_secret}":
                 self._send_json(401, {"error": "Unauthorized"})
@@ -519,13 +519,13 @@ class handler(BaseHTTPRequestHandler):
             self._send_json(401, {"error": "Unauthorized"})
             return
 
-        if path == "/api/run-agent":
+        if path in ("/api/run-agent", "/api/index", "/run-agent"):
             result = execute_pipeline()
             code = 200 if result.get("status") == "ok" else 422
             self._send_json(code, result)
             return
 
-        if path == "/api/save-coupon":
+        if path in ("/api/save-coupon", "/save-coupon"):
             length = int(self.headers.get("Content-Length", "0"))
             raw = self.rfile.read(length) if length > 0 else b"{}"
             try:
