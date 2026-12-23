@@ -21,7 +21,7 @@
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "ATG racinginfo (V75_2026-12-23_12_5) + form/skor/odds/streck-analys. | Strategi: Spik på starka favoriter, gardera de öppna loppen intelligent för rätt värde.",
+      "note": "ATG racinginfo (V75_2026-12-23_12_5) + form/skor/odds/streck-analys. | Strategi: Två starka spikar ger utrymme för breda garderingar i svåra lopp.",
       "legs": [
         {
           "leg": 1,
@@ -82,13 +82,12 @@
               "name": "Monnier Mearas",
               "driver": "Magnus A Djuse",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 24.5,
               "shoes": "F:S/B:S",
-              "form": "aM 1.12,6",
-              "note": "Mest spelad och stark favorit"
+              "form": "aM 1.12,6"
             },
             {
               "nr": 6,
@@ -259,13 +258,12 @@
               "name": "Kalida",
               "driver": "Jorma Kontio",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 30.1,
               "shoes": "F:S*/B:S",
-              "form": "M 1.27,3",
-              "note": "Högst spelprocent och bra form"
+              "form": "M 1.27,3"
             },
             {
               "nr": 8,
@@ -501,8 +499,7 @@
               "odds": null,
               "share_pct": 52.9,
               "shoes": "F:S/B:S",
-              "form": "L 1.13,3",
-              "note": "Omgångens största streckfavorit"
+              "form": "L 1.13,3"
             },
             {
               "nr": 12,
@@ -666,8 +663,7 @@
               "odds": null,
               "share_pct": 64.3,
               "shoes": "F:S/B:S",
-              "form": "aK 1.10,4",
-              "note": "Klassens dominant på strecken"
+              "form": "aK 1.10,4"
             }
           ]
         },
@@ -766,13 +762,12 @@
               "name": "Haderian",
               "driver": "Jimmy Jonsson",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 24.6,
               "shoes": "F:S/B:S",
-              "form": "M 1.28,6",
-              "note": "Spetsfavorit och mest betrodd"
+              "form": "M 1.28,6"
             },
             {
               "nr": 9,
@@ -1201,7 +1196,7 @@
           ]
         }
       ],
-      "optimizer_strategy": "Spik på starka favoriter, gardera de öppna loppen intelligent för rätt värde."
+      "optimizer_strategy": "Två starka spikar ger utrymme för breda garderingar i svåra lopp."
     },
     {
       "id": "v64-V64_2026-12-24_54_1",
@@ -1212,7 +1207,7 @@
       "row_price": 1.0,
       "target_budget": 192.0,
       "recommended_rows": 192,
-      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys. | Strategi: Spik på Le Mans och Daniella Gardenia, gardera övriga lopp smart.",
+      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys.",
       "legs": [
         {
           "leg": 1,
@@ -1484,7 +1479,7 @@
               "nr": 8,
               "name": "Last Night",
               "driver": "Kasper Foget",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -1660,7 +1655,7 @@
               "nr": 13,
               "name": "Enforalle P",
               "driver": "Nicklas Korfitsen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1704,7 +1699,7 @@
               "nr": 3,
               "name": "Maddie S",
               "driver": "Knud Mønster",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1808,7 +1803,7 @@
               "nr": 2,
               "name": "Ique",
               "driver": "Patrick Larsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1880,7 +1875,7 @@
               "nr": 8,
               "name": "Juan",
               "driver": "Jeppe Juel",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -1984,7 +1979,7 @@
               "nr": 6,
               "name": "Gogo Gucci",
               "driver": "Casper M. Nielsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -2020,7 +2015,7 @@
               "nr": 9,
               "name": "Hendrix",
               "driver": "Morten Friis",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -2042,15 +2037,14 @@
             }
           ]
         }
-      ],
-      "optimizer_strategy": "Spik på Le Mans och Daniella Gardenia, gardera övriga lopp smart."
+      ]
     }
   ],
-  "updated_at": "2026-12-23T20:50:19.872659+00:00",
-  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "updated_at": "2026-12-23T20:52:02.866372+00:00",
+  "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
   "optimizer_modes": {
     "v75-V75_2026-12-23_12_5": "optimizer_ok:4x4x1x1x4x5x1",
-    "v64-V64_2026-12-24_54_1": "optimizer_ok:2x3x1x1x4x8"
+    "v64-V64_2026-12-24_54_1": "optimizer_fallback_prod_96"
   },
   "atg_rounds_fetched": 2,
   "source_health": {
