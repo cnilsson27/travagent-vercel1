@@ -3,116 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TravAgent – V75 &amp; V64 Radbyggare</title>
+  <title>TravAgent – Skarp V75 &amp; V64</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --ok: #22c55e;
-      --warn: #f59e0b;
-      --bad: #ef4444;
+      --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc;
+      --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --warn: #f59e0b; --bad: #ef4444;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
-    header {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      gap: 12px; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 16px;
-    }
-    h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 0.88rem; }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
-    button {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 13px; border-radius: 8px; cursor: pointer; font-weight: 600;
-    }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 24px 16px 56px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .sub { color: var(--muted); font-size: 0.86rem; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 10px; border-radius: 8px; width: 170px; }
+    button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-weight: 600; }
     button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
     button.primary { background: var(--ok); color: #052e16; border-color: var(--ok); }
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
-    .summary {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px; margin-bottom: 18px;
-    }
-    .stat {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
-    }
-    .stat .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; }
-    .stat .value { font-size: 1.32rem; font-weight: 700; margin-top: 4px; }
-    .ok { color: var(--ok); }
-    .warn { color: var(--warn); }
-    .bad { color: var(--bad); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .stat .label { color: var(--muted); font-size: 0.76rem; text-transform: uppercase; }
+    .stat .value { font-size: 1.28rem; font-weight: 700; margin-top: 4px; }
+    .ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
-    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
     .card h3 { margin: 0 0 10px; font-size: 1rem; color: var(--accent); display: flex; justify-content: space-between; }
-    .horse {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding: 7px 9px; border-radius: 8px; margin-bottom: 6px;
-      background: rgba(15, 23, 42, 0.55); border: 1px solid transparent; cursor: pointer;
-    }
-    .horse.selected { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); }
+    .horse { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 9px; border-radius: 8px; margin-bottom: 6px; background: rgba(15,23,42,0.55); border: 1px solid transparent; cursor: pointer; }
+    .horse.selected { border-color: var(--ok); background: rgba(34,197,94,0.12); }
     .horse.scratched { opacity: 0.45; text-decoration: line-through; border-color: var(--bad); }
-    .meta { display: flex; gap: 6px; align-items: center; }
-    .badge {
-      font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 99px;
-      background: var(--border); color: var(--text);
-    }
-    .stryk-btn {
-      font-size: 0.7rem; padding: 2px 7px; border-radius: 6px; background: transparent;
-      border: 1px solid var(--border); color: var(--muted);
-    }
-    .log {
-      margin-top: 18px; background: var(--card); border: 1px solid var(--border);
-      border-radius: 12px; padding: 12px 14px; font-size: 0.86rem; color: var(--muted);
-      white-space: pre-wrap;
-    }
-    .note { color: var(--muted); font-size: 0.88rem; margin: 8px 0 14px; }
+    .badge { font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: var(--border); }
+    .stryk-btn { font-size: 0.7rem; padding: 2px 7px; border-radius: 6px; background: transparent; border: 1px solid var(--border); color: var(--muted); }
+    .log { margin-top: 18px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; font-size: 0.84rem; color: var(--muted); white-space: pre-wrap; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div>
-        <h1>TravAgent – V75 &amp; V64 Radbyggare</h1>
+        <h1>TravAgent – Skarp V75 &amp; V64</h1>
         <div class="sub" id="statusLine">Laddar...</div>
       </div>
       <div class="toolbar">
-        <button class="primary" id="runAgentBtn" onclick="runAgent()">Kör Agent &amp; Källor</button>
+        <input type="password" id="secretInput" placeholder="AGENT_SECRET (valfri)" />
+        <button class="primary" id="runAgentBtn" onclick="runAgent()">Kör Agent &amp; ATG</button>
         <button onclick="balanceTo192()">Anpassa till 192 kr</button>
+        <button onclick="saveCoupon()">Spara kupong till GitHub</button>
         <button onclick="exportJson()">Exportera JSON</button>
       </div>
     </header>
 
     <div class="tabs" id="tabs"></div>
-
     <div class="summary">
       <div class="stat"><div class="label">Omgång</div><div class="value" id="roundName">–</div></div>
       <div class="stat"><div class="label">Antal rader</div><div class="value" id="rowCount">0</div></div>
       <div class="stat"><div class="label">Radpris</div><div class="value" id="rowPrice">–</div></div>
-      <div class="stat"><div class="label">Total kostnad (mål 192 kr)</div><div class="value" id="totalCost">0,00 kr</div></div>
+      <div class="stat"><div class="label">Total kostnad</div><div class="value" id="totalCost">0,00 kr</div></div>
     </div>
-
-    <div class="note" id="roundNote"></div>
+    <div class="sub" id="roundNote" style="margin-bottom:12px;"></div>
     <div class="grid" id="legs"></div>
-
-    <div class="log" id="agentLog">Redo. Klicka på en häst för att markera/avmarkera, eller "Stryk" vid sen strykning.</div>
+    <div class="log" id="agentLog">Redo.</div>
   </div>
 
   <script>
-    const FALLBACK_DATA = {"updated_at": "2026-12-23T18:12:00+01:00", "storage_mode": "static_fallback_or_github_api", "sources": ["ATG (atg.se)", "SverigeTravet (sverigetravet.se)", "Farsans Trav (farsanstrav.se)", "Nästagångare (nastagangare.se)"], "rounds": [{"id": "v75-bollnas-2026-12-23", "game": "V75", "track": "Bollnäs", "date": "2026-12-23", "start_time": "20:00", "row_price": 0.6, "target_budget": 192.0, "recommended_rows": 320, "note": "Radpris 0,60 kr. 4×1×2×4×1×5×2 = 320 rader × 0,60 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V75-1 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Diamond Jackie", "driver": "M. E. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Monnier Mearas", "driver": "M. A. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 7, "name": "Global Good Girl", "driver": "Ö. Kihlström", "pick": true, "rank": "B", "scratch": false}, {"nr": 12, "name": "Danceinthedark F.", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 2, "title": "V75-2 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (slutlig streckprocent)", "driver": "Ej fastställd", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 3, "title": "V75-3 · 3 140 m Volt", "horses": [{"nr": 2, "name": "Frida S.H.", "driver": "Ö. Kihlström", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Light the Lamp", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 4, "title": "V75-4 · 2 140 m Auto", "horses": [{"nr": 3, "name": "Esposito", "driver": "M. E. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Ajlexes Hans", "driver": "T. Pettersson", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Santos de Castella", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Currency Artist", "driver": "R. N. Skoglund", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 5, "title": "V75-5 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (favorit/spetshäst)", "driver": "Ej fastställd", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 6, "title": "V75-6 · 2 140 m Volt", "horses": [{"nr": 3, "name": "Rienzi Boko", "driver": "M. A. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 6, "name": "Rocket", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Pacefull", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Valeria Vici", "driver": "J. Kontio", "pick": true, "rank": "C", "scratch": false}, {"nr": 13, "name": "Gipsy Moth", "driver": "Ö. Kihlström", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 7, "title": "V75-7 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Briskeby Pilen", "driver": "Ö. Kihlström", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Guli Hektor", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}]}]}, {"id": "v64-arhus-2026-12-24", "game": "V64", "track": "Århus", "date": "2026-12-24", "start_time": "11:00", "row_price": 1.0, "target_budget": 192.0, "recommended_rows": 192, "note": "Radpris 1,00 kr. 2×2×4×3×2×2 = 192 rader × 1,00 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V64-1 · 2 000 m Volt", "horses": [{"nr": 1, "name": "Modern Dust", "driver": "Odds ~7,02", "pick": true, "rank": "A", "scratch": false}, {"nr": 3, "name": "Global Heavenly", "driver": "Odds ~5,00", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 2, "title": "V64-2 · Gardering 2 hästar", "horses": [{"nr": 1, "name": "A-häst 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 4, "name": "B-häst 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 3, "title": "V64-3 · Gardering 4 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Skräll", "driver": "Se startlista", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 4, "title": "V64-4 · Gardering 3 hästar", "horses": [{"nr": 1, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 3, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 6, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 5, "title": "V64-5 · Gardering 2 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 8, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 6, "title": "V64-6 · Gardering 2 hästar", "horses": [{"nr": 4, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}]}]};
+    const FALLBACK_DATA = {"updated_at": "2026-12-23T19:26:00+01:00", "data_status": "seed_awaiting_live_sync", "storage_mode": "static_seed", "sources": ["ATG API (atg.se/services/racing/v1)", "ATG (atg.se/spel)", "SverigeTravet (sverigetravet.se)", "Svensk Travsport (travsport.se)", "Travronden (travronden.se)", "Farsans Trav (farsanstrav.se)", "Nästagångare (nastagangare.se)", "Trav365 (aftonbladet.se/sportbladet/trav365)", "Expressen Trav (expressen.se/sport/trav/)"], "rounds": [{"id": "v75-seed", "game": "V75", "track": "Väntar på ATG-synk", "date": "2026-12-23", "start_time": "20:00", "row_price": 0.6, "target_budget": 192.0, "recommended_rows": 320, "note": "Startmall (0,60 kr/rad, 320 rader = 192,00 kr). Kör Agent & Källor för att hämta skarp startlista.", "legs": [{"leg": 1, "title": "Avdelning 1", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 2, "title": "Avdelning 2", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 3, "title": "Avdelning 3", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 4, "title": "Avdelning 4", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 5, "title": "Avdelning 5", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 6, "title": "Avdelning 6", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": true, "rank": "C", "scratch": false}, {"nr": 5, "name": "Häst 5", "driver": "Kusk", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 7, "title": "Avdelning 7", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": true, "rank": "B", "scratch": false}]}]}]};
     let APP_DATA = structuredClone(FALLBACK_DATA);
     let activeIndex = 0;
+
+    function authHeaders() {
+      const s = document.getElementById('secretInput').value.trim();
+      const h = { 'Content-Type': 'application/json' };
+      if (s) h['X-Agent-Secret'] = s;
+      return h;
+    }
 
     async function init() {
       try {
@@ -120,32 +83,32 @@
         if (!res.ok) throw new Error('HTTP ' + res.status);
         APP_DATA = await res.json();
         document.getElementById('statusLine').textContent =
-          `Live via /api/travdata · Läge: ${APP_DATA.storage_mode || 'standard'} · Uppdaterad: ${APP_DATA.updated_at || 'okänd'}`;
+          `Status: ${APP_DATA.data_status || 'ok'} · Läge: ${APP_DATA.storage_mode || 'standard'} · Agent: ${APP_DATA.agent_mode || 'ej körd'} · Uppdaterad: ${APP_DATA.updated_at || ''}`;
       } catch (e) {
         APP_DATA = structuredClone(FALLBACK_DATA);
-        document.getElementById('statusLine').textContent = 'Visar lokal fallback-data';
+        document.getElementById('statusLine').textContent = 'Fallback-läge (kunde inte nå /api/travdata)';
       }
       render();
     }
 
-    function activeLegsCount(leg) {
+    function activeCount(leg) {
       return leg.horses.filter(h => h.pick && !h.scratch).length;
     }
 
     function render() {
       const tabs = document.getElementById('tabs');
       tabs.innerHTML = '';
-      APP_DATA.rounds.forEach((r, i) => {
+      (APP_DATA.rounds || []).forEach((r, i) => {
         const b = document.createElement('button');
         b.textContent = `${r.game} ${r.track} (${r.date})`;
         b.className = i === activeIndex ? 'active' : '';
         b.onclick = () => { activeIndex = i; render(); };
         tabs.appendChild(b);
       });
-
       const round = APP_DATA.rounds[activeIndex];
+      if (!round) return;
       document.getElementById('roundName').textContent = `${round.game} ${round.track}`;
-      document.getElementById('rowPrice').textContent = round.row_price.toFixed(2).replace('.', ',') + ' kr';
+      document.getElementById('rowPrice').textContent = Number(round.row_price).toFixed(2).replace('.', ',') + ' kr';
       document.getElementById('roundNote').textContent = round.note || '';
 
       const legsEl = document.getElementById('legs');
@@ -153,40 +116,18 @@
       round.legs.forEach((leg) => {
         const card = document.createElement('div');
         card.className = 'card';
-        const h3 = document.createElement('h3');
-        h3.innerHTML = `<span>${leg.title}</span><span class="badge">${activeLegsCount(leg)} valda</span>`;
-        card.appendChild(h3);
-
+        card.innerHTML = `<h3><span>${leg.title}</span><span class="badge">${activeCount(leg)} valda</span></h3>`;
         leg.horses.forEach((h) => {
           const row = document.createElement('div');
-          const cls = ['horse'];
-          if (h.scratch) cls.push('scratched');
-          else if (h.pick) cls.push('selected');
-          row.className = cls.join(' ');
-          row.onclick = () => {
-            if (h.scratch) return;
-            h.pick = !h.pick;
-            render();
-          };
-
+          row.className = 'horse' + (h.scratch ? ' scratched' : (h.pick ? ' selected' : ''));
+          row.onclick = () => { if (!h.scratch) { h.pick = !h.pick; render(); } };
           const btn = document.createElement('button');
           btn.className = 'stryk-btn';
           btn.textContent = h.scratch ? 'Återställ' : 'Stryk';
-          btn.onclick = (ev) => {
-            ev.stopPropagation();
-            h.scratch = !h.scratch;
-            if (h.scratch) h.pick = false;
-            render();
-          };
-
-          row.innerHTML = `
-            <div>
-              <strong>${h.nr}</strong> ${h.name}
-              <div class="sub">${h.driver || ''}</div>
-            </div>
-          `;
+          btn.onclick = (ev) => { ev.stopPropagation(); h.scratch = !h.scratch; if (h.scratch) h.pick = false; render(); };
+          row.innerHTML = `<div><strong>${h.nr}</strong> ${h.name}<div class="sub">${h.driver || ''}</div></div>`;
           const meta = document.createElement('div');
-          meta.className = 'meta';
+          meta.style.display = 'flex'; meta.style.gap = '6px'; meta.style.alignItems = 'center';
           meta.innerHTML = `<span class="badge">${h.rank || ''}</span>`;
           meta.appendChild(btn);
           row.appendChild(meta);
@@ -199,80 +140,71 @@
 
     function updateTotals() {
       const round = APP_DATA.rounds[activeIndex];
-      let rows = 1;
-      for (const leg of round.legs) {
-        rows *= activeLegsCount(leg);
-      }
-      const cost = rows * round.row_price;
+      const rows = round.legs.reduce((acc, l) => acc * activeCount(l), 1);
+      const cost = rows * Number(round.row_price);
       document.getElementById('rowCount').textContent = rows.toLocaleString('sv-SE');
-      const costEl = document.getElementById('totalCost');
-      costEl.textContent = cost.toFixed(2).replace('.', ',') + ' kr';
-      costEl.className = 'value ' + (Math.abs(cost - 192) < 0.01 ? 'ok' : cost < 192 ? 'warn' : 'bad');
+      const el = document.getElementById('totalCost');
+      el.textContent = cost.toFixed(2).replace('.', ',') + ' kr';
+      el.className = 'value ' + (Math.abs(cost - 192) < 0.01 ? 'ok' : cost < 192 ? 'warn' : 'bad');
     }
 
     function balanceTo192() {
       const round = APP_DATA.rounds[activeIndex];
-      const targetRows = Math.round(192 / round.row_price);
-      const currentRows = () => round.legs.reduce((acc, l) => acc * Math.max(1, activeLegsCount(l)), 1);
-
+      const targetRows = Math.round(192 / Number(round.row_price));
+      const cur = () => round.legs.reduce((acc, l) => acc * Math.max(1, activeCount(l)), 1);
       for (const leg of round.legs) {
-        if (activeLegsCount(leg) === 0) {
-          const candidate = leg.horses.find(h => !h.scratch) || leg.horses[0];
-          if (candidate) { candidate.scratch = false; candidate.pick = true; }
+        if (activeCount(leg) === 0) {
+          const c = leg.horses.find(h => !h.scratch) || leg.horses[0];
+          if (c) { c.scratch = false; c.pick = true; }
         }
       }
-      for (let i = round.legs.length - 1; i >= 0 && currentRows() > targetRows; i--) {
+      for (let i = round.legs.length - 1; i >= 0 && cur() > targetRows; i--) {
         const leg = round.legs[i];
-        while (currentRows() > targetRows && activeLegsCount(leg) > 1) {
-          const last = [...leg.horses].reverse().find(h => h.pick && !h.scratch);
-          if (!last) break;
-          last.pick = false;
+        while (cur() > targetRows && activeCount(leg) > 1) {
+          const v = [...leg.horses].reverse().find(h => h.pick && !h.scratch && h.rank !== 'A') || [...leg.horses].reverse().find(h => h.pick && !h.scratch);
+          if (!v) break;
+          v.pick = false;
         }
       }
       for (const leg of round.legs) {
-        while (currentRows() < targetRows) {
-          const next = leg.horses.find(h => !h.pick && !h.scratch);
-          if (!next) break;
-          next.pick = true;
+        while (cur() < targetRows) {
+          const n = leg.horses.find(h => !h.pick && !h.scratch);
+          if (!n) break;
+          n.pick = true;
         }
       }
       render();
-      const finalRows = currentRows();
-      document.getElementById('agentLog').textContent =
-        `Justerade ${round.game} ${round.track} till ${finalRows} rader (${(finalRows * round.row_price).toFixed(2)} kr).`;
     }
 
     async function runAgent() {
       const btn = document.getElementById('runAgentBtn');
-      btn.disabled = true;
-      btn.textContent = 'Kör agent...';
+      btn.disabled = true; btn.textContent = 'Kör...';
       try {
-        const res = await fetch('/api/run-agent', { method: 'POST' });
+        const res = await fetch('/api/run-agent', { method: 'POST', headers: authHeaders() });
         const payload = await res.json();
-        if (payload.data && Array.isArray(payload.data.rounds)) {
-          APP_DATA = payload.data;
-          render();
-        }
-        document.getElementById('agentLog').textContent = JSON.stringify({
-          status: payload.status,
-          agent_mode: payload.agent_mode,
-          persistence: payload.persistence,
-          checks: payload.checks
-        }, null, 2);
+        if (payload.data && Array.isArray(payload.data.rounds)) { APP_DATA = payload.data; activeIndex = 0; render(); }
+        document.getElementById('agentLog').textContent = JSON.stringify(payload, null, 2);
       } catch (e) {
-        document.getElementById('agentLog').textContent = 'Agentfel: ' + e.message;
+        document.getElementById('agentLog').textContent = 'Fel: ' + e.message;
       } finally {
-        btn.disabled = false;
-        btn.textContent = 'Kör Agent & Källor';
+        btn.disabled = false; btn.textContent = 'Kör Agent & ATG';
+      }
+    }
+
+    async function saveCoupon() {
+      try {
+        const res = await fetch('/api/save-coupon', { method: 'POST', headers: authHeaders(), body: JSON.stringify(APP_DATA) });
+        const payload = await res.json();
+        document.getElementById('agentLog').textContent = JSON.stringify(payload, null, 2);
+      } catch (e) {
+        document.getElementById('agentLog').textContent = 'Sparfel: ' + e.message;
       }
     }
 
     function exportJson() {
       const blob = new Blob([JSON.stringify(APP_DATA, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'data.json';
-      a.click();
+      a.href = URL.createObjectURL(blob); a.download = 'data.json'; a.click();
     }
 
     init();

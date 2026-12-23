@@ -23,8 +23,8 @@
       "destination": "/api/index"
     },
     {
-      "source": "/",
-      "destination": "/public/index.html"
+      "source": "/api/save-coupon",
+      "destination": "/api/index"
     }
   ]
 }

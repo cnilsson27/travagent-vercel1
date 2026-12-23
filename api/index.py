@@ -16,13 +16,18 @@ from bs4 import BeautifulSoup
 TARGET_BUDGET_SEK = 192.00
 DATA_FILE = Path(__file__).resolve().parent.parent / "public" / "data.json"
 
+ATG_GAME_ENDPOINTS = {
+    "V75": "https://www.atg.se/services/racing/v1/games/V75",
+    "V64": "https://www.atg.se/services/racing/v1/games/V64",
+}
+
 SOURCE_URLS = {
     "atg": "https://www.atg.se/spel",
     "sverigetravet": "https://www.sverigetravet.se/",
+    "svensktravsport": "https://www.travsport.se/",
+    "travronden": "https://www.travronden.se/",
     "farsanstrav": "https://www.farsanstrav.se/",
     "nastagangare": "https://www.nastagangare.se/",
-    "travronden": "https://www.travronden.se/",
-    "svensktravsport": "https://www.travsport.se/",
     "trav365": "https://www.aftonbladet.se/sportbladet/trav365",
     "expressen_trav": "https://www.expressen.se/sport/trav/",
 }
@@ -33,6 +38,8 @@ HORSE_DATA_KEYWORDS = (
     "avdelning", "distans", "lopp", "trav", "häst",
 )
 
+FORBIDDEN_PLACEHOLDERS = ("ej fastställd", "tbd", "placeholder", "todo")
+
 
 def load_base_data() -> dict[str, Any]:
     if DATA_FILE.exists():
@@ -40,8 +47,95 @@ def load_base_data() -> dict[str, Any]:
     return {"updated_at": datetime.now(timezone.utc).isoformat(), "sources": [], "rounds": []}
 
 
+def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
+    """Hämtar strukturerade V75/V64-startlistor från ATGs publika racing-API."""
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)", "Accept": "application/json"}
+    rounds: list[dict[str, Any]] = []
+
+    for game, url in ATG_GAME_ENDPOINTS.items():
+        row_price = 0.6 if game == "V75" else 1.0
+        target_legs = 7 if game == "V75" else 6
+        try:
+            resp = requests.get(url, headers=headers, timeout=10)
+            if not resp.ok:
+                continue
+            payload = resp.json()
+            upcoming = payload.get("upcoming") or {}
+            game_id = upcoming.get("id") or payload.get("id")
+            if not game_id:
+                continue
+
+            game_resp = requests.get(
+                f"https://www.atg.se/services/racing/v1/games/{game_id}",
+                headers=headers,
+                timeout=10,
+            )
+            if not game_resp.ok:
+                continue
+            gdata = game_resp.json()
+            races = gdata.get("races") or []
+            if len(races) < target_legs:
+                continue
+
+            track_name = (
+                (gdata.get("tracks") or [{}])[0].get("name")
+                or (races[0].get("track") or {}).get("name")
+                or "ATG"
+            )
+            start_time = str(gdata.get("startTime") or races[0].get("startTime") or "")
+            game_date = start_time[:10] if len(start_time) >= 10 else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+            legs: list[dict[str, Any]] = []
+            for idx, race in enumerate(races[:target_legs], start=1):
+                starts = race.get("starts") or []
+                horses: list[dict[str, Any]] = []
+                for s in starts:
+                    scratched = bool(s.get("scratched"))
+                    horse_obj = s.get("horse") or {}
+                    driver_obj = s.get("driver") or {}
+                    name = horse_obj.get("name") or f"Häst {s.get('number')}"
+                    driver = driver_obj.get("name") or "Okänd kusk"
+                    pool = ((s.get("pools") or {}).get(game) or {})
+                    dist = pool.get("betDistribution")
+                    rank = "A" if isinstance(dist, (int, float)) and dist >= 2500 else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
+                    horses.append({
+                        "nr": s.get("number"),
+                        "name": name,
+                        "driver": driver,
+                        "pick": not scratched,
+                        "rank": rank,
+                        "scratch": scratched,
+                    })
+                if not horses:
+                    continue
+                legs.append({
+                    "leg": idx,
+                    "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
+                    "horses": horses,
+                })
+
+            if len(legs) == target_legs:
+                round_obj = {
+                    "id": f"{game.lower()}-{game_id}",
+                    "game": game,
+                    "track": track_name,
+                    "date": game_date,
+                    "start_time": start_time[11:16] if len(start_time) >= 16 else "",
+                    "row_price": row_price,
+                    "target_budget": TARGET_BUDGET_SEK,
+                    "recommended_rows": int(round(TARGET_BUDGET_SEK / row_price)),
+                    "note": f"Hämtad från ATG API ({game_id}). Strykningar markerade automatiskt.",
+                    "legs": legs,
+                }
+                rounds.append(balance_round_to_192(round_obj))
+        except Exception:
+            continue
+
+    return rounds
+
+
 def fetch_source_snippets() -> dict[str, dict[str, Any]]:
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/1.0)"}
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)"}
     snapshots: dict[str, dict[str, Any]] = {}
     for name, url in SOURCE_URLS.items():
         try:
@@ -79,10 +173,7 @@ def hook_validate_budget(round_data: dict[str, Any]) -> tuple[bool, str, int, fl
     row_price = float(round_data.get("row_price", 0))
     rows = 1
     for leg in round_data.get("legs", []):
-        picked = [
-            h for h in leg.get("horses", [])
-            if h.get("pick") and not h.get("scratch")
-        ]
+        picked = [h for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")]
         if not picked:
             return False, f"Avdelning {leg.get('leg')} saknar aktiva val", 0, 0.0
         rows *= len(picked)
@@ -90,6 +181,19 @@ def hook_validate_budget(round_data: dict[str, Any]) -> tuple[bool, str, int, fl
     if abs(cost - TARGET_BUDGET_SEK) > 0.01:
         return False, f"{rows} rader x {row_price:.2f} kr = {cost:.2f} kr (kräver 192,00 kr)", rows, cost
     return True, f"OK ({rows} rader = {cost:.2f} kr)", rows, cost
+
+
+def hook_validate_no_placeholders(data: dict[str, Any]) -> tuple[bool, str]:
+    rounds = data.get("rounds") or []
+    if not rounds:
+        return False, "Inga omgångar i data"
+    for r in rounds:
+        for leg in r.get("legs", []):
+            for h in leg.get("horses", []):
+                blob = f"{h.get('name', '')} {h.get('driver', '')}".lower()
+                if any(bad in blob for bad in FORBIDDEN_PLACEHOLDERS):
+                    return False, f"Platshållare hittad i {r.get('id')}: {h.get('name')}"
+    return True, "OK"
 
 
 def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
@@ -102,9 +206,12 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
     for leg in legs:
         horses = leg.get("horses", [])
         active = [h for h in horses if h.get("pick") and not h.get("scratch")]
-        if not active and horses:
-            horses[0]["scratch"] = False
-            horses[0]["pick"] = True
+        if not active:
+            non_scratched = [h for h in horses if not h.get("scratch")]
+            chosen = non_scratched[0] if non_scratched else (horses[0] if horses else None)
+            if chosen:
+                chosen["scratch"] = False
+                chosen["pick"] = True
 
     def current_rows() -> int:
         total = 1
@@ -113,19 +220,24 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
             total *= max(1, len(active))
         return total
 
+    # Prioritera att behålla A-hästar vid nedtrimning
     for leg in reversed(legs):
         while current_rows() > target_rows:
             active = [h for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")]
             if len(active) <= 1:
                 break
-            active[-1]["pick"] = False
+            c_or_b = [h for h in active if h.get("rank") != "A"]
+            victim = c_or_b[-1] if c_or_b else active[-1]
+            victim["pick"] = False
 
+    # Utöka med A/B-hästar först
     for leg in legs:
         while current_rows() < target_rows:
             horses = leg.get("horses", [])
             unpicked = [h for h in horses if not h.get("pick") and not h.get("scratch")]
             if not unpicked:
                 break
+            unpicked.sort(key=lambda h: {"A": 0, "B": 1, "C": 2}.get(h.get("rank", "C"), 3))
             unpicked[0]["pick"] = True
 
     round_data["recommended_rows"] = current_rows()
@@ -144,12 +256,13 @@ def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]
     }
     prompt = (
         "Du är en svensk travagent för V75 och V64. "
-        "Granska befintlig JSON och källutdrag som innehåller verifierad hästdata. "
+        "Granska befintlig JSON och verifierade källutdrag. "
+        "Uppdatera A/B/C-ranking och pick/scratch-flaggor baserat på källorna. "
+        "Hitta INTE på hästnamn eller kuskar som inte finns i indatan. "
         "Behåll exakt JSON-schema (rounds, legs, horses med nr, name, driver, pick, rank, scratch). "
-        "Se till att varje omgång har rimlig A/B/C-ranking och target_budget=192.0. "
-        "Svara ENDAST med giltig JSON utan markdown-block.\n\n"
-        f"BEFINTLIG_DATA={json.dumps(base_data, ensure_ascii=False)}\n\n"
-        f"VERIFIERADE_KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:8000]}"
+        "Svara ENDAST med giltig JSON.\n\n"
+        f"DATA={json.dumps(base_data, ensure_ascii=False)}\n\n"
+        f"KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:8000]}"
     )
 
     gemini_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
@@ -230,7 +343,7 @@ def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
             json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8")
         ).decode("ascii")
         body: dict[str, Any] = {
-            "message": f"chore(agent): uppdatera travdata {data.get('updated_at')}",
+            "message": f"chore(agent): skarp uppdatering {data.get('updated_at')}",
             "content": content_b64,
             "branch": branch,
         }
@@ -246,8 +359,25 @@ def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
 
 def execute_pipeline() -> dict[str, Any]:
     base_data = load_base_data()
+    atg_rounds = fetch_atg_structured_rounds()
     snapshots = fetch_source_snippets()
-    candidate, agent_mode = run_ai_agent(base_data, snapshots)
+
+    working_data = dict(base_data)
+    if atg_rounds:
+        working_data["rounds"] = atg_rounds
+        working_data["data_status"] = "atg_live_api"
+    else:
+        working_data["data_status"] = base_data.get("data_status", "seed_awaiting_live_sync")
+
+    candidate, agent_mode = run_ai_agent(working_data, snapshots)
+
+    ok_ph, ph_msg = hook_validate_no_placeholders(candidate)
+    if not ok_ph:
+        return {
+            "status": "blocked_by_placeholder_hook",
+            "reason": ph_msg,
+            "agent_mode": agent_mode,
+        }
 
     checks = []
     for r in candidate.get("rounds", []):
@@ -256,22 +386,14 @@ def execute_pipeline() -> dict[str, Any]:
         checks.append({"round": r.get("id"), "ok": ok, "rows": rows, "cost": cost, "message": msg})
         if not ok:
             return {
-                "status": "blocked_by_hook",
+                "status": "blocked_by_budget_hook",
                 "agent_mode": agent_mode,
-                "source_health": {
-                    k: {
-                        "status": v.get("status"),
-                        "ok": v.get("ok"),
-                        "has_horse_data": v.get("has_horse_data"),
-                        "horse_hits": v.get("horse_hits"),
-                    }
-                    for k, v in snapshots.items()
-                },
                 "checks": checks,
             }
 
     candidate["updated_at"] = datetime.now(timezone.utc).isoformat()
     candidate["agent_mode"] = agent_mode
+    candidate["atg_rounds_fetched"] = len(atg_rounds)
     candidate["source_health"] = {
         k: {
             "status": v.get("status"),
@@ -289,10 +411,19 @@ def execute_pipeline() -> dict[str, Any]:
     return {
         "status": "ok",
         "agent_mode": agent_mode,
+        "atg_rounds_fetched": len(atg_rounds),
         "persistence": persistence,
         "data": candidate,
         "checks": checks,
     }
+
+
+def _authorized_agent_request(headers: Any) -> bool:
+    secret = os.getenv("AGENT_SECRET", "").strip()
+    if not secret:
+        return True
+    provided = headers.get("X-Agent-Secret", "") or headers.get("Authorization", "").removeprefix("Bearer ").strip()
+    return provided == secret
 
 
 class handler(BaseHTTPRequestHandler):
@@ -318,6 +449,7 @@ class handler(BaseHTTPRequestHandler):
             self._send_json(code, {
                 "status": result.get("status"),
                 "agent_mode": result.get("agent_mode"),
+                "atg_rounds_fetched": result.get("atg_rounds_fetched"),
                 "persistence": result.get("persistence"),
                 "checks": result.get("checks"),
                 "updated_at": result.get("data", {}).get("updated_at"),
@@ -325,13 +457,43 @@ class handler(BaseHTTPRequestHandler):
             return
 
         data = load_base_data()
-        self._send_json(200, data, cache="s-maxage=60, stale-while-revalidate=120")
+        self._send_json(200, data, cache="s-maxage=30, stale-while-revalidate=60")
 
     def do_POST(self) -> None:
         path = urlparse(self.path).path
-        if path != "/api/run-agent":
-            self._send_json(404, {"error": "Not found"})
+        if not _authorized_agent_request(self.headers):
+            self._send_json(401, {"error": "Unauthorized"})
             return
-        result = execute_pipeline()
-        code = 200 if result.get("status") == "ok" else 422
-        self._send_json(code, result)
+
+        if path == "/api/run-agent":
+            result = execute_pipeline()
+            code = 200 if result.get("status") == "ok" else 422
+            self._send_json(code, result)
+            return
+
+        if path == "/api/save-coupon":
+            length = int(self.headers.get("Content-Length", "0"))
+            raw = self.rfile.read(length) if length > 0 else b"{}"
+            try:
+                payload = json.loads(raw.decode("utf-8"))
+            except Exception:
+                self._send_json(400, {"error": "Invalid JSON"})
+                return
+
+            rounds = payload.get("rounds") or []
+            checks = []
+            for r in rounds:
+                ok, msg, rows, cost = hook_validate_budget(r)
+                checks.append({"round": r.get("id"), "ok": ok, "rows": rows, "cost": cost, "message": msg})
+                if not ok:
+                    self._send_json(422, {"status": "blocked_by_budget_hook", "checks": checks})
+                    return
+
+            payload["updated_at"] = datetime.now(timezone.utc).isoformat()
+            payload["data_status"] = "manual_coupon_saved"
+            persistence = persist_to_github_if_configured(payload)
+            payload["storage_mode"] = "github_api_persisted" if persistence.get("persisted") else "ephemeral_memory"
+            self._send_json(200, {"status": "ok", "persistence": persistence, "checks": checks, "data": payload})
+            return
+
+        self._send_json(404, {"error": "Not found"})
