@@ -822,13 +822,7 @@ def execute_pipeline() -> dict[str, Any]:
     return {
         "status": "ok",
         "agent_mode": agent_mode, "optimizer_modes": optimizer_modes,
-        "debug": {
-            "data_file_exists": DATA_FILE.exists(),
-            "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()),
-            "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()),
-            "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip()),
-        },
-        "atg_rounds_fetched": len(atg_rounds), "atg_shoe_sample": LAST_SHOE_SAMPLE,
+        "atg_rounds_fetched": len(atg_rounds),
         "persistence": persistence,
         "data": candidate,
         "checks": checks,

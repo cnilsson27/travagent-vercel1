@@ -50,6 +50,7 @@
         <button onclick="balanceTo192()">Anpassa till 192 kr</button>
         <button onclick="saveCoupon()">Spara kupong till GitHub</button>
         <button onclick="exportJson()">Exportera JSON</button>
+        <button onclick="toggleLog()">Logg</button>
       </div>
     </header>
 
@@ -62,7 +63,7 @@
     </div>
     <div class="sub" id="roundNote" style="margin-bottom:12px;"></div>
     <div class="grid" id="legs"></div>
-    <div class="log" id="agentLog">Redo.</div>
+    <div class="log" id="agentLog" style="display:none;">Redo.</div>
   </div>
 
   <script>
@@ -208,6 +209,8 @@
         document.getElementById('agentLog').textContent = 'Sparfel: ' + e.message;
       }
     }
+
+    function toggleLog() { const el = document.getElementById("agentLog"); el.style.display = el.style.display === "none" ? "block" : "none"; }
 
     function exportJson() {
       const blob = new Blob([JSON.stringify(APP_DATA, null, 2)], { type: 'application/json' });
