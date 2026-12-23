@@ -15,32 +15,24 @@
     {
       "id": "v75-seed",
       "game": "V75",
-      "track": "Bollnäs",
+      "track": "Väntar på ATG-synk",
       "date": "2026-12-23",
       "start_time": "20:00",
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "Uppdaterad med startlistefavoriter från Bollnäs.",
+      "note": "Inbyggd startmall (0,60 kr/rad, 320 rader = 192,00 kr).",
       "legs": [
         {
           "leg": 1,
           "title": "Avdelning 1",
           "horses": [
             {
-              "nr": 5,
-              "name": "Monnier Mearas",
-              "driver": "Magnus A Djuse",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             },
             {
@@ -56,7 +48,7 @@
               "name": "Häst 3",
               "driver": "Kusk",
               "pick": true,
-              "rank": "C",
+              "rank": "B",
               "scratch": false
             },
             {
@@ -74,19 +66,11 @@
           "title": "Avdelning 2",
           "horses": [
             {
-              "nr": 7,
-              "name": "Kalida*",
-              "driver": "Jorma Kontio",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             }
           ]
@@ -96,27 +80,19 @@
           "title": "Avdelning 3",
           "horses": [
             {
-              "nr": 11,
-              "name": "Katzenjammer",
-              "driver": "Fredrik Plassen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": false,
-              "rank": "C",
+              "pick": true,
+              "rank": "B",
               "scratch": false
             }
           ]
@@ -126,19 +102,11 @@
           "title": "Avdelning 4",
           "horses": [
             {
-              "nr": 9,
-              "name": "Currency Artist",
-              "driver": "Rikard N Skoglund",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             },
             {
@@ -154,14 +122,14 @@
               "name": "Häst 3",
               "driver": "Kusk",
               "pick": true,
-              "rank": "C",
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 4,
               "name": "Häst 4",
               "driver": "Kusk",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             }
@@ -172,19 +140,11 @@
           "title": "Avdelning 5",
           "horses": [
             {
-              "nr": 5,
-              "name": "Mons Wild Odin",
-              "driver": "Ulf Ohlsson",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             }
           ]
@@ -194,26 +154,18 @@
           "title": "Avdelning 6",
           "horses": [
             {
-              "nr": 5,
-              "name": "Altair",
-              "driver": "Peter G Norman",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -221,15 +173,23 @@
               "nr": 3,
               "name": "Häst 3",
               "driver": "Kusk",
-              "pick": false,
-              "rank": "C",
+              "pick": true,
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 4,
               "name": "Häst 4",
               "driver": "Kusk",
-              "pick": false,
+              "pick": true,
+              "rank": "C",
+              "scratch": false
+            },
+            {
+              "nr": 5,
+              "name": "Häst 5",
+              "driver": "Kusk",
+              "pick": true,
               "rank": "C",
               "scratch": false
             }
@@ -240,26 +200,18 @@
           "title": "Avdelning 7",
           "horses": [
             {
-              "nr": 7,
-              "name": "Bleke Borken*",
-              "driver": "Noralf Braekken",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
-              "pick": false,
-              "rank": "B",
+              "pick": true,
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             }
@@ -268,8 +220,8 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T18:58:43.047554+00:00",
-  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "updated_at": "2026-12-23T19:05:10.318089+00:00",
+  "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
   "atg_rounds_fetched": 0,
   "source_health": {
     "atg": {
