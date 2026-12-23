@@ -1,0 +1,353 @@
+{
+  "updated_at": "2026-12-23T16:40:00+01:00",
+  "sources": [
+    "ATG (atg.se)",
+    "SverigeTravet (sverigetravet.se)",
+    "Farsans Trav (farsanstrav.se)",
+    "Nästagångare (nastagangare.se)"
+  ],
+  "rounds": [
+    {
+      "id": "v75-bollnas-2026-12-23",
+      "game": "V75",
+      "track": "Bollnäs",
+      "date": "2026-12-23",
+      "start_time": "20:00",
+      "row_price": 0.6,
+      "target_budget": 192.0,
+      "recommended_rows": 320,
+      "note": "Radpris 0,60 kr (gäller sedan 28 november 2026). 320 rader × 0,60 kr = 192,00 kr.",
+      "legs": [
+        {
+          "leg": 1,
+          "title": "V75-1 · 2 140 m Auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Diamond Jackie",
+              "driver": "M. E. Djuse",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 5,
+              "name": "Monnier Mearas",
+              "driver": "M. A. Djuse",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 7,
+              "name": "Global Good Girl",
+              "driver": "Ö. Kihlström",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 12,
+              "name": "Danceinthedark F.",
+              "driver": "U. Ohlsson",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "title": "V75-2 · 1 640 m Volt",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Spik (välj efter slutlig streckprocent)",
+              "driver": "Ej fastställd",
+              "pick": true,
+              "rank": "A"
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "title": "V75-3 · 3 140 m Volt",
+          "horses": [
+            {
+              "nr": 2,
+              "name": "Frida S.H.",
+              "driver": "Ö. Kihlström",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 5,
+              "name": "Light the Lamp",
+              "driver": "M. E. Djuse",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        },
+        {
+          "leg": 4,
+          "title": "V75-4 · 2 140 m Auto",
+          "horses": [
+            {
+              "nr": 3,
+              "name": "Esposito",
+              "driver": "M. E. Djuse",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 5,
+              "name": "Ajlexes Hans",
+              "driver": "T. Pettersson",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 7,
+              "name": "Santos de Castella",
+              "driver": "U. Ohlsson",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 9,
+              "name": "Currency Artist",
+              "driver": "R. N. Skoglund",
+              "pick": true,
+              "rank": "C"
+            }
+          ]
+        },
+        {
+          "leg": 5,
+          "title": "V75-5 · 1 640 m Volt",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Spik (favorit/spetshäst)",
+              "driver": "Ej fastställd",
+              "pick": true,
+              "rank": "A"
+            }
+          ]
+        },
+        {
+          "leg": 6,
+          "title": "V75-6 · 2 140 m Volt",
+          "horses": [
+            {
+              "nr": 3,
+              "name": "Rienzi Boko",
+              "driver": "M. A. Djuse",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 6,
+              "name": "Rocket",
+              "driver": "U. Ohlsson",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 7,
+              "name": "Pacefull",
+              "driver": "M. E. Djuse",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 9,
+              "name": "Valeria Vici",
+              "driver": "J. Kontio",
+              "pick": true,
+              "rank": "C"
+            },
+            {
+              "nr": 13,
+              "name": "Gipsy Moth",
+              "driver": "Ö. Kihlström",
+              "pick": true,
+              "rank": "C"
+            }
+          ]
+        },
+        {
+          "leg": 7,
+          "title": "V75-7 · 2 140 m Auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Briskeby Pilen",
+              "driver": "Ö. Kihlström",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 2,
+              "name": "Guli Hektor",
+              "driver": "M. E. Djuse",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v64-arhus-2026-12-24",
+      "game": "V64",
+      "track": "Århus",
+      "date": "2026-12-24",
+      "start_time": "11:00",
+      "row_price": 1.0,
+      "target_budget": 192.0,
+      "recommended_rows": 192,
+      "note": "Tidig start ca kl. 11:00. Exempelsystem: 2 × 2 × 4 × 3 × 2 × 2 = 192 rader × 1,00 kr = 192,00 kr.",
+      "legs": [
+        {
+          "leg": 1,
+          "title": "V64-1 · 2 000 m Volt",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Modern Dust",
+              "driver": "Odds ~7,02",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 3,
+              "name": "Global Heavenly",
+              "driver": "Odds ~5,00",
+              "pick": true,
+              "rank": "A"
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "title": "V64-2 · Gardering 2 hästar",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "A-häst 1",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 4,
+              "name": "B-häst 2",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "title": "V64-3 · Gardering 4 hästar",
+          "horses": [
+            {
+              "nr": 2,
+              "name": "Kandidat 1",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 5,
+              "name": "Kandidat 2",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 7,
+              "name": "Kandidat 3",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 9,
+              "name": "Skräll",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "C"
+            }
+          ]
+        },
+        {
+          "leg": 4,
+          "title": "V64-4 · Gardering 3 hästar",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Kandidat 1",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 3,
+              "name": "Kandidat 2",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            },
+            {
+              "nr": 6,
+              "name": "Kandidat 3",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        },
+        {
+          "leg": 5,
+          "title": "V64-5 · Gardering 2 hästar",
+          "horses": [
+            {
+              "nr": 2,
+              "name": "Kandidat 1",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 8,
+              "name": "Kandidat 2",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        },
+        {
+          "leg": 6,
+          "title": "V64-6 · Gardering 2 hästar",
+          "horses": [
+            {
+              "nr": 4,
+              "name": "Kandidat 1",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "A"
+            },
+            {
+              "nr": 5,
+              "name": "Kandidat 2",
+              "driver": "Se startlista",
+              "pick": true,
+              "rank": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
