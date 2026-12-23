@@ -88,7 +88,7 @@
               "share_pct": 24.5,
               "shoes": "F:?/B:?",
               "form": "aM 1.12,6",
-              "note": "Mest spelad och stark form"
+              "note": "Mest spelad och stark favorit"
             },
             {
               "nr": 6,
@@ -112,8 +112,7 @@
               "odds": null,
               "share_pct": 20.9,
               "shoes": "F:?*/B:?",
-              "form": "aK 1.11,8",
-              "note": "Kihlström upp och stark kapacitet"
+              "form": "aK 1.11,8"
             },
             {
               "nr": 8,
@@ -229,8 +228,7 @@
               "odds": null,
               "share_pct": 22.0,
               "shoes": "F:?/B:?",
-              "form": "K 1.25,7",
-              "note": "Tidig utmanare i volten"
+              "form": "K 1.25,7"
             },
             {
               "nr": 5,
@@ -267,7 +265,7 @@
               "share_pct": 30.1,
               "shoes": "F:?*/B:?",
               "form": "M 1.27,3",
-              "note": "Favoritspelad med Kontio i sulkyn"
+              "note": "Spetsfavorit och mest betrodd"
             },
             {
               "nr": 8,
@@ -431,8 +429,7 @@
               "odds": null,
               "share_pct": 14.1,
               "shoes": "F:?/B:?",
-              "form": "M 1.13,5",
-              "note": "Intressant bud bakom favoriten"
+              "form": "M 1.13,5"
             },
             {
               "nr": 6,
@@ -505,7 +502,7 @@
               "share_pct": 52.9,
               "shoes": "F:?/B:?",
               "form": "L 1.13,3",
-              "note": "Omgångens största favorit"
+              "note": "Stor favorisering, tydlig vinnare"
             },
             {
               "nr": 12,
@@ -621,8 +618,7 @@
               "odds": null,
               "share_pct": 15.6,
               "shoes": "F:?/B:?",
-              "form": "aK 1.10,5",
-              "note": "Vettig utmanare med form"
+              "form": "aK 1.10,5"
             },
             {
               "nr": 6,
@@ -671,7 +667,7 @@
               "share_pct": 64.3,
               "shoes": "F:?/B:?",
               "form": "aK 1.10,4",
-              "note": "Klar favorit i avdelningen"
+              "note": "Omgångens största streckfavorit"
             }
           ]
         },
@@ -739,8 +735,7 @@
               "odds": null,
               "share_pct": 23.9,
               "shoes": "F:?/B:?",
-              "form": "K 1.29,2",
-              "note": "Stark kusk och vettig chans"
+              "form": "K 1.29,2"
             },
             {
               "nr": 6,
@@ -777,7 +772,7 @@
               "share_pct": 24.6,
               "shoes": "F:?/B:?",
               "form": "M 1.28,6",
-              "note": "Betrodd direkt av spelarna"
+              "note": "Hög spelprocent, tidigt streck"
             },
             {
               "nr": 9,
@@ -2049,7 +2044,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T19:46:36.020802+00:00",
+  "updated_at": "2026-12-23T19:47:03.455983+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "atg_rounds_fetched": 2,
   "source_health": {
