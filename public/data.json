@@ -1,40 +1,46 @@
 {
-  "updated_at": "2026-12-23T19:33:00+01:00",
   "data_status": "seed_awaiting_live_sync",
-  "storage_mode": "static_seed",
+  "storage_mode": "embedded_seed",
   "sources": [
-    "ATG API (atg.se/services/racing/v1)",
-    "ATG (atg.se/spel)",
-    "SverigeTravet (sverigetravet.se)",
-    "Svensk Travsport (travsport.se)",
-    "Travronden (travronden.se)",
-    "Farsans Trav (farsanstrav.se)",
-    "Nästagångare (nastagangare.se)",
-    "Trav365 (aftonbladet.se/sportbladet/trav365)",
-    "Expressen Trav (expressen.se/sport/trav/)"
+    "https://www.atg.se/spel",
+    "https://www.sverigetravet.se/",
+    "https://www.travsport.se/",
+    "https://www.travronden.se/",
+    "https://www.farsanstrav.se/",
+    "https://www.nastagangare.se/",
+    "https://www.aftonbladet.se/sportbladet/trav365",
+    "https://www.expressen.se/sport/trav/"
   ],
   "rounds": [
     {
       "id": "v75-seed",
       "game": "V75",
-      "track": "Väntar på ATG-synk",
+      "track": "Bollnäs",
       "date": "2026-12-23",
       "start_time": "20:00",
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "Startmall (0,60 kr/rad, 320 rader = 192,00 kr). Klicka Kör Agent & ATG för att hämta skarp startlista.",
+      "note": "Uppdaterad med startlistefavoriter från Bollnäs.",
       "legs": [
         {
           "leg": 1,
           "title": "Avdelning 1",
           "horses": [
             {
+              "nr": 5,
+              "name": "Monnier Mearas",
+              "driver": "Magnus A Djuse",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
@@ -50,7 +56,7 @@
               "name": "Häst 3",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "C",
               "scratch": false
             },
             {
@@ -68,11 +74,19 @@
           "title": "Avdelning 2",
           "horses": [
             {
+              "nr": 7,
+              "name": "Kalida*",
+              "driver": "Jorma Kontio",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             }
           ]
@@ -82,19 +96,27 @@
           "title": "Avdelning 3",
           "horses": [
             {
+              "nr": 11,
+              "name": "Katzenjammer",
+              "driver": "Fredrik Plassen",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
+              "pick": false,
+              "rank": "C",
               "scratch": false
             }
           ]
@@ -104,11 +126,19 @@
           "title": "Avdelning 4",
           "horses": [
             {
+              "nr": 9,
+              "name": "Currency Artist",
+              "driver": "Rikard N Skoglund",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
@@ -124,14 +154,14 @@
               "name": "Häst 3",
               "driver": "Kusk",
               "pick": true,
-              "rank": "B",
+              "rank": "C",
               "scratch": false
             },
             {
               "nr": 4,
               "name": "Häst 4",
               "driver": "Kusk",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             }
@@ -142,11 +172,19 @@
           "title": "Avdelning 5",
           "horses": [
             {
+              "nr": 5,
+              "name": "Mons Wild Odin",
+              "driver": "Ulf Ohlsson",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             }
           ]
@@ -156,18 +194,26 @@
           "title": "Avdelning 6",
           "horses": [
             {
+              "nr": 5,
+              "name": "Altair",
+              "driver": "Peter G Norman",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -175,23 +221,15 @@
               "nr": 3,
               "name": "Häst 3",
               "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
+              "pick": false,
+              "rank": "C",
               "scratch": false
             },
             {
               "nr": 4,
               "name": "Häst 4",
               "driver": "Kusk",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Häst 5",
-              "driver": "Kusk",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             }
@@ -202,18 +240,26 @@
           "title": "Avdelning 7",
           "horses": [
             {
+              "nr": 7,
+              "name": "Bleke Borken*",
+              "driver": "Noralf Braekken",
+              "pick": true,
+              "rank": "A",
+              "scratch": false
+            },
+            {
               "nr": 1,
               "name": "Häst 1",
               "driver": "Kusk",
-              "pick": true,
-              "rank": "A",
+              "pick": false,
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Häst 2",
               "driver": "Kusk",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             }
@@ -221,5 +267,128 @@
         }
       ]
     }
-  ]
+  ],
+  "updated_at": "2026-12-23T18:58:43.047554+00:00",
+  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "atg_rounds_fetched": 0,
+  "source_health": {
+    "atg": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": false,
+      "horse_hits": 0,
+      "matched_terms": [],
+      "error": null
+    },
+    "sverigetravet": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "tränare",
+        "avdelning",
+        "lopp"
+      ],
+      "error": null
+    },
+    "svensktravsport": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": false,
+      "horse_hits": 0,
+      "matched_terms": [],
+      "error": null
+    },
+    "travronden": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "kusk",
+        "tränare",
+        "odds",
+        "spik",
+        "skräll",
+        "stryk",
+        "lopp"
+      ],
+      "error": null
+    },
+    "farsanstrav": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 14,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "kusk",
+        "tränare",
+        "auto"
+      ],
+      "error": null
+    },
+    "nastagangare": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "kusk",
+        "streck",
+        "lopp"
+      ],
+      "error": null
+    },
+    "trav365": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "tränare",
+        "spik",
+        "skräll",
+        "lopp"
+      ],
+      "error": null
+    },
+    "expressen_trav": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 14,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "kusk",
+        "tränare",
+        "auto",
+        "odds"
+      ],
+      "error": null
+    }
+  }
 }
