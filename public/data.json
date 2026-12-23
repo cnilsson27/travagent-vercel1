@@ -1,225 +1,645 @@
 {
-  "updated_at": "2026-12-23T19:33:00+01:00",
-  "data_status": "seed_awaiting_live_sync",
-  "storage_mode": "static_seed",
-  "sources": [
-    "ATG API (atg.se/services/racing/v1)",
-    "ATG (atg.se/spel)",
-    "SverigeTravet (sverigetravet.se)",
-    "Svensk Travsport (travsport.se)",
-    "Travronden (travronden.se)",
-    "Farsans Trav (farsanstrav.se)",
-    "Nästagångare (nastagangare.se)",
-    "Trav365 (aftonbladet.se/sportbladet/trav365)",
-    "Expressen Trav (expressen.se/sport/trav/)"
-  ],
   "rounds": [
     {
-      "id": "v75-seed",
+      "id": "v75-V75_2026-12-23_12_5",
       "game": "V75",
-      "track": "Väntar på ATG-synk",
+      "track": "Bollnäs",
       "date": "2026-12-23",
-      "start_time": "20:00",
+      "start_time": "20:30",
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "Startmall (0,60 kr/rad, 320 rader = 192,00 kr). Klicka Kör Agent & ATG för att hämta skarp startlista.",
+      "note": "ATG racinginfo (V75_2026-12-23_12_5) + form/skor/odds/streck-analys.",
       "legs": [
         {
           "leg": 1,
-          "title": "Avdelning 1",
+          "title": "V75-1 · Stolopp - Spårtrappa Presenteras av GRANITOR",
+          "distance": 2140,
+          "start_method": "auto",
           "horses": [
             {
               "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
+              "name": "Diamond Jackie",
+              "driver": "Mats E Djuse",
               "pick": true,
-              "rank": "A",
-              "scratch": false
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}",
+              "note": "Fint spår men tufft motstånd här."
             },
             {
               "nr": 2,
-              "name": "Häst 2",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
+              "name": "Bohemian Maid",
+              "driver": "Oskar Kylin Blom",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 8}",
+              "note": "struken."
             },
             {
               "nr": 3,
-              "name": "Häst 3",
-              "driver": "Kusk",
+              "name": "Olivia Greenwood",
+              "driver": "Fredrik Plassen",
               "pick": true,
               "rank": "B",
-              "scratch": false
+              "scratch": false,
+              "odds": null,
+              "share_pct": 17.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 6}",
+              "note": "Vettig form, räknas tidigt bakom."
             },
             {
               "nr": 4,
-              "name": "Häst 4",
-              "driver": "Kusk",
+              "name": "Ronja Muscles",
+              "driver": "Marcus Lilius",
               "pick": true,
               "rank": "C",
-              "scratch": false
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.1,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}",
+              "note": "Bara en utfyllnad i detta sällskap."
+            },
+            {
+              "nr": 5,
+              "name": "Monnier Mearas",
+              "driver": "Magnus A Djuse",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 24.9,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 6}",
+              "note": "Favorit via spelprocenten, ett givet streck."
+            },
+            {
+              "nr": 6,
+              "name": "Wing Profile",
+              "driver": "Jorma Kontio",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.4,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 9}",
+              "note": "struken."
+            },
+            {
+              "nr": 7,
+              "name": "Global Good Girl",
+              "driver": "Örjan Kihlström",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 20.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 8}",
+              "note": "Kihlström upp, spännande segerbud direkt."
+            },
+            {
+              "nr": 8,
+              "name": "Datos Marianna",
+              "driver": "Viktor Lyck",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 0}",
+              "note": "Svårt läge, skrällbud på fotot."
+            },
+            {
+              "nr": 9,
+              "name": "Ajlexes MagicWoman",
+              "driver": "Tomas Pettersson",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 9.6,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}",
+              "note": "Helt ok form men lite chansartad."
+            },
+            {
+              "nr": 10,
+              "name": "Thankworthy Tile",
+              "driver": "Peter G Norman",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.2,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}",
+              "note": "struken."
+            },
+            {
+              "nr": 11,
+              "name": "Tactic Lane",
+              "driver": "Rikard N Skoglund",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 15.7,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 4}",
+              "note": "Snabb i beagen, formstark outsider."
+            },
+            {
+              "nr": 12,
+              "name": "Danceinthedark F.",
+              "driver": "Ulf Ohlsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.0,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 5}",
+              "note": "struken."
             }
           ]
         },
         {
           "leg": 2,
-          "title": "Avdelning 2",
+          "title": "V75-2 · Stolopp Presenteras av BOLLNÄS AVLOPPSSERVICE",
+          "distance": 1640,
+          "start_method": "volte",
           "horses": [
             {
               "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
+              "name": "Sol Flamma",
+              "driver": "Tomas Pettersson",
               "pick": true,
-              "rank": "A",
-              "scratch": false
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.6,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}",
+              "note": "Inte het nog i nuläget."
+            },
+            {
+              "nr": 2,
+              "name": "Teknopuma",
+              "driver": "Olle Alsén",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.5,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 8}",
+              "note": "Får nöja sig med smyglopp."
+            },
+            {
+              "nr": 3,
+              "name": "Fjellkos Borka",
+              "driver": "Ulf Ohlsson",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.6,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}",
+              "note": "Fart finns, men tveksam form."
+            },
+            {
+              "nr": 4,
+              "name": "Hå Ella",
+              "driver": "Henrik Kihle",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 22.1,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 25, 'tenths': 7}",
+              "note": "Spännande lärlingskörd häst med bra fart."
+            },
+            {
+              "nr": 5,
+              "name": "Hulte Janina",
+              "driver": "Johanna Stark",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.0,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 28, 'tenths': 4}",
+              "note": "Bara en statist i gänget."
+            },
+            {
+              "nr": 6,
+              "name": "Belse Tösen",
+              "driver": "Jimmy H Andersson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 6}",
+              "note": "Liten galopprisk, svårbedömd."
+            },
+            {
+              "nr": 7,
+              "name": "Kalida",
+              "driver": "Jorma Kontio",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 30.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 3}",
+              "note": "Omgångens mest streckade, ska med."
+            },
+            {
+              "nr": 8,
+              "name": "Lill Tesla",
+              "driver": "Kajsa Frick",
+              "pick": false,
+              "Rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 28, 'tenths': 4}",
+              "note": "Behövs lopp i kroppen."
+            },
+            {
+              "nr": 9,
+              "name": "Dhyana S.",
+              "driver": "Mats E Djuse",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 9.5,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 1}",
+              "note": "Kan spurta vasst vid klaff."
+            },
+            {
+              "nr": 10,
+              "name": "Brenne Maja",
+              "driver": "Fredrik Plassen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.0,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 27, 'tenths': 2}",
+              "note": "Får svårt att nå fram."
+            },
+            {
+              "nr": 11,
+              "name": "Kjempa Re",
+              "driver": "Michaela B Fransson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 26, 'tenths': 6}",
+              "note": "Ute efter en premie."
+            },
+            {
+              "nr": 12,
+              "name": "Östby Saga",
+              "driver": "Magnus A Djuse",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.7,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}",
+              "note": "Inte het nog i detta sällskap."
+            },
+            {
+              "nr": 13,
+              "name": "Saga Kiro",
+              "driver": "Örjan Kihlström",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 6.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 24, 'tenths': 5}",
+              "note": "Kihlström upp lyfter alltid chanserna."
+            },
+            {
+              "nr": 14,
+              "name": "Sjö Kosa",
+              "driver": "Marcus Lilius",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 14.5,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}",
+              "note": "Startsnabb och stark, tidigt bud."
+            },
+            {
+              "nr": 15,
+              "name": "Stavre Maggan",
+              "driver": "Fredrik Fransson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.5,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 2}",
+              "note": "Långt bak från start."
             }
           ]
         },
         {
           "leg": 3,
-          "title": "Avdelning 3",
+          "title": "V75-3 · Narold Voxs Stayerlopp Presenteras av UPFRONT",
+          "distance": 3140,
+          "start_method": "volte",
           "horses": [
             {
               "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
+              "name": "Konnässör",
+              "driver": "Marcus Lilius",
               "pick": true,
-              "rank": "A",
-              "scratch": false
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.8,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 6}",
+              "note": "Tuff stayerdistans, svårt motstånd."
             },
             {
               "nr": 2,
-              "name": "Häst 2",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 4,
-          "title": "Avdelning 4",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Häst 2",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
+              "name": "Frida S.H.",
+              "driver": "Örjan Kihlström",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.6,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 14, 'tenths': 8}",
+              "note": "Kihlström kör men formen frågetecken."
             },
             {
               "nr": 3,
-              "name": "Häst 3",
-              "driver": "Kusk",
+              "name": "Sundancekid",
+              "driver": "Kevin Svedlund",
               "pick": true,
-              "rank": "B",
-              "scratch": false
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 7}",
+              "note": "Får jaga en mindre peng."
             },
             {
               "nr": 4,
-              "name": "Häst 4",
-              "driver": "Kusk",
+              "name": "Vidar Burge",
+              "driver": "Mika Forss",
               "pick": true,
               "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 5,
-          "title": "Avdelning 5",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 6,
-          "title": "Avdelning 6",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Häst 2",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Häst 3",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Häst 4",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
+              "scratch": false,
+              "odds": null,
+              "share_pct": 8.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 5}",
+              "note": "Kan göra ett starkt lopp i det tysta."
             },
             {
               "nr": 5,
-              "name": "Häst 5",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 7,
-          "title": "Avdelning 7",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Häst 1",
-              "driver": "Kusk",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Häst 2",
-              "driver": "Kusk",
+              "name": "Light the Lamp",
+              "driver": "Mats E Djuse",
               "pick": true,
               "rank": "B",
-              "scratch": false
+              "scratch": false,
+              "odds": null,
+              "share_pct": 14.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 5}",
+              "note": "Intressant form och kusk i stayerloppet."
+            },
+            {
+              "nr": 6,
+              "name": "Bitch Provision",
+              "driver": "Ulf Ohlsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 15, 'tenths': 3}",
+              "note": "Bara outsider i gänget."
+            },
+            {
+              "nr": 7,
+              "name": "Cesaron",
+              "driver": "Clas Jonsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 9}",
+              "note": "Få procent, tufft att räcka till."
+            },
+            {
+              "nr": 8,
+              "name": "Global Fighter",
+              "driver": "Oskar Kylin Blom",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 3}",
+              "note": "Testas över tre varv, outsider."
+            },
+            {
+              "nr": 9,
+              "name": "Lupin Mearas",
+              "driver": "Jimmy H Andersson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.2,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 11, 'tenths': 7}",
+              "note": "Liten chans i detta tuffa gäng."
+            },
+            {
+              "nr": 10,
+              "name": "Kocu Boko",
+              "driver": "Billy Svedlund",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 1}",
+              "note": "Svårt uppdrag från tillägg."
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  "updated_at": "2026-12-23T19:24:21.679733+00:00",
+  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "atg_rounds_fetched": 2,
+  "source_health": {
+    "atg": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": false,
+      "horse_hits": 0,
+      "matched_terms": [],
+      "error": null
+    },
+    "sverigetravet": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "tränare",
+        "avdelning",
+        "lopp"
+      ],
+      "error": null
+    },
+    "svensktravsport": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": false,
+      "horse_hits": 0,
+      "matched_terms": [],
+      "error": null
+    },
+    "travronden": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "kusk",
+        "tränare",
+        "odds",
+        "spik",
+        "skräll",
+        "stryk",
+        "lopp"
+      ],
+      "error": null
+    },
+    "farsanstrav": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 14,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "kusk",
+        "tränare",
+        "auto"
+      ],
+      "error": null
+    },
+    "nastagangare": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "startlista",
+        "kusk",
+        "streck",
+        "lopp"
+      ],
+      "error": null
+    },
+    "trav365": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 10,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "tränare",
+        "spik",
+        "skräll",
+        "lopp"
+      ],
+      "error": null
+    },
+    "expressen_trav": {
+      "status": 200,
+      "ok": true,
+      "has_horse_data": true,
+      "horse_hits": 14,
+      "matched_terms": [
+        "v75",
+        "v64",
+        "v86",
+        "gs75",
+        "kusk",
+        "tränare",
+        "auto",
+        "odds"
+      ],
+      "error": null
+    }
+  }
 }
