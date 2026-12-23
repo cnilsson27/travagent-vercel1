@@ -93,10 +93,43 @@ def _http_request(
         return exc.code, body, False
 
 
+FALLBACK_SEED: dict[str, Any] = {
+    "data_status": "seed_awaiting_live_sync",
+    "storage_mode": "embedded_seed",
+    "sources": list(SOURCE_URLS.values()),
+    "rounds": [
+        {
+            "id": "v75-seed",
+            "game": "V75",
+            "track": "Väntar på ATG-synk",
+            "date": "2026-12-23",
+            "start_time": "20:00",
+            "row_price": 0.6,
+            "target_budget": 192.0,
+            "recommended_rows": 320,
+            "note": "Inbyggd startmall (0,60 kr/rad, 320 rader = 192,00 kr).",
+            "legs": [
+                {"leg": 1, "title": "Avdelning 1", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
+                {"leg": 2, "title": "Avdelning 2", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
+                {"leg": 3, "title": "Avdelning 3", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}]},
+                {"leg": 4, "title": "Avdelning 4", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
+                {"leg": 5, "title": "Avdelning 5", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
+                {"leg": 6, "title": "Avdelning 6", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}, {"nr": 5, "name": "Häst 5", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
+                {"leg": 7, "title": "Avdelning 7", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}]}
+            ]
+        }
+    ]
+}
+
+
 def load_base_data() -> dict[str, Any]:
     if DATA_FILE.exists():
-        return json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    return {"updated_at": datetime.now(timezone.utc).isoformat(), "sources": [], "rounds": []}
+        data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        if isinstance(data, dict) and data.get("rounds"):
+            return data
+    seed = json.loads(json.dumps(FALLBACK_SEED))
+    seed["updated_at"] = datetime.now(timezone.utc).isoformat()
+    return seed
 
 
 def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
@@ -436,7 +469,7 @@ def execute_pipeline() -> dict[str, Any]:
         return {
             "status": "blocked_by_placeholder_hook",
             "reason": ph_msg,
-            "agent_mode": agent_mode,
+            "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
         }
 
     checks = []
@@ -447,7 +480,7 @@ def execute_pipeline() -> dict[str, Any]:
         if not ok:
             return {
                 "status": "blocked_by_budget_hook",
-                "agent_mode": agent_mode,
+                "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
                 "checks": checks,
             }
 
@@ -470,7 +503,7 @@ def execute_pipeline() -> dict[str, Any]:
     candidate["storage_mode"] = "github_api_persisted" if persistence.get("persisted") else "ephemeral_memory"
     return {
         "status": "ok",
-        "agent_mode": agent_mode,
+        "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
         "atg_rounds_fetched": len(atg_rounds),
         "persistence": persistence,
         "data": candidate,
