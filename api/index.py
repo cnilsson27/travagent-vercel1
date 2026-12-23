@@ -502,6 +502,31 @@ def _merge_ai_annotations(base_data: dict[str, Any], parsed: dict[str, Any]) -> 
     return merged
 
 
+def _format_record_time(val: Any) -> str:
+    if isinstance(val, dict):
+        m = val.get("minutes")
+        s = val.get("seconds")
+        t = val.get("tenths")
+        if m is not None and s is not None:
+            m_i = int(m)
+            s_i = int(s)
+            tenth = f",{int(t)}" if t is not None else ""
+            return f"{m_i}.{s_i:02d}{tenth}" if m_i > 0 else f"{s_i}{tenth}"
+    if val is None:
+        return ""
+    raw = str(val).strip()
+    if raw.startswith("{") and "minutes" in raw:
+        m_match = re.search(r"['\"]?minutes['\"]?\s*:\s*(\d+)", raw)
+        s_match = re.search(r"['\"]?seconds['\"]?\s*:\s*(\d+)", raw)
+        t_match = re.search(r"['\"]?tenths['\"]?\s*:\s*(\d+)", raw)
+        if m_match and s_match:
+            m_i = int(m_match.group(1))
+            s_i = int(s_match.group(1))
+            t_s = f",{int(t_match.group(1))}" if t_match else ""
+            return f"{m_i}.{s_i:02d}{t_s}" if m_i > 0 else f"{s_i}{t_s}"
+    return raw
+
+
 def run_ai_agent(
     base_data: dict[str, Any],
     snapshots: dict[str, dict[str, Any]],
