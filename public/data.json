@@ -38,7 +38,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.12,4"
             },
             {
@@ -50,7 +50,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aK 1.12,8"
             },
             {
@@ -62,8 +62,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 17.6,
-              "shoes": "F:?/B:?",
-              "form": "aK 1.12,6"
+              "shoes": "F:S/B:S",
+              "form": "aK 1.12,6",
+              "note": "Tidig utmanare i loppet"
             },
             {
               "nr": 4,
@@ -74,7 +75,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.12,7"
             },
             {
@@ -86,7 +87,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 24.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.12,6",
               "note": "Mest spelad och stark form"
             },
@@ -99,7 +100,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.4,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.12,9"
             },
             {
@@ -111,9 +112,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 20.9,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:S*/B:S",
               "form": "aK 1.11,8",
-              "note": "Kihlström upp och stark häst"
+              "note": "Vass kusk och fin kapacitet"
             },
             {
               "nr": 8,
@@ -124,7 +125,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.12,0"
             },
             {
@@ -136,7 +137,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 9.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.12,4"
             },
             {
@@ -148,7 +149,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.2,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.12,7"
             },
             {
@@ -160,8 +161,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 15.6,
-              "shoes": "F:?/B:?",
-              "form": "aK 1.11,4"
+              "shoes": "F:S/B:S",
+              "form": "aK 1.11,4",
+              "note": "Intressant läge och form"
             },
             {
               "nr": 12,
@@ -172,7 +174,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.0,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aK 1.11,5"
             }
           ]
@@ -192,7 +194,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,1"
             },
             {
@@ -204,7 +206,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,8"
             },
             {
@@ -216,7 +218,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,1"
             },
             {
@@ -228,9 +230,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 22.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.25,7",
-              "note": "Tidig utmanare med bra form"
+              "note": "Stark form och bra streckprocent"
             },
             {
               "nr": 5,
@@ -241,7 +243,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.28,4"
             },
             {
@@ -253,7 +255,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,6"
             },
             {
@@ -265,9 +267,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 30.1,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:S*/B:S",
               "form": "M 1.27,3",
-              "note": "Omgångens mest spelade i avdelningen"
+              "note": "Omgångens mest spelade kallblod"
             },
             {
               "nr": 8,
@@ -278,7 +280,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.28,4"
             },
             {
@@ -290,7 +292,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 9.7,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.27,1"
             },
             {
@@ -302,7 +304,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.27,2"
             },
             {
@@ -314,7 +316,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.26,6"
             },
             {
@@ -326,7 +328,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.7,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.24,1"
             },
             {
@@ -338,7 +340,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 6.7,
-              "shoes": "F:?*/B:?*",
+              "shoes": "F:S*/B:S*",
               "form": "M 1.24,5"
             },
             {
@@ -350,8 +352,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 14.5,
-              "shoes": "F:?/B:?",
-              "form": "K 1.24,1"
+              "shoes": "F:S/B:S",
+              "form": "K 1.24,1",
+              "note": "Vojlock med god segerchans"
             },
             {
               "nr": 15,
@@ -362,7 +365,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,2"
             }
           ]
@@ -382,7 +385,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.14,6"
             },
             {
@@ -394,7 +397,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.14,8"
             },
             {
@@ -406,7 +409,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.14,7"
             },
             {
@@ -418,7 +421,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 8.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.16,5"
             },
             {
@@ -430,9 +433,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 14.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,5",
-              "note": "Intressant motbud i andrahand"
+              "note": "Tipset bakom favoriten"
             },
             {
               "nr": 6,
@@ -443,7 +446,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.15,3"
             },
             {
@@ -455,7 +458,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,9"
             },
             {
@@ -467,7 +470,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,3"
             },
             {
@@ -479,7 +482,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.11,7"
             },
             {
@@ -491,7 +494,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.14,3"
             },
             {
@@ -503,7 +506,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 52.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.13,3",
               "note": "Klar favorit och jätteprocent"
             },
@@ -516,7 +519,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.13,1"
             },
             {
@@ -528,7 +531,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 13.7,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.13,6"
             },
             {
@@ -540,7 +543,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.0,
-              "shoes": "F:?*/B:?*",
+              "shoes": "F:S*/B:S*",
               "form": "L 1.14,3"
             },
             {
@@ -552,7 +555,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,4"
             }
           ]
@@ -572,7 +575,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.11,4"
             },
             {
@@ -584,7 +587,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.10,7"
             },
             {
@@ -596,7 +599,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.7,
-              "shoes": "F:?*/B:?*",
+              "shoes": "F:S*/B:S*",
               "form": "aK 1.10,5"
             },
             {
@@ -608,7 +611,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.11,2"
             },
             {
@@ -620,9 +623,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 15.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.10,5",
-              "note": "Vettig spelprocent bakom favoriten"
+              "note": "Ska med på större system"
             },
             {
               "nr": 6,
@@ -633,7 +636,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.09,7"
             },
             {
@@ -645,7 +648,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.7,
-              "shoes": "F:?/B:?*",
+              "shoes": "F:S/B:S*",
               "form": "aK 1.10,4"
             },
             {
@@ -657,7 +660,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.10,9"
             },
             {
@@ -669,7 +672,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 64.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.10,4",
               "note": "Omgångens största streckfavorit"
             }
@@ -690,8 +693,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 15.9,
-              "shoes": "F:?/B:?",
-              "form": "M 1.27,0"
+              "shoes": "F:S/B:S",
+              "form": "M 1.27,0",
+              "note": "Tidig position och form"
             },
             {
               "nr": 2,
@@ -702,7 +706,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.29,7"
             },
             {
@@ -714,7 +718,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.30,1"
             },
             {
@@ -726,7 +730,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.29,4"
             },
             {
@@ -738,9 +742,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 23.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.29,2",
-              "note": "Startklar och betrodd utmanare"
+              "note": "Hög kapacitet i kullen"
             },
             {
               "nr": 6,
@@ -751,7 +755,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.29,0"
             },
             {
@@ -763,7 +767,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.29,5"
             },
             {
@@ -775,9 +779,9 @@
               "scratch": false,
               "odds": null,
               "share_pct": 24.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.28,6",
-              "note": "Mest spelad i kallblodsloppet"
+              "note": "Betrodd direkt av spelarna"
             },
             {
               "nr": 9,
@@ -788,7 +792,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.29,2"
             },
             {
@@ -800,7 +804,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.26,8"
             },
             {
@@ -812,7 +816,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.26,1"
             },
             {
@@ -824,7 +828,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.29,4"
             },
             {
@@ -836,7 +840,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.3,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:S*/B:S",
               "form": "M 1.28,8"
             },
             {
@@ -848,7 +852,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.26,9"
             },
             {
@@ -860,7 +864,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 8.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.27,3"
             }
           ]
@@ -880,7 +884,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.15,9"
             },
             {
@@ -892,7 +896,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.15,5"
             },
             {
@@ -904,7 +908,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 11.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.17,4"
             },
             {
@@ -916,7 +920,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.16,6"
             },
             {
@@ -924,13 +928,12 @@
               "name": "Altair",
               "driver": "Peter G Norman",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 22.5,
-              "shoes": "F:?/B:?",
-              "form": "M 1.15,5",
-              "note": "Spelad till favoritskap av folket"
+              "shoes": "F:S/B:S",
+              "form": "M 1.15,5"
             },
             {
               "nr": 6,
@@ -941,7 +944,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.4,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:S*/B:S",
               "form": "M 1.15,7"
             },
             {
@@ -953,7 +956,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 20.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.15,9"
             },
             {
@@ -965,7 +968,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 16.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.16,4"
             },
             {
@@ -977,7 +980,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.16,3"
             },
             {
@@ -989,7 +992,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?*/B:?*",
+              "shoes": "F:S*/B:S*",
               "form": "M 1.13,9"
             },
             {
@@ -1001,7 +1004,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 10.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,8"
             },
             {
@@ -1013,7 +1016,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.14,9"
             },
             {
@@ -1025,7 +1028,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.2,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "L 1.15,9"
             },
             {
@@ -1037,7 +1040,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 7.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.13,0"
             },
             {
@@ -1049,7 +1052,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.13,7"
             }
           ]
@@ -1069,7 +1072,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 26.6,
-              "shoes": "F:?*/B:?*",
+              "shoes": "F:S*/B:S*",
               "form": "aK 1.22,9"
             },
             {
@@ -1081,7 +1084,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 6.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.23,4"
             },
             {
@@ -1093,7 +1096,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.22,3"
             },
             {
@@ -1105,7 +1108,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.23,7"
             },
             {
@@ -1117,7 +1120,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.23,4"
             },
             {
@@ -1129,7 +1132,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.22,9"
             },
             {
@@ -1141,9 +1144,8 @@
               "scratch": false,
               "odds": null,
               "share_pct": 52.1,
-              "shoes": "F:?/B:?",
-              "form": "aM 1.22,1",
-              "note": "Tung favorit i avslutningen"
+              "shoes": "F:S/B:S",
+              "form": "aM 1.22,1"
             },
             {
               "nr": 8,
@@ -1154,7 +1156,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.21,4"
             },
             {
@@ -1166,7 +1168,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.0,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.21,8"
             },
             {
@@ -1178,7 +1180,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.23,7"
             },
             {
@@ -1190,7 +1192,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.23,4"
             },
             {
@@ -1202,7 +1204,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.23,0"
             }
           ]
@@ -1234,8 +1236,8 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 24.5,
-              "shoes": "F:?/B:?",
+              "share_pct": 24.6,
+              "shoes": "F:S/B:S",
               "form": ""
             },
             {
@@ -1247,7 +1249,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.19,3"
             },
             {
@@ -1258,8 +1260,8 @@
               "rank": "C",
               "scratch": true,
               "odds": null,
-              "share_pct": 4.2,
-              "shoes": "F:?/B:?",
+              "share_pct": 4.1,
+              "shoes": "",
               "form": ""
             },
             {
@@ -1271,7 +1273,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 9.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": ""
             },
             {
@@ -1282,8 +1284,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.5,
-              "shoes": "F:?/B:?",
+              "share_pct": 2.4,
+              "shoes": "F:S/B:S",
               "form": "M 1.21,8"
             },
             {
@@ -1295,7 +1297,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.24,2"
             },
             {
@@ -1306,8 +1308,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 38.7,
-              "shoes": "F:?/B:?",
+              "share_pct": 38.8,
+              "shoes": "F:S/B:S",
               "form": "M 1.18,8"
             },
             {
@@ -1319,7 +1321,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "K 1.18,6"
             },
             {
@@ -1331,7 +1333,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 10.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.17,7"
             },
             {
@@ -1343,7 +1345,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.5,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.18,9"
             },
             {
@@ -1354,8 +1356,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.5,
-              "shoes": "F:?/B:?",
+              "share_pct": 5.4,
+              "shoes": "F:S/B:S",
               "form": "M 1.19,3"
             },
             {
@@ -1366,8 +1368,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.7,
-              "shoes": "F:?/B:?",
+              "share_pct": 0.8,
+              "shoes": "",
               "form": "M 1.19,3"
             },
             {
@@ -1379,7 +1381,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.7,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.18,2"
             },
             {
@@ -1391,7 +1393,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.19,9"
             }
           ]
@@ -1411,7 +1413,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.5,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aL 1.16,0"
             },
             {
@@ -1422,8 +1424,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 41.0,
-              "shoes": "F:?/B:?",
+              "share_pct": 41.4,
+              "shoes": "",
               "form": "aM 1.16,2"
             },
             {
@@ -1434,8 +1436,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.6,
-              "shoes": "F:?/B:?",
+              "share_pct": 3.5,
+              "shoes": "F:S/B:S",
               "form": "aK 1.16,3"
             },
             {
@@ -1446,8 +1448,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.0,
-              "shoes": "F:?/B:?",
+              "share_pct": 2.1,
+              "shoes": "F:S/B:S",
               "form": "aK 1.16,6"
             },
             {
@@ -1458,8 +1460,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 11.6,
-              "shoes": "F:?/B:?",
+              "share_pct": 11.5,
+              "shoes": "",
               "form": "aK 1.14,3"
             },
             {
@@ -1470,8 +1472,8 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 19.4,
-              "shoes": "F:?/B:?",
+              "share_pct": 19.3,
+              "shoes": "F:BF/B:BF",
               "form": "aM 1.14,9"
             },
             {
@@ -1483,7 +1485,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.1,
-              "shoes": "F:?/B:?",
+              "shoes": "F:BF/B:S",
               "form": "aM 1.16,5"
             },
             {
@@ -1491,11 +1493,11 @@
               "name": "Last Night",
               "driver": "Kasper Foget",
               "pick": false,
-              "rank": "C",
+              "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.8,
-              "shoes": "F:?/B:?",
+              "share_pct": 10.7,
+              "shoes": "F:BF/B:S",
               "form": "aK 1.14,7"
             },
             {
@@ -1506,8 +1508,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.0,
-              "shoes": "F:?/B:?",
+              "share_pct": 3.9,
+              "shoes": "F:S/B:S",
               "form": "aM 1.15,6"
             }
           ]
@@ -1526,8 +1528,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 54.6,
-              "shoes": "F:?/B:?*",
+              "share_pct": 54.9,
+              "shoes": "F:S/B:BF*",
               "form": "K 1.13,7"
             },
             {
@@ -1539,7 +1541,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.15,1"
             },
             {
@@ -1551,7 +1553,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.16,7"
             },
             {
@@ -1563,7 +1565,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.7,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.18,8"
             },
             {
@@ -1575,7 +1577,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.8,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.17,8"
             },
             {
@@ -1587,7 +1589,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.9,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.16,5"
             },
             {
@@ -1599,7 +1601,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.5,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.16,4"
             },
             {
@@ -1611,7 +1613,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.7,
-              "shoes": "F:?/B:?*",
+              "shoes": "F:BF/B:BF*",
               "form": "M 1.14,5"
             },
             {
@@ -1623,7 +1625,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 5.0,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "L 1.14,9"
             },
             {
@@ -1635,7 +1637,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             },
             {
@@ -1646,8 +1648,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.9,
-              "shoes": "F:?*/B:?",
+              "share_pct": 6.8,
+              "shoes": "F:S*/B:S",
               "form": "M 1.15,1"
             },
             {
@@ -1658,8 +1660,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.1,
-              "shoes": "F:?/B:?",
+              "share_pct": 10.0,
+              "shoes": "",
               "form": "M 1.15,4"
             },
             {
@@ -1671,7 +1673,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 10.2,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "M 1.14,5"
             }
           ]
@@ -1690,8 +1692,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.3,
-              "shoes": "F:?/B:?",
+              "share_pct": 5.2,
+              "shoes": "",
               "form": "aK 1.15,2"
             },
             {
@@ -1703,7 +1705,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.8,
-              "shoes": "F:?/B:?",
+              "shoes": "F:BF/B:BF",
               "form": "aK 1.15,1"
             },
             {
@@ -1715,7 +1717,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 7.7,
-              "shoes": "F:?/B:?",
+              "shoes": "F:BF/B:BF",
               "form": "aM 1.15,1"
             },
             {
@@ -1727,7 +1729,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.8,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:BF*/B:S",
               "form": "aM 1.14,6"
             },
             {
@@ -1739,7 +1741,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.3,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aM 1.16,0"
             },
             {
@@ -1751,7 +1753,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.8,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aK 1.14,8"
             },
             {
@@ -1762,8 +1764,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.0,
-              "shoes": "F:?/B:?",
+              "share_pct": 5.9,
+              "shoes": "",
               "form": "aM 1.14,7"
             },
             {
@@ -1774,8 +1776,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 69.8,
-              "shoes": "F:?/B:?*",
+              "share_pct": 70.0,
+              "shoes": "F:BF/B:S*",
               "form": "aM 1.13,9"
             },
             {
@@ -1787,7 +1789,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.5,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:BF*/B:S",
               "form": "aM 1.14,4"
             }
           ]
@@ -1807,7 +1809,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.6,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.14,0"
             },
             {
@@ -1818,8 +1820,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.3,
-              "shoes": "F:?/B:?",
+              "share_pct": 5.2,
+              "shoes": "F:BF/B:S",
               "form": "aM 1.14,7"
             },
             {
@@ -1831,7 +1833,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 2.2,
-              "shoes": "F:?/B:?*",
+              "shoes": "F:BF/B:BF*",
               "form": "aK 1.13,2"
             },
             {
@@ -1839,11 +1841,11 @@
               "name": "Larenne Hill",
               "driver": "Kasper Foget",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 27.7,
-              "shoes": "F:?/B:?",
+              "share_pct": 27.8,
+              "shoes": "F:BF/B:BF",
               "form": "aK 1.12,4"
             },
             {
@@ -1855,7 +1857,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.5,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.15,4"
             },
             {
@@ -1866,8 +1868,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 33.8,
-              "shoes": "F:?/B:?",
+              "share_pct": 33.9,
+              "shoes": "",
               "form": "aK 1.14,0"
             },
             {
@@ -1879,7 +1881,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.9,
-              "shoes": "F:?/B:?",
+              "shoes": "F:BF/B:BF",
               "form": "aK 1.13,4"
             },
             {
@@ -1891,7 +1893,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 20.9,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.14,5"
             },
             {
@@ -1902,8 +1904,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.1,
-              "shoes": "F:?*/B:?*",
+              "share_pct": 3.0,
+              "shoes": "F:BF*/B:BF*",
               "form": "aM 1.14,2"
             },
             {
@@ -1915,7 +1917,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 3.1,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aK 1.13,2"
             }
           ]
@@ -1934,8 +1936,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.7,
-              "shoes": "F:?*/B:?*",
+              "share_pct": 6.6,
+              "shoes": "F:BF*/B:BF*",
               "form": "aM 1.14,0"
             },
             {
@@ -1946,8 +1948,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 8.2,
-              "shoes": "F:?/B:?",
+              "share_pct": 8.1,
+              "shoes": "F:S/B:S",
               "form": "aM 1.13,1"
             },
             {
@@ -1959,7 +1961,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 0.7,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.13,3"
             },
             {
@@ -1970,8 +1972,8 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 33.6,
-              "shoes": "F:?*/B:?",
+              "share_pct": 33.5,
+              "shoes": "F:S*/B:BF",
               "form": "aK 1.12,4"
             },
             {
@@ -1979,11 +1981,11 @@
               "name": "Lara Barosso",
               "driver": "Jan Dahlgaard",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 25.9,
-              "shoes": "F:?*/B:?",
+              "share_pct": 26.2,
+              "shoes": "F:BF*/B:S",
               "form": "aM 1.13,5"
             },
             {
@@ -1994,8 +1996,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.3,
-              "shoes": "F:?/B:?",
+              "share_pct": 5.2,
+              "shoes": "",
               "form": "aK 1.12,2"
             },
             {
@@ -2007,7 +2009,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 8.4,
-              "shoes": "F:?/B:?",
+              "shoes": "F:S/B:S",
               "form": "aK 1.12,3"
             },
             {
@@ -2018,8 +2020,8 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.0,
-              "shoes": "F:?*/B:?",
+              "share_pct": 6.1,
+              "shoes": "F:S*/B:S",
               "form": "aK 1.12,5"
             },
             {
@@ -2031,7 +2033,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 4.0,
-              "shoes": "F:?*/B:?",
+              "shoes": "F:S*/B:S",
               "form": "aK 1.12,4"
             },
             {
@@ -2043,7 +2045,7 @@
               "scratch": false,
               "odds": null,
               "share_pct": 1.3,
-              "shoes": "F:?/B:?",
+              "shoes": "",
               "form": "aM 1.14,4"
             }
           ]
@@ -2051,7 +2053,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T19:50:02.777396+00:00",
+  "updated_at": "2026-12-23T20:02:16.834846+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "atg_rounds_fetched": 2,
   "source_health": {
