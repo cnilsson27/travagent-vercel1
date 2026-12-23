@@ -1,17 +1,18 @@
 from __future__ import annotations
 
 import base64
+import html
 import json
 import os
 import re
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from http.server import BaseHTTPRequestHandler
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
-
-import requests
-from bs4 import BeautifulSoup
 
 TARGET_BUDGET_SEK = 192.00
 DATA_FILE = Path(__file__).resolve().parent.parent / "public" / "data.json"
@@ -41,6 +42,57 @@ HORSE_DATA_KEYWORDS = (
 FORBIDDEN_PLACEHOLDERS = ("ej fastställd", "tbd", "placeholder", "todo")
 
 
+class _TextExtractor(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self._skip = False
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in ("script", "style", "noscript"):
+            self._skip = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("script", "style", "noscript"):
+            self._skip = False
+
+    def handle_data(self, data: str) -> None:
+        if not self._skip and data.strip():
+            self.parts.append(data.strip())
+
+
+def _html_to_text(raw_html: str) -> str:
+    parser = _TextExtractor()
+    parser.feed(raw_html)
+    text = html.unescape(" ".join(parser.parts))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _http_request(
+    url: str,
+    method: str = "GET",
+    headers: dict[str, str] | None = None,
+    json_body: dict[str, Any] | None = None,
+    timeout: int = 10,
+) -> tuple[int, str, bool]:
+    req_headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)"}
+    if headers:
+        req_headers.update(headers)
+    data_bytes = None
+    if json_body is not None:
+        data_bytes = json.dumps(json_body).encode("utf-8")
+        req_headers.setdefault("Content-Type", "application/json")
+    req = urllib.request.Request(url, data=data_bytes, headers=req_headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            status = getattr(resp, "status", 200)
+            body = resp.read().decode("utf-8", errors="replace")
+            return status, body, 200 <= status < 300
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace") if exc.fp else str(exc)
+        return exc.code, body, False
+
+
 def load_base_data() -> dict[str, Any]:
     if DATA_FILE.exists():
         return json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -48,31 +100,30 @@ def load_base_data() -> dict[str, Any]:
 
 
 def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
-    """Hämtar strukturerade V75/V64-startlistor från ATGs publika racing-API."""
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)", "Accept": "application/json"}
+    headers = {"Accept": "application/json"}
     rounds: list[dict[str, Any]] = []
 
     for game, url in ATG_GAME_ENDPOINTS.items():
         row_price = 0.6 if game == "V75" else 1.0
         target_legs = 7 if game == "V75" else 6
         try:
-            resp = requests.get(url, headers=headers, timeout=10)
-            if not resp.ok:
+            _, body, ok = _http_request(url, headers=headers, timeout=10)
+            if not ok:
                 continue
-            payload = resp.json()
+            payload = json.loads(body)
             upcoming = payload.get("upcoming") or {}
             game_id = upcoming.get("id") or payload.get("id")
             if not game_id:
                 continue
 
-            game_resp = requests.get(
+            _, gbody, gok = _http_request(
                 f"https://www.atg.se/services/racing/v1/games/{game_id}",
                 headers=headers,
                 timeout=10,
             )
-            if not game_resp.ok:
+            if not gok:
                 continue
-            gdata = game_resp.json()
+            gdata = json.loads(gbody)
             races = gdata.get("races") or []
             if len(races) < target_legs:
                 continue
@@ -97,7 +148,10 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
                     driver = driver_obj.get("name") or "Okänd kusk"
                     pool = ((s.get("pools") or {}).get(game) or {})
                     dist = pool.get("betDistribution")
-                    rank = "A" if isinstance(dist, (int, float)) and dist >= 2500 else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
+                    rank = (
+                        "A" if isinstance(dist, (int, float)) and dist >= 2500
+                        else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
+                    )
                     horses.append({
                         "nr": s.get("number"),
                         "name": name,
@@ -106,13 +160,12 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
                         "rank": rank,
                         "scratch": scratched,
                     })
-                if not horses:
-                    continue
-                legs.append({
-                    "leg": idx,
-                    "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
-                    "horses": horses,
-                })
+                if horses:
+                    legs.append({
+                        "leg": idx,
+                        "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
+                        "horses": horses,
+                    })
 
             if len(legs) == target_legs:
                 round_obj = {
@@ -135,22 +188,18 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
 
 
 def fetch_source_snippets() -> dict[str, dict[str, Any]]:
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)"}
     snapshots: dict[str, dict[str, Any]] = {}
     for name, url in SOURCE_URLS.items():
         try:
-            resp = requests.get(url, headers=headers, timeout=8)
-            soup = BeautifulSoup(resp.text, "html.parser")
-            for tag in soup(["script", "style", "noscript"]):
-                tag.decompose()
-            text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+            status, body, ok = _http_request(url, timeout=8)
+            text = _html_to_text(body)
             lower = text.lower()
             matched = [kw for kw in HORSE_DATA_KEYWORDS if kw in lower]
-            has_horse_data = resp.ok and len(matched) >= 2
+            has_horse_data = ok and len(matched) >= 2
             snapshots[name] = {
                 "url": url,
-                "status": resp.status_code,
-                "ok": resp.ok,
+                "status": status,
+                "ok": ok,
                 "has_horse_data": has_horse_data,
                 "horse_hits": len(matched),
                 "matched_terms": matched[:8],
@@ -220,7 +269,6 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
             total *= max(1, len(active))
         return total
 
-    # Prioritera att behålla A-hästar vid nedtrimning
     for leg in reversed(legs):
         while current_rows() > target_rows:
             active = [h for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")]
@@ -230,7 +278,6 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
             victim = c_or_b[-1] if c_or_b else active[-1]
             victim["pick"] = False
 
-    # Utöka med A/B-hästar först
     for leg in legs:
         while current_rows() < target_rows:
             horses = leg.get("horses", [])
@@ -268,19 +315,23 @@ def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]
     gemini_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
     if gemini_key:
         model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            f"?key={urllib.parse.quote(gemini_key)}"
+        )
         try:
-            resp = requests.post(
+            status, body, ok = _http_request(
                 url,
-                params={"key": gemini_key},
-                json={
+                method="POST",
+                json_body={
                     "contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"responseMimeType": "application/json"},
                 },
                 timeout=25,
             )
-            resp.raise_for_status()
-            payload = resp.json()
+            if not ok:
+                return base_data, f"gemini_api_http_{status}:{body[:180]}"
+            payload = json.loads(body)
             text = payload["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(_clean_json_text(text))
             if isinstance(parsed, dict) and isinstance(parsed.get("rounds"), list) and parsed["rounds"]:
@@ -292,22 +343,23 @@ def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]
     if anthropic_key:
         model = os.getenv("CLAUDE_MODEL", "claude-sonnet-4-5").strip()
         try:
-            resp = requests.post(
+            status, body, ok = _http_request(
                 "https://api.anthropic.com/v1/messages",
+                method="POST",
                 headers={
                     "x-api-key": anthropic_key,
                     "anthropic-version": "2023-06-01",
-                    "content-type": "application/json",
                 },
-                json={
+                json_body={
                     "model": model,
                     "max_tokens": 3500,
                     "messages": [{"role": "user", "content": prompt}],
                 },
                 timeout=25,
             )
-            resp.raise_for_status()
-            payload = resp.json()
+            if not ok:
+                return base_data, f"claude_api_http_{status}:{body[:180]}"
+            payload = json.loads(body)
             text = "".join(
                 block.get("text", "")
                 for block in payload.get("content", [])
@@ -337,8 +389,8 @@ def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
         "Accept": "application/vnd.github+json",
     }
     try:
-        get_resp = requests.get(url, headers=headers, params={"ref": branch}, timeout=10)
-        sha = get_resp.json().get("sha") if get_resp.ok else None
+        _, get_body, get_ok = _http_request(f"{url}?ref={urllib.parse.quote(branch)}", headers=headers, timeout=10)
+        sha = json.loads(get_body).get("sha") if get_ok else None
         content_b64 = base64.b64encode(
             json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8")
         ).decode("ascii")
@@ -349,10 +401,10 @@ def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
         }
         if sha:
             body["sha"] = sha
-        put_resp = requests.put(url, headers=headers, json=body, timeout=15)
-        if put_resp.ok:
+        put_status, put_body, put_ok = _http_request(url, method="PUT", headers=headers, json_body=body, timeout=15)
+        if put_ok:
             return {"persisted": True, "target": f"{repo}:{branch}/{path}"}
-        return {"persisted": False, "reason": f"GitHub HTTP {put_resp.status_code}: {put_resp.text[:200]}"}
+        return {"persisted": False, "reason": f"GitHub HTTP {put_status}: {put_body[:200]}"}
     except Exception as exc:
         return {"persisted": False, "reason": str(exc)}
 
@@ -422,7 +474,9 @@ def _authorized_agent_request(headers: Any) -> bool:
     secret = os.getenv("AGENT_SECRET", "").strip()
     if not secret:
         return True
-    provided = headers.get("X-Agent-Secret", "") or headers.get("Authorization", "").removeprefix("Bearer ").strip()
+    auth = headers.get("Authorization", "")
+    bearer = auth[7:].strip() if auth.startswith("Bearer ") else ""
+    provided = headers.get("X-Agent-Secret", "") or bearer
     return provided == secret
 
 
@@ -437,7 +491,7 @@ class handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self) -> None:
-        path = urlparse(self.path).path
+        path = urllib.parse.urlparse(self.path).path
 
         if path == "/api/cron":
             cron_secret = os.getenv("CRON_SECRET")
@@ -460,7 +514,7 @@ class handler(BaseHTTPRequestHandler):
         self._send_json(200, data, cache="s-maxage=30, stale-while-revalidate=60")
 
     def do_POST(self) -> None:
-        path = urlparse(self.path).path
+        path = urllib.parse.urlparse(self.path).path
         if not _authorized_agent_request(self.headers):
             self._send_json(401, {"error": "Unauthorized"})
             return
