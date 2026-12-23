@@ -1,11 +1,30 @@
 {
   "crons": [
-    { "path": "/api/cron", "schedule": "0 11 * * *" },
-    { "path": "/api/cron", "schedule": "30 17 * * *" }
+    {
+      "path": "/api/cron",
+      "schedule": "0 11 * * *"
+    },
+    {
+      "path": "/api/cron",
+      "schedule": "30 17 * * *"
+    }
   ],
   "rewrites": [
-    { "source": "/api/travdata", "destination": "/api/index" },
-    { "source": "/api/cron", "destination": "/api/index" },
-    { "source": "/api/run-agent", "destination": "/api/index" }
+    {
+      "source": "/api/travdata",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/cron",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/run-agent",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/",
+      "destination": "/public/index.html"
+    }
   ]
 }

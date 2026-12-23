@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-23T16:40:00+01:00",
+  "updated_at": "2026-12-23T18:12:00+01:00",
+  "storage_mode": "static_fallback_or_github_api",
   "sources": [
     "ATG (atg.se)",
     "SverigeTravet (sverigetravet.se)",
@@ -16,7 +17,7 @@
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "Radpris 0,60 kr (gäller sedan 28 november 2026). 320 rader × 0,60 kr = 192,00 kr.",
+      "note": "Radpris 0,60 kr. 4×1×2×4×1×5×2 = 320 rader × 0,60 kr = 192,00 kr.",
       "legs": [
         {
           "leg": 1,
@@ -27,28 +28,32 @@
               "name": "Diamond Jackie",
               "driver": "M. E. Djuse",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 5,
               "name": "Monnier Mearas",
               "driver": "M. A. Djuse",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 7,
               "name": "Global Good Girl",
               "driver": "Ö. Kihlström",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 12,
               "name": "Danceinthedark F.",
               "driver": "U. Ohlsson",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         },
@@ -58,10 +63,11 @@
           "horses": [
             {
               "nr": 1,
-              "name": "Spik (välj efter slutlig streckprocent)",
+              "name": "Spik (slutlig streckprocent)",
               "driver": "Ej fastställd",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             }
           ]
         },
@@ -74,14 +80,16 @@
               "name": "Frida S.H.",
               "driver": "Ö. Kihlström",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 5,
               "name": "Light the Lamp",
               "driver": "M. E. Djuse",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         },
@@ -94,28 +102,32 @@
               "name": "Esposito",
               "driver": "M. E. Djuse",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 5,
               "name": "Ajlexes Hans",
               "driver": "T. Pettersson",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 7,
               "name": "Santos de Castella",
               "driver": "U. Ohlsson",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 9,
               "name": "Currency Artist",
               "driver": "R. N. Skoglund",
               "pick": true,
-              "rank": "C"
+              "rank": "C",
+              "scratch": false
             }
           ]
         },
@@ -128,7 +140,8 @@
               "name": "Spik (favorit/spetshäst)",
               "driver": "Ej fastställd",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             }
           ]
         },
@@ -141,35 +154,40 @@
               "name": "Rienzi Boko",
               "driver": "M. A. Djuse",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 6,
               "name": "Rocket",
               "driver": "U. Ohlsson",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 7,
               "name": "Pacefull",
               "driver": "M. E. Djuse",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 9,
               "name": "Valeria Vici",
               "driver": "J. Kontio",
               "pick": true,
-              "rank": "C"
+              "rank": "C",
+              "scratch": false
             },
             {
               "nr": 13,
               "name": "Gipsy Moth",
               "driver": "Ö. Kihlström",
               "pick": true,
-              "rank": "C"
+              "rank": "C",
+              "scratch": false
             }
           ]
         },
@@ -182,14 +200,16 @@
               "name": "Briskeby Pilen",
               "driver": "Ö. Kihlström",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 2,
               "name": "Guli Hektor",
               "driver": "M. E. Djuse",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         }
@@ -204,7 +224,7 @@
       "row_price": 1.0,
       "target_budget": 192.0,
       "recommended_rows": 192,
-      "note": "Tidig start ca kl. 11:00. Exempelsystem: 2 × 2 × 4 × 3 × 2 × 2 = 192 rader × 1,00 kr = 192,00 kr.",
+      "note": "Radpris 1,00 kr. 2×2×4×3×2×2 = 192 rader × 1,00 kr = 192,00 kr.",
       "legs": [
         {
           "leg": 1,
@@ -215,14 +235,16 @@
               "name": "Modern Dust",
               "driver": "Odds ~7,02",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 3,
               "name": "Global Heavenly",
               "driver": "Odds ~5,00",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             }
           ]
         },
@@ -235,14 +257,16 @@
               "name": "A-häst 1",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 4,
               "name": "B-häst 2",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         },
@@ -255,28 +279,32 @@
               "name": "Kandidat 1",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 5,
               "name": "Kandidat 2",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 7,
               "name": "Kandidat 3",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 9,
               "name": "Skräll",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "C"
+              "rank": "C",
+              "scratch": false
             }
           ]
         },
@@ -289,21 +317,24 @@
               "name": "Kandidat 1",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 3,
               "name": "Kandidat 2",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 6,
               "name": "Kandidat 3",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         },
@@ -316,14 +347,16 @@
               "name": "Kandidat 1",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 8,
               "name": "Kandidat 2",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         },
@@ -336,14 +369,16 @@
               "name": "Kandidat 1",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "A"
+              "rank": "A",
+              "scratch": false
             },
             {
               "nr": 5,
               "name": "Kandidat 2",
               "driver": "Se startlista",
               "pick": true,
-              "rank": "B"
+              "rank": "B",
+              "scratch": false
             }
           ]
         }

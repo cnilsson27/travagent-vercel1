@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TravAgent (Vercel) – V75 &amp; V64 Radbyggare</title>
+  <title>TravAgent – V75 &amp; V64 Radbyggare</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -24,60 +24,72 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
     header {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
       gap: 12px; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 16px;
     }
     h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 0.9rem; }
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .sub { color: var(--muted); font-size: 0.88rem; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
     button {
       background: var(--card); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600;
+      padding: 8px 13px; border-radius: 8px; cursor: pointer; font-weight: 600;
     }
     button.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    button.primary { background: var(--ok); color: #052e16; border-color: var(--ok); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
     .summary {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px; margin-bottom: 20px;
+      gap: 12px; margin-bottom: 18px;
     }
     .stat {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
     }
-    .stat .label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
-    .stat .value { font-size: 1.35rem; font-weight: 700; margin-top: 4px; }
+    .stat .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; }
+    .stat .value { font-size: 1.32rem; font-weight: 700; margin-top: 4px; }
     .ok { color: var(--ok); }
     .warn { color: var(--warn); }
     .bad { color: var(--bad); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 12px; }
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
     }
-    .card h3 { margin: 0 0 10px; font-size: 1rem; color: var(--accent); }
+    .card h3 { margin: 0 0 10px; font-size: 1rem; color: var(--accent); display: flex; justify-content: space-between; }
     .horse {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 7px 8px; border-radius: 8px; margin-bottom: 6px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 7px 9px; border-radius: 8px; margin-bottom: 6px;
       background: rgba(15, 23, 42, 0.55); border: 1px solid transparent; cursor: pointer;
     }
     .horse.selected { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); }
+    .horse.scratched { opacity: 0.45; text-decoration: line-through; border-color: var(--bad); }
+    .meta { display: flex; gap: 6px; align-items: center; }
     .badge {
       font-size: 0.72rem; font-weight: 700; padding: 2px 7px; border-radius: 99px;
       background: var(--border); color: var(--text);
     }
-    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .note { color: var(--muted); font-size: 0.88rem; margin: 10px 0 16px; }
-    footer { margin-top: 28px; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--border); padding-top: 12px; }
+    .stryk-btn {
+      font-size: 0.7rem; padding: 2px 7px; border-radius: 6px; background: transparent;
+      border: 1px solid var(--border); color: var(--muted);
+    }
+    .log {
+      margin-top: 18px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px 14px; font-size: 0.86rem; color: var(--muted);
+      white-space: pre-wrap;
+    }
+    .note { color: var(--muted); font-size: 0.88rem; margin: 8px 0 14px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div>
-        <h1>TravAgent – V75 &amp; V64</h1>
-        <div class="sub" id="statusLine">Laddar från /api/travdata...</div>
+        <h1>TravAgent – V75 &amp; V64 Radbyggare</h1>
+        <div class="sub" id="statusLine">Laddar...</div>
       </div>
-      <div>
-        <button onclick="init()">Uppdatera nu</button>
+      <div class="toolbar">
+        <button class="primary" id="runAgentBtn" onclick="runAgent()">Kör Agent &amp; Källor</button>
+        <button onclick="balanceTo192()">Anpassa till 192 kr</button>
         <button onclick="exportJson()">Exportera JSON</button>
       </div>
     </header>
@@ -94,42 +106,30 @@
     <div class="note" id="roundNote"></div>
     <div class="grid" id="legs"></div>
 
-    <div class="actions">
-      <button onclick="init()">Återställ rekommenderad 192 kr-rad</button>
-    </div>
-
-    <footer>
-      API: <code>/api/travdata</code> · Cron: <code>/api/cron</code> (11:00 &amp; 17:30 UTC).
-      Tänk på att travspel innebär risk och att sena strykningar kan ändra spelvärdet.
-    </footer>
+    <div class="log" id="agentLog">Redo. Klicka på en häst för att markera/avmarkera, eller "Stryk" vid sen strykning.</div>
   </div>
 
   <script>
-    const FALLBACK_DATA = {"updated_at": "2026-12-23T16:40:00+01:00", "sources": ["ATG (atg.se)", "SverigeTravet (sverigetravet.se)", "Farsans Trav (farsanstrav.se)", "Nästagångare (nastagangare.se)"], "rounds": [{"id": "v75-bollnas-2026-12-23", "game": "V75", "track": "Bollnäs", "date": "2026-12-23", "start_time": "20:00", "row_price": 0.6, "target_budget": 192.0, "recommended_rows": 320, "note": "Radpris 0,60 kr (gäller sedan 28 november 2026). 320 rader × 0,60 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V75-1 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Diamond Jackie", "driver": "M. E. Djuse", "pick": true, "rank": "A"}, {"nr": 5, "name": "Monnier Mearas", "driver": "M. A. Djuse", "pick": true, "rank": "A"}, {"nr": 7, "name": "Global Good Girl", "driver": "Ö. Kihlström", "pick": true, "rank": "B"}, {"nr": 12, "name": "Danceinthedark F.", "driver": "U. Ohlsson", "pick": true, "rank": "B"}]}, {"leg": 2, "title": "V75-2 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (välj efter slutlig streckprocent)", "driver": "Ej fastställd", "pick": true, "rank": "A"}]}, {"leg": 3, "title": "V75-3 · 3 140 m Volt", "horses": [{"nr": 2, "name": "Frida S.H.", "driver": "Ö. Kihlström", "pick": true, "rank": "A"}, {"nr": 5, "name": "Light the Lamp", "driver": "M. E. Djuse", "pick": true, "rank": "B"}]}, {"leg": 4, "title": "V75-4 · 2 140 m Auto", "horses": [{"nr": 3, "name": "Esposito", "driver": "M. E. Djuse", "pick": true, "rank": "A"}, {"nr": 5, "name": "Ajlexes Hans", "driver": "T. Pettersson", "pick": true, "rank": "B"}, {"nr": 7, "name": "Santos de Castella", "driver": "U. Ohlsson", "pick": true, "rank": "B"}, {"nr": 9, "name": "Currency Artist", "driver": "R. N. Skoglund", "pick": true, "rank": "C"}]}, {"leg": 5, "title": "V75-5 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (favorit/spetshäst)", "driver": "Ej fastställd", "pick": true, "rank": "A"}]}, {"leg": 6, "title": "V75-6 · 2 140 m Volt", "horses": [{"nr": 3, "name": "Rienzi Boko", "driver": "M. A. Djuse", "pick": true, "rank": "A"}, {"nr": 6, "name": "Rocket", "driver": "U. Ohlsson", "pick": true, "rank": "B"}, {"nr": 7, "name": "Pacefull", "driver": "M. E. Djuse", "pick": true, "rank": "B"}, {"nr": 9, "name": "Valeria Vici", "driver": "J. Kontio", "pick": true, "rank": "C"}, {"nr": 13, "name": "Gipsy Moth", "driver": "Ö. Kihlström", "pick": true, "rank": "C"}]}, {"leg": 7, "title": "V75-7 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Briskeby Pilen", "driver": "Ö. Kihlström", "pick": true, "rank": "A"}, {"nr": 2, "name": "Guli Hektor", "driver": "M. E. Djuse", "pick": true, "rank": "B"}]}]}, {"id": "v64-arhus-2026-12-24", "game": "V64", "track": "Århus", "date": "2026-12-24", "start_time": "11:00", "row_price": 1.0, "target_budget": 192.0, "recommended_rows": 192, "note": "Tidig start ca kl. 11:00. Exempelsystem: 2 × 2 × 4 × 3 × 2 × 2 = 192 rader × 1,00 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V64-1 · 2 000 m Volt", "horses": [{"nr": 1, "name": "Modern Dust", "driver": "Odds ~7,02", "pick": true, "rank": "A"}, {"nr": 3, "name": "Global Heavenly", "driver": "Odds ~5,00", "pick": true, "rank": "A"}]}, {"leg": 2, "title": "V64-2 · Gardering 2 hästar", "horses": [{"nr": 1, "name": "A-häst 1", "driver": "Se startlista", "pick": true, "rank": "A"}, {"nr": 4, "name": "B-häst 2", "driver": "Se startlista", "pick": true, "rank": "B"}]}, {"leg": 3, "title": "V64-3 · Gardering 4 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A"}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B"}, {"nr": 7, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B"}, {"nr": 9, "name": "Skräll", "driver": "Se startlista", "pick": true, "rank": "C"}]}, {"leg": 4, "title": "V64-4 · Gardering 3 hästar", "horses": [{"nr": 1, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A"}, {"nr": 3, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B"}, {"nr": 6, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B"}]}, {"leg": 5, "title": "V64-5 · Gardering 2 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A"}, {"nr": 8, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B"}]}, {"leg": 6, "title": "V64-6 · Gardering 2 hästar", "horses": [{"nr": 4, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A"}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B"}]}]}]};
-    let APP_DATA = FALLBACK_DATA;
+    const FALLBACK_DATA = {"updated_at": "2026-12-23T18:12:00+01:00", "storage_mode": "static_fallback_or_github_api", "sources": ["ATG (atg.se)", "SverigeTravet (sverigetravet.se)", "Farsans Trav (farsanstrav.se)", "Nästagångare (nastagangare.se)"], "rounds": [{"id": "v75-bollnas-2026-12-23", "game": "V75", "track": "Bollnäs", "date": "2026-12-23", "start_time": "20:00", "row_price": 0.6, "target_budget": 192.0, "recommended_rows": 320, "note": "Radpris 0,60 kr. 4×1×2×4×1×5×2 = 320 rader × 0,60 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V75-1 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Diamond Jackie", "driver": "M. E. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Monnier Mearas", "driver": "M. A. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 7, "name": "Global Good Girl", "driver": "Ö. Kihlström", "pick": true, "rank": "B", "scratch": false}, {"nr": 12, "name": "Danceinthedark F.", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 2, "title": "V75-2 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (slutlig streckprocent)", "driver": "Ej fastställd", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 3, "title": "V75-3 · 3 140 m Volt", "horses": [{"nr": 2, "name": "Frida S.H.", "driver": "Ö. Kihlström", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Light the Lamp", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 4, "title": "V75-4 · 2 140 m Auto", "horses": [{"nr": 3, "name": "Esposito", "driver": "M. E. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Ajlexes Hans", "driver": "T. Pettersson", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Santos de Castella", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Currency Artist", "driver": "R. N. Skoglund", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 5, "title": "V75-5 · 1 640 m Volt", "horses": [{"nr": 1, "name": "Spik (favorit/spetshäst)", "driver": "Ej fastställd", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 6, "title": "V75-6 · 2 140 m Volt", "horses": [{"nr": 3, "name": "Rienzi Boko", "driver": "M. A. Djuse", "pick": true, "rank": "A", "scratch": false}, {"nr": 6, "name": "Rocket", "driver": "U. Ohlsson", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Pacefull", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Valeria Vici", "driver": "J. Kontio", "pick": true, "rank": "C", "scratch": false}, {"nr": 13, "name": "Gipsy Moth", "driver": "Ö. Kihlström", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 7, "title": "V75-7 · 2 140 m Auto", "horses": [{"nr": 1, "name": "Briskeby Pilen", "driver": "Ö. Kihlström", "pick": true, "rank": "A", "scratch": false}, {"nr": 2, "name": "Guli Hektor", "driver": "M. E. Djuse", "pick": true, "rank": "B", "scratch": false}]}]}, {"id": "v64-arhus-2026-12-24", "game": "V64", "track": "Århus", "date": "2026-12-24", "start_time": "11:00", "row_price": 1.0, "target_budget": 192.0, "recommended_rows": 192, "note": "Radpris 1,00 kr. 2×2×4×3×2×2 = 192 rader × 1,00 kr = 192,00 kr.", "legs": [{"leg": 1, "title": "V64-1 · 2 000 m Volt", "horses": [{"nr": 1, "name": "Modern Dust", "driver": "Odds ~7,02", "pick": true, "rank": "A", "scratch": false}, {"nr": 3, "name": "Global Heavenly", "driver": "Odds ~5,00", "pick": true, "rank": "A", "scratch": false}]}, {"leg": 2, "title": "V64-2 · Gardering 2 hästar", "horses": [{"nr": 1, "name": "A-häst 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 4, "name": "B-häst 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 3, "title": "V64-3 · Gardering 4 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 7, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 9, "name": "Skräll", "driver": "Se startlista", "pick": true, "rank": "C", "scratch": false}]}, {"leg": 4, "title": "V64-4 · Gardering 3 hästar", "horses": [{"nr": 1, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 3, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}, {"nr": 6, "name": "Kandidat 3", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 5, "title": "V64-5 · Gardering 2 hästar", "horses": [{"nr": 2, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 8, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}, {"leg": 6, "title": "V64-6 · Gardering 2 hästar", "horses": [{"nr": 4, "name": "Kandidat 1", "driver": "Se startlista", "pick": true, "rank": "A", "scratch": false}, {"nr": 5, "name": "Kandidat 2", "driver": "Se startlista", "pick": true, "rank": "B", "scratch": false}]}]}]};
+    let APP_DATA = structuredClone(FALLBACK_DATA);
     let activeIndex = 0;
 
     async function init() {
       try {
         const res = await fetch('/api/travdata?t=' + Date.now());
-        if (!res.ok) throw new Error('API HTTP ' + res.status);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         APP_DATA = await res.json();
         document.getElementById('statusLine').textContent =
-          'Live via /api/travdata · Uppdaterad: ' + (APP_DATA.updated_at || 'okänd');
+          `Live via /api/travdata · Läge: ${APP_DATA.storage_mode || 'standard'} · Uppdaterad: ${APP_DATA.updated_at || 'okänd'}`;
       } catch (e) {
-        try {
-          const res2 = await fetch('./data.json?t=' + Date.now());
-          if (!res2.ok) throw new Error('data.json HTTP ' + res2.status);
-          APP_DATA = await res2.json();
-          document.getElementById('statusLine').textContent =
-            'Laddad från data.json · Uppdaterad: ' + (APP_DATA.updated_at || 'okänd');
-        } catch (e2) {
-          APP_DATA = FALLBACK_DATA;
-          document.getElementById('statusLine').textContent =
-            'Visar inbäddad standarddata (fallback)';
-        }
+        APP_DATA = structuredClone(FALLBACK_DATA);
+        document.getElementById('statusLine').textContent = 'Visar lokal fallback-data';
       }
       render();
+    }
+
+    function activeLegsCount(leg) {
+      return leg.horses.filter(h => h.pick && !h.scratch).length;
     }
 
     function render() {
@@ -154,20 +154,42 @@
         const card = document.createElement('div');
         card.className = 'card';
         const h3 = document.createElement('h3');
-        h3.textContent = leg.title;
+        h3.innerHTML = `<span>${leg.title}</span><span class="badge">${activeLegsCount(leg)} valda</span>`;
         card.appendChild(h3);
 
         leg.horses.forEach((h) => {
           const row = document.createElement('div');
-          row.className = 'horse' + (h.pick ? ' selected' : '');
-          row.onclick = () => { h.pick = !h.pick; updateTotals(); row.classList.toggle('selected'); };
+          const cls = ['horse'];
+          if (h.scratch) cls.push('scratched');
+          else if (h.pick) cls.push('selected');
+          row.className = cls.join(' ');
+          row.onclick = () => {
+            if (h.scratch) return;
+            h.pick = !h.pick;
+            render();
+          };
+
+          const btn = document.createElement('button');
+          btn.className = 'stryk-btn';
+          btn.textContent = h.scratch ? 'Återställ' : 'Stryk';
+          btn.onclick = (ev) => {
+            ev.stopPropagation();
+            h.scratch = !h.scratch;
+            if (h.scratch) h.pick = false;
+            render();
+          };
+
           row.innerHTML = `
             <div>
               <strong>${h.nr}</strong> ${h.name}
               <div class="sub">${h.driver || ''}</div>
             </div>
-            <span class="badge">${h.rank || ''}</span>
           `;
+          const meta = document.createElement('div');
+          meta.className = 'meta';
+          meta.innerHTML = `<span class="badge">${h.rank || ''}</span>`;
+          meta.appendChild(btn);
+          row.appendChild(meta);
           card.appendChild(row);
         });
         legsEl.appendChild(card);
@@ -179,14 +201,70 @@
       const round = APP_DATA.rounds[activeIndex];
       let rows = 1;
       for (const leg of round.legs) {
-        const count = leg.horses.filter(h => h.pick).length;
-        rows *= count;
+        rows *= activeLegsCount(leg);
       }
       const cost = rows * round.row_price;
       document.getElementById('rowCount').textContent = rows.toLocaleString('sv-SE');
       const costEl = document.getElementById('totalCost');
       costEl.textContent = cost.toFixed(2).replace('.', ',') + ' kr';
       costEl.className = 'value ' + (Math.abs(cost - 192) < 0.01 ? 'ok' : cost < 192 ? 'warn' : 'bad');
+    }
+
+    function balanceTo192() {
+      const round = APP_DATA.rounds[activeIndex];
+      const targetRows = Math.round(192 / round.row_price);
+      const currentRows = () => round.legs.reduce((acc, l) => acc * Math.max(1, activeLegsCount(l)), 1);
+
+      for (const leg of round.legs) {
+        if (activeLegsCount(leg) === 0) {
+          const candidate = leg.horses.find(h => !h.scratch) || leg.horses[0];
+          if (candidate) { candidate.scratch = false; candidate.pick = true; }
+        }
+      }
+      for (let i = round.legs.length - 1; i >= 0 && currentRows() > targetRows; i--) {
+        const leg = round.legs[i];
+        while (currentRows() > targetRows && activeLegsCount(leg) > 1) {
+          const last = [...leg.horses].reverse().find(h => h.pick && !h.scratch);
+          if (!last) break;
+          last.pick = false;
+        }
+      }
+      for (const leg of round.legs) {
+        while (currentRows() < targetRows) {
+          const next = leg.horses.find(h => !h.pick && !h.scratch);
+          if (!next) break;
+          next.pick = true;
+        }
+      }
+      render();
+      const finalRows = currentRows();
+      document.getElementById('agentLog').textContent =
+        `Justerade ${round.game} ${round.track} till ${finalRows} rader (${(finalRows * round.row_price).toFixed(2)} kr).`;
+    }
+
+    async function runAgent() {
+      const btn = document.getElementById('runAgentBtn');
+      btn.disabled = true;
+      btn.textContent = 'Kör agent...';
+      try {
+        const res = await fetch('/api/run-agent', { method: 'POST' });
+        const payload = await res.json();
+        if (payload.data && Array.isArray(payload.data.rounds)) {
+          APP_DATA = payload.data;
+          render();
+        }
+        document.getElementById('agentLog').textContent = JSON.stringify({
+          status: payload.status,
+          agent_mode: payload.agent_mode,
+          persistence: payload.persistence,
+          checks: payload.checks
+        }, null, 2);
+      } catch (e) {
+        document.getElementById('agentLog').textContent = 'Agentfel: ' + e.message;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Kör Agent & Källor';
+      }
     }
 
     function exportJson() {
