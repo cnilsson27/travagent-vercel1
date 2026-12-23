@@ -285,44 +285,41 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
     if not legs:
         return round_data
 
+    # Välj en mål-faktorisering av target_rows (t.ex. 320 = 4*1*2*4*1*5*2)
+    rank_order = {"A": 0, "B": 1, "C": 2}
+    caps = []
     for leg in legs:
-        horses = leg.get("horses", [])
-        active = [h for h in horses if h.get("pick") and not h.get("scratch")]
-        if not active:
-            non_scratched = [h for h in horses if not h.get("scratch")]
-            chosen = non_scratched[0] if non_scratched else (horses[0] if horses else None)
-            if chosen:
-                chosen["scratch"] = False
-                chosen["pick"] = True
+        available = [h for h in leg.get("horses", []) if not h.get("scratch")]
+        caps.append(len(available))
 
-    def current_rows() -> int:
-        total = 1
-        for leg in legs:
-            active = [h for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")]
-            total *= max(1, len(active))
-        return total
+    # Gredigt + rekursivt försök att hitta exakt produkt == target_rows
+    def find_counts(idx: int, remaining: int) -> list[int] | None:
+        if idx == len(legs):
+            return [] if remaining == 1 else None
+        max_k = min(caps[idx], remaining)
+        for k in range(max_k, 0, -1):
+            if remaining % k == 0:
+                rest = find_counts(idx + 1, remaining // k)
+                if rest is not None:
+                    return [k] + rest
+        return None
 
-    for leg in reversed(legs):
-        while current_rows() > target_rows:
-            active = [h for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")]
-            if len(active) <= 1:
-                break
-            c_or_b = [h for h in active if h.get("rank") != "A"]
-            victim = c_or_b[-1] if c_or_b else active[-1]
-            victim["pick"] = False
-
-    for leg in legs:
-        while current_rows() < target_rows:
+    counts = find_counts(0, target_rows)
+    if counts is not None:
+        for leg, k in zip(legs, counts):
             horses = leg.get("horses", [])
-            unpicked = [h for h in horses if not h.get("pick") and not h.get("scratch")]
-            if not unpicked:
-                break
-            unpicked.sort(key=lambda h: {"A": 0, "B": 1, "C": 2}.get(h.get("rank", "C"), 3))
-            unpicked[0]["pick"] = True
+            for h in horses:
+                h["pick"] = False
+            available = [h for h in horses if not h.get("scratch")]
+            available.sort(key=lambda h: rank_order.get(h.get("rank", "C"), 3))
+            for h in available[:k]:
+                h["pick"] = True
 
-    round_data["recommended_rows"] = current_rows()
+    total = 1
+    for leg in legs:
+        total *= max(1, sum(1 for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")))
+    round_data["recommended_rows"] = total
     return round_data
-
 
 def _clean_json_text(text: str) -> str:
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip(), flags=re.MULTILINE).strip()
