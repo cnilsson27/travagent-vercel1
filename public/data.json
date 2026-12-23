@@ -715,8 +715,8 @@
               "nr": 1,
               "name": "Briskeby Pilen",
               "driver": "Örjan Kihlström",
-              "pick": true,
-              "rank": "A",
+              "pick": false,
+              "rank": "B",
               "scratch": false
             },
             {
@@ -763,7 +763,7 @@
               "nr": 7,
               "name": "Bleke Borken",
               "driver": "Noralf Braekken",
-              "pick": false,
+              "pick": true,
               "rank": "A",
               "scratch": false
             },
@@ -1381,7 +1381,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T19:09:34.946661+00:00",
+  "updated_at": "2026-12-23T19:12:47.212209+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "atg_rounds_fetched": 2,
   "source_health": {
