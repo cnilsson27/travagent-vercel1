@@ -598,6 +598,130 @@ def run_ai_agent(
 
     return base_data, "deterministic_fallback_no_api_key"
 
+def apply_leg_counts(round_data: dict[str, Any], counts: list[int], boosts: dict[int, set[int]] | None = None) -> dict[str, Any]:
+    rank_order = {"A": 0, "B": 1, "C": 2}
+    legs = round_data.get("legs", [])
+    boosts = boosts or {}
+    for leg, k in zip(legs, counts):
+        lnum = int(leg.get("leg", 0) or 0)
+        boosted = boosts.get(lnum, set())
+        horses = leg.get("horses", [])
+        for h in horses:
+            h["pick"] = False
+        available = [h for h in horses if not h.get("scratch")]
+        available.sort(
+            key=lambda h: (
+                0 if h.get("nr") in boosted and h.get("rank") != "C" else 1,
+                rank_order.get(h.get("rank", "C"), 3),
+                0 if h.get("nr") in boosted else 1,
+                -(h.get("share_pct") or 0.0),
+                h.get("odds") if isinstance(h.get("odds"), (int, float)) else 999.0,
+            )
+        )
+        for h in available[:k]:
+            h["pick"] = True
+    total = 1
+    for leg in legs:
+        total *= max(1, sum(1 for h in leg.get("horses", []) if h.get("pick") and not h.get("scratch")))
+    round_data["recommended_rows"] = total
+    return round_data
+
+
+def run_coupon_optimizer_agent(round_data: dict[str, Any]) -> tuple[dict[str, Any], str]:
+    """Steg 2: Value/Spik-agent & Systemkonstruktör som optimerar 192 kr-strukturen per omgång."""
+    gemini_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
+    if not gemini_key:
+        return balance_round_to_192(round_data), "optimizer_skipped_no_key"
+
+    row_price = float(round_data.get("row_price", 0.6))
+    target_rows = int(round(TARGET_BUDGET_SEK / row_price))
+    legs = round_data.get("legs", [])
+    if not legs:
+        return round_data, "optimizer_skipped_no_legs"
+
+    caps = [sum(1 for h in leg.get("horses", []) if not h.get("scratch")) for leg in legs]
+    compact = []
+    for leg, cap in zip(legs, caps):
+        top_horses = sorted(
+            [h for h in leg.get("horses", []) if not h.get("scratch")],
+            key=lambda h: ({"A": 0, "B": 1, "C": 2}.get(h.get("rank", "C"), 3), -(h.get("share_pct") or 0.0)),
+        )[:6]
+        compact.append({
+            "leg": leg.get("leg"),
+            "max_horses": cap,
+            "top": [
+                {
+                    "nr": h.get("nr"),
+                    "name": h.get("name"),
+                    "rank": h.get("rank"),
+                    "share_pct": h.get("share_pct"),
+                    "shoes": h.get("shoes"),
+                    "form": h.get("form"),
+                }
+                for h in top_horses
+            ],
+        })
+
+    prompt = (
+        f"Du är systemkonstruktör och spelvärdesagent för {round_data.get('game')} ({round_data.get('track')}). "
+        f"Välj antal hästar per avdelning så att PRODUKTEN blir EXAKT {target_rows} rader (= 192,00 kr). "
+        "Lägg spik (1) där det finns en tydlig A-häst med bra värde/streck. Gardera brett i öppna lopp. "
+        "Håll varje tal mellan 1 och max_horses för respektive avdelning. "
+        "Valfritt: ange 'boosts' med skräll/value-hästar (nr) som ska prioriteras vid uttag. "
+        "Svara ENDAST med JSON: "
+        "{\"counts\":[...],\"strategy\":\"kort motivering max 14 ord\",\"boosts\":[{\"leg\":1,\"nr\":3}]}\n\n"
+        f"AVDELNINGAR={json.dumps(compact, ensure_ascii=False)}"
+    )
+
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+    url = (
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        f"?key={urllib.parse.quote(gemini_key)}"
+    )
+    try:
+        status, body, ok = _http_request(
+            url,
+            method="POST",
+            json_body={
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 512},
+            },
+            timeout=12,
+        )
+        if not ok:
+            return balance_round_to_192(round_data), f"optimizer_fallback_http_{status}"
+        payload = json.loads(body)
+        text = payload["candidates"][0]["content"]["parts"][0]["text"]
+        parsed = json.loads(_clean_json_text(text))
+        counts = parsed.get("counts")
+        if not isinstance(counts, list) or len(counts) != len(legs):
+            return balance_round_to_192(round_data), "optimizer_fallback_bad_len"
+
+        counts_int = [int(c) for c in counts]
+        prod = 1
+        for c, cap in zip(counts_int, caps):
+            if c < 1 or c > cap:
+                return balance_round_to_192(round_data), "optimizer_fallback_out_of_bounds"
+            prod *= c
+
+        if prod != target_rows:
+            return balance_round_to_192(round_data), f"optimizer_fallback_prod_{prod}"
+
+        boosts_map: dict[int, set[int]] = {}
+        for b in (parsed.get("boosts") or []):
+            if isinstance(b, dict) and b.get("leg") is not None and b.get("nr") is not None:
+                boosts_map.setdefault(int(b["leg"]), set()).add(int(b["nr"]))
+
+        round_data = apply_leg_counts(round_data, counts_int, boosts_map)
+        strategy = str(parsed.get("strategy") or "").strip()
+        if strategy:
+            round_data["optimizer_strategy"] = strategy[:140]
+            round_data["note"] = f"{round_data.get('note', '')} | Strategi: {strategy[:120]}".strip(" |")
+        return round_data, f"optimizer_ok:{'x'.join(str(c) for c in counts_int)}"
+    except Exception as exc:
+        return balance_round_to_192(round_data), f"optimizer_fallback_err:{str(exc)[:60]}"
+
+
 def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
     token = os.getenv("GITHUB_TOKEN", "").strip()
     repo = os.getenv("GITHUB_REPO", "").strip()
@@ -657,26 +781,28 @@ def execute_pipeline() -> dict[str, Any]:
         return {
             "status": "blocked_by_placeholder_hook",
             "reason": ph_msg,
-            "agent_mode": agent_mode,
+            "agent_mode": agent_mode, "optimizer_modes": optimizer_modes,
         }
 
     checks = []
     balanced_rounds = []
+    optimizer_modes: dict[str, str] = {}
     for r in candidate.get("rounds", []):
-        r = balance_round_to_192(r)
+        r, opt_mode = run_coupon_optimizer_agent(r)
+        optimizer_modes[str(r.get('id'))] = opt_mode
         ok, msg, rows, cost = hook_validate_budget(r)
         checks.append({"round": r.get("id"), "ok": ok, "rows": rows, "cost": cost, "message": msg})
         if not ok:
             return {
                 "status": "blocked_by_budget_hook",
-                "agent_mode": agent_mode,
+                "agent_mode": agent_mode, "optimizer_modes": optimizer_modes,
                 "checks": checks,
             }
         balanced_rounds.append(r)
 
     candidate["rounds"] = balanced_rounds
     candidate["updated_at"] = datetime.now(timezone.utc).isoformat()
-    candidate["agent_mode"] = agent_mode
+    candidate["agent_mode"] = agent_mode`n    candidate["optimizer_modes"] = optimizer_modes
     candidate["atg_rounds_fetched"] = len(atg_rounds)
     candidate["source_health"] = {
         k: {
@@ -694,7 +820,7 @@ def execute_pipeline() -> dict[str, Any]:
     candidate["storage_mode"] = "github_api_persisted" if persistence.get("persisted") else "ephemeral_memory"
     return {
         "status": "ok",
-        "agent_mode": agent_mode,
+        "agent_mode": agent_mode, "optimizer_modes": optimizer_modes,
         "debug": {
             "data_file_exists": DATA_FILE.exists(),
             "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()),
