@@ -21,7 +21,7 @@
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "ATG racinginfo (V75_2026-12-23_12_5) + form/skor/odds/streck-analys.",
+      "note": "ATG racinginfo (V75_2026-12-23_12_5) + form/skor/odds/streck-analys. | Strategi: Spik på starka favoriter, gardera de öppna loppen intelligent för rätt värde.",
       "legs": [
         {
           "leg": 1,
@@ -57,7 +57,7 @@
               "nr": 3,
               "name": "Olivia Greenwood",
               "driver": "Fredrik Plassen",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -82,13 +82,13 @@
               "name": "Monnier Mearas",
               "driver": "Magnus A Djuse",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
               "odds": null,
               "share_pct": 24.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,6",
-              "note": "Hög bettprocent och stark form"
+              "note": "Mest spelad och stark favorit"
             },
             {
               "nr": 6,
@@ -154,7 +154,7 @@
               "nr": 11,
               "name": "Tactic Lane",
               "driver": "Rikard N Skoglund",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -259,13 +259,13 @@
               "name": "Kalida",
               "driver": "Jorma Kontio",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
               "odds": null,
               "share_pct": 30.1,
               "shoes": "F:S*/B:S",
               "form": "M 1.27,3",
-              "note": "Favorit i omgången med chans"
+              "note": "Högst spelprocent och bra form"
             },
             {
               "nr": 8,
@@ -283,7 +283,7 @@
               "nr": 9,
               "name": "Dhyana S.",
               "driver": "Mats E Djuse",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -343,7 +343,7 @@
               "nr": 14,
               "name": "Sjö Kosa",
               "driver": "Marcus Lilius",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -423,7 +423,7 @@
               "nr": 5,
               "name": "Light the Lamp",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -502,7 +502,7 @@
               "share_pct": 52.9,
               "shoes": "F:S/B:S",
               "form": "L 1.13,3",
-              "note": "Omgångens storfavorit och spik"
+              "note": "Omgångens största streckfavorit"
             },
             {
               "nr": 12,
@@ -605,14 +605,14 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.3,
-              "shoes": "F:S/B:S",
+              "shoes": "",
               "form": "aM 1.11,2"
             },
             {
               "nr": 5,
               "name": "Ajlexes Hans",
               "driver": "Tomas Pettersson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -667,7 +667,7 @@
               "share_pct": 64.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4",
-              "note": "Tung favorit i avdelningen"
+              "note": "Klassens dominant på strecken"
             }
           ]
         },
@@ -681,7 +681,7 @@
               "nr": 1,
               "name": "Hade Tur",
               "driver": "Marcus Lilius",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -766,13 +766,13 @@
               "name": "Haderian",
               "driver": "Jimmy Jonsson",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
               "odds": null,
               "share_pct": 24.6,
               "shoes": "F:S/B:S",
               "form": "M 1.28,6",
-              "note": "Meest spelade i kallblodsloppet"
+              "note": "Spetsfavorit och mest betrodd"
             },
             {
               "nr": 9,
@@ -850,7 +850,7 @@
               "nr": 15,
               "name": "Grevinnan Stöen",
               "driver": "Henrik Kihle",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -894,7 +894,7 @@
               "nr": 3,
               "name": "Rienzi Boko",
               "driver": "Magnus A Djuse",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -954,7 +954,7 @@
               "nr": 8,
               "name": "I'm a Bad Boy",
               "driver": "Oskar Kylin Blom",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -990,7 +990,7 @@
               "nr": 11,
               "name": "Lover Boy",
               "driver": "Fredrik Plassen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1058,7 +1058,7 @@
               "nr": 1,
               "name": "Briskeby Pilen",
               "driver": "Örjan Kihlström",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -1070,7 +1070,7 @@
               "nr": 2,
               "name": "Guli Hektor",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1082,7 +1082,7 @@
               "nr": 3,
               "name": "Klack Vidar",
               "driver": "Oskar Kylin Blom",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1094,7 +1094,7 @@
               "nr": 4,
               "name": "Guldhagens Pirat",
               "driver": "Ulf Ohlsson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1200,7 +1200,8 @@
             }
           ]
         }
-      ]
+      ],
+      "optimizer_strategy": "Spik på starka favoriter, gardera de öppna loppen intelligent för rätt värde."
     },
     {
       "id": "v64-V64_2026-12-24_54_1",
@@ -1211,7 +1212,7 @@
       "row_price": 1.0,
       "target_budget": 192.0,
       "recommended_rows": 192,
-      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys. | Strategi: Spikar Le Mans och Daniella Gardenia, garderar övriga jämna lopp.",
+      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys. | Strategi: Spik på Le Mans och Daniella Gardenia, gardera övriga lopp smart.",
       "legs": [
         {
           "leg": 1,
@@ -1259,7 +1260,7 @@
               "nr": 4,
               "name": "Murphy's Law",
               "driver": "Kasper Foget",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1319,7 +1320,7 @@
               "nr": 9,
               "name": "Thorin E P",
               "driver": "Morten Friis",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1347,7 +1348,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.3,
+              "share_pct": 5.2,
               "shoes": "F:S/B:S",
               "form": "M 1.19,3"
             },
@@ -1447,7 +1448,7 @@
               "nr": 5,
               "name": "Legacy P",
               "driver": "Jeppe Juel",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1755,7 +1756,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.1,
+              "share_pct": 6.0,
               "shoes": "",
               "form": "aM 1.14,7"
             },
@@ -1767,7 +1768,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 69.9,
+              "share_pct": 70.0,
               "shoes": "F:BF/B:S*",
               "form": "aM 1.13,9"
             },
@@ -1835,7 +1836,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 27.7,
+              "share_pct": 27.8,
               "shoes": "F:BF/B:BF",
               "form": "aK 1.12,4"
             },
@@ -1923,7 +1924,7 @@
               "nr": 1,
               "name": "Jeteye Boom Bay",
               "driver": "Jeppe Rask",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1983,7 +1984,7 @@
               "nr": 6,
               "name": "Gogo Gucci",
               "driver": "Casper M. Nielsen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1995,7 +1996,7 @@
               "nr": 7,
               "name": "Moses di Quattro",
               "driver": "Jeppe Juel",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -2007,7 +2008,7 @@
               "nr": 8,
               "name": "Houdini Shadow",
               "driver": "Kasper Foget",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -2019,7 +2020,7 @@
               "nr": 9,
               "name": "Hendrix",
               "driver": "Morten Friis",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -2042,14 +2043,14 @@
           ]
         }
       ],
-      "optimizer_strategy": "Spikar Le Mans och Daniella Gardenia, garderar övriga jämna lopp."
+      "optimizer_strategy": "Spik på Le Mans och Daniella Gardenia, gardera övriga lopp smart."
     }
   ],
-  "updated_at": "2026-12-23T20:47:37.728412+00:00",
+  "updated_at": "2026-12-23T20:50:19.872659+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "optimizer_modes": {
-    "v75-V75_2026-12-23_12_5": "optimizer_fallback_http_503",
-    "v64-V64_2026-12-24_54_1": "optimizer_ok:4x4x1x1x4x3"
+    "v75-V75_2026-12-23_12_5": "optimizer_ok:4x4x1x1x4x5x1",
+    "v64-V64_2026-12-24_54_1": "optimizer_ok:2x3x1x1x4x8"
   },
   "atg_rounds_fetched": 2,
   "source_health": {
