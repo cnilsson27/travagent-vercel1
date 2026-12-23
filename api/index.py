@@ -111,47 +111,35 @@ def _http_request(
 
 
 def _extract_shoe_summary(horse_obj: dict[str, Any], start_obj: dict[str, Any]) -> str:
-    shoe_info = horse_obj.get("shoeInfo") or start_obj.get("shoeInfo") or horse_obj.get("shoes") or start_obj.get("shoes") or {}
+    shoe_info = (
+        start_obj.get("shoes")
+        or horse_obj.get("shoes")
+        or start_obj.get("shoeInfo")
+        or horse_obj.get("shoeInfo")
+        or {}
+    )
     if isinstance(shoe_info, dict):
+        if shoe_info.get("reported") is False:
+            return ""
         front = shoe_info.get("front") or {}
         back = shoe_info.get("back") or {}
+
         def _side(d: Any) -> str:
             if not isinstance(d, dict):
                 return "?"
-            if d.get("shoe") is False or d.get("barefoot") is True:
+            has_shoe = d.get("hasShoe")
+            if has_shoe is None:
+                has_shoe = d.get("shoe")
+            if has_shoe is False or d.get("barefoot") is True:
                 tag = "BF"
-            elif d.get("shoe") is True:
+            elif has_shoe is True:
                 tag = "S"
             else:
                 tag = "?"
             return tag + ("*" if d.get("changed") else "")
+
         return f"F:{_side(front)}/B:{_side(back)}"
     return str(shoe_info).strip()
-
-
-def _format_record_time(val: Any) -> str:
-    if isinstance(val, dict):
-        m = val.get("minutes")
-        s = val.get("seconds")
-        t = val.get("tenths")
-        if m is not None and s is not None:
-            sec = f"{int(s):02d}" if int(m) > 0 else f"{int(s)}"
-            tenth = f",{int(t)}" if t is not None else ""
-            return f"{int(m)}.{sec}{tenth}"
-    if val is None:
-        return ""
-    raw = str(val).strip()
-    if raw.startswith("{") and "minutes" in raw:
-        m_match = re.search(r"['\"]?minutes['\"]?\s*:\s*(\d+)", raw)
-        s_match = re.search(r"['\"]?seconds['\"]?\s*:\s*(\d+)", raw)
-        t_match = re.search(r"['\"]?tenths['\"]?\s*:\s*(\d+)", raw)
-        if m_match and s_match:
-            m_i = int(m_match.group(1))
-            s_i = int(s_match.group(1))
-            t_s = f",{int(t_match.group(1))}" if t_match else ""
-            return f"{m_i}.{s_i:02d}{t_s}" if m_i > 0 else f"{s_i}{t_s}"
-    return raw
-
 
 def _extract_form_summary(horse_obj: dict[str, Any]) -> str:
     record = horse_obj.get("record") or {}
