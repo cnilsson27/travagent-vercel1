@@ -125,7 +125,15 @@
           btn.className = 'stryk-btn';
           btn.textContent = h.scratch ? 'Återställ' : 'Stryk';
           btn.onclick = (ev) => { ev.stopPropagation(); h.scratch = !h.scratch; if (h.scratch) h.pick = false; render(); };
-          row.innerHTML = `<div><strong>${h.nr}</strong> ${h.name}<div class="sub">${h.driver || ''}</div></div>`;
+          const metaBits = [
+            h.driver || '',
+            h.share_pct != null ? `${h.share_pct}%` : '',
+            h.odds != null ? `odds ${h.odds}` : '',
+            h.shoes && h.shoes !== 'F:?/B:?' ? h.shoes : '',
+            h.form || ''
+          ].filter(Boolean).join(' · ');
+          const noteLine = h.note ? `<div class="sub" style="color:#cbd5e1;">${h.note}</div>` : '';
+          row.innerHTML = `<div><strong>${h.nr}</strong> ${h.name}<div class="sub">${metaBits}</div>${noteLine}</div>`;
           const meta = document.createElement('div');
           meta.style.display = 'flex'; meta.style.gap = '6px'; meta.style.alignItems = 'center';
           meta.innerHTML = `<span class="badge">${h.rank || ''}</span>`;
