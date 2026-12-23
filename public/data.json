@@ -1,454 +1,150 @@
 {
-  "data_status": "atg_live_api",
-  "storage_mode": "embedded_seed",
+  "updated_at": "2026-12-23T19:33:00+01:00",
+  "data_status": "seed_awaiting_live_sync",
+  "storage_mode": "static_seed",
   "sources": [
-    "https://www.atg.se/spel",
-    "https://www.sverigetravet.se/",
-    "https://www.travsport.se/",
-    "https://www.travronden.se/",
-    "https://www.farsanstrav.se/",
-    "https://www.nastagangare.se/",
-    "https://www.aftonbladet.se/sportbladet/trav365",
-    "https://www.expressen.se/sport/trav/"
+    "ATG API (atg.se/services/racing/v1)",
+    "ATG (atg.se/spel)",
+    "SverigeTravet (sverigetravet.se)",
+    "Svensk Travsport (travsport.se)",
+    "Travronden (travronden.se)",
+    "Farsans Trav (farsanstrav.se)",
+    "Nästagångare (nastagangare.se)",
+    "Trav365 (aftonbladet.se/sportbladet/trav365)",
+    "Expressen Trav (expressen.se/sport/trav/)"
   ],
   "rounds": [
     {
-      "id": "v75-V75_2026-12-23_12_5",
+      "id": "v75-seed",
       "game": "V75",
-      "track": "Bollnäs",
+      "track": "Väntar på ATG-synk",
       "date": "2026-12-23",
-      "start_time": "20:30",
+      "start_time": "20:00",
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "Hämtad från ATG racinginfo API (V75_2026-12-23_12_5). Strykningar markerade automatiskt.",
+      "note": "Startmall (0,60 kr/rad, 320 rader = 192,00 kr). Klicka Kör Agent & ATG för att hämta skarp startlista.",
       "legs": [
         {
           "leg": 1,
-          "title": "V75-1 · Stolopp - Spårtrappa Presenteras av GRANITOR",
+          "title": "Avdelning 1",
           "horses": [
             {
               "nr": 1,
-              "name": "Diamond Jackie",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "C",
+              "name": "Häst 1",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
-              "name": "Bohemian Maid",
-              "driver": "Oskar Kylin Blom",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
+              "name": "Häst 2",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "B",
+              "scratch": false
             },
             {
               "nr": 3,
-              "name": "Olivia Greenwood",
-              "driver": "Fredrik Plassen",
+              "name": "Häst 3",
+              "driver": "Kusk",
               "pick": true,
               "rank": "B",
               "scratch": false
             },
             {
               "nr": 4,
-              "name": "Ronja Muscles",
-              "driver": "Marcus Lilius",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Monnier Mearas",
-              "driver": "Magnus A Djuse",
+              "name": "Häst 4",
+              "driver": "Kusk",
               "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Wing Profile",
-              "driver": "Jorma Kontio",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 7,
-              "name": "Global Good Girl",
-              "driver": "Örjan Kihlström",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Datos Marianna",
-              "driver": "Viktor Lyck",
-              "pick": false,
               "rank": "C",
               "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Ajlexes MagicWoman",
-              "driver": "Tomas Pettersson",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Thankworthy Tile",
-              "driver": "Peter G Norman",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 11,
-              "name": "Tactic Lane",
-              "driver": "Rikard N Skoglund",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Danceinthedark F.",
-              "driver": "Ulf Ohlsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
             }
           ]
         },
         {
           "leg": 2,
-          "title": "V75-2 · Stolopp Presenteras av BOLLNÄS AVLOPPSSERVICE",
+          "title": "Avdelning 2",
           "horses": [
             {
               "nr": 1,
-              "name": "Sol Flamma",
-              "driver": "Tomas Pettersson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Teknopuma",
-              "driver": "Olle Alsén",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Fjellkos Borka",
-              "driver": "Ulf Ohlsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Hå Ella",
-              "driver": "Henrik Kihle",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Hulte Janina",
-              "driver": "Johanna Stark",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Belse Tösen",
-              "driver": "Jimmy H Andersson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Kalida",
-              "driver": "Jorma Kontio",
+              "name": "Häst 1",
+              "driver": "Kusk",
               "pick": true,
               "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Lill Tesla",
-              "driver": "Kajsa Frick",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Dhyana S.",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Brenne Maja",
-              "driver": "Fredrik Plassen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "Kjempa Re",
-              "driver": "Michaela B Fransson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Östby Saga",
-              "driver": "Magnus A Djuse",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 13,
-              "name": "Saga Kiro",
-              "driver": "Örjan Kihlström",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 14,
-              "name": "Sjö Kosa",
-              "driver": "Marcus Lilius",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 15,
-              "name": "Stavre Maggan",
-              "driver": "Fredrik Fransson",
-              "pick": false,
-              "rank": "C",
               "scratch": false
             }
           ]
         },
         {
           "leg": 3,
-          "title": "V75-3 · Narold Voxs Stayerlopp Presenteras av UPFRONT",
+          "title": "Avdelning 3",
           "horses": [
             {
               "nr": 1,
-              "name": "Konnässör",
-              "driver": "Marcus Lilius",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Frida S.H.",
-              "driver": "Örjan Kihlström",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Sundancekid",
-              "driver": "Kevin Svedlund",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Vidar Burge",
-              "driver": "Mika Forss",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Light the Lamp",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Bitch Provision",
-              "driver": "Ulf Ohlsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Cesaron",
-              "driver": "Clas Jonsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Global Fighter",
-              "driver": "Oskar Kylin Blom",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Lupin Mearas",
-              "driver": "Jimmy H Andersson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Kocu Boko",
-              "driver": "Billy Svedlund",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "Katzenjammer",
-              "driver": "Fredrik Plassen",
+              "name": "Häst 1",
+              "driver": "Kusk",
               "pick": true,
               "rank": "A",
               "scratch": false
             },
             {
-              "nr": 12,
-              "name": "Alberto Ray",
-              "driver": "Kajsa Frick",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 13,
-              "name": "Tyson Renegade",
-              "driver": "Sybille Tinter",
-              "pick": false,
+              "nr": 2,
+              "name": "Häst 2",
+              "driver": "Kusk",
+              "pick": true,
               "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 14,
-              "name": "Ajson",
-              "driver": "Zeb Jonasson",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 15,
-              "name": "Perseus Digital",
-              "driver": "David Nylander",
-              "pick": false,
-              "rank": "C",
               "scratch": false
             }
           ]
         },
         {
           "leg": 4,
-          "title": "V75-4 · Spårtrappa Presenteras av PREZERO",
+          "title": "Avdelning 4",
           "horses": [
             {
               "nr": 1,
-              "name": "Mago Launcher",
-              "driver": "Olle Alsén",
-              "pick": false,
-              "rank": "C",
+              "name": "Häst 1",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
-              "name": "Elvis T.C.B.",
-              "driver": "Marcus Lilius",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Esposito",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Portofino",
-              "driver": "Fredrik Plassen",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 5,
-              "name": "Ajlexes Hans",
-              "driver": "Tomas Pettersson",
+              "name": "Häst 2",
+              "driver": "Kusk",
               "pick": true,
               "rank": "B",
               "scratch": false
             },
             {
-              "nr": 6,
-              "name": "Kapten Nemo",
-              "driver": "Peter G Norman",
-              "pick": false,
-              "rank": "C",
+              "nr": 3,
+              "name": "Häst 3",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "B",
               "scratch": false
             },
             {
-              "nr": 7,
-              "name": "Santos de Castella",
-              "driver": "Ulf Ohlsson",
-              "pick": false,
+              "nr": 4,
+              "name": "Häst 4",
+              "driver": "Kusk",
+              "pick": true,
               "rank": "C",
               "scratch": false
-            },
+            }
+          ]
+        },
+        {
+          "leg": 5,
+          "title": "Avdelning 5",
+          "horses": [
             {
-              "nr": 8,
-              "name": "Versace Face",
-              "driver": "Jennifer Persson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Currency Artist",
-              "driver": "Rikard N Skoglund",
+              "nr": 1,
+              "name": "Häst 1",
+              "driver": "Kusk",
               "pick": true,
               "rank": "A",
               "scratch": false
@@ -456,252 +152,46 @@
           ]
         },
         {
-          "leg": 5,
-          "title": "V75-5 · Kjell Erikssons Minne - Fyraåringslopp Presenteras av DAT PROFESSIONELL LJUD OCH BILD",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Hade Tur",
-              "driver": "Marcus Lilius",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Måns W.J.",
-              "driver": "Robert Wilhelmsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Väskinge Helmi",
-              "driver": "Tomas Pettersson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Seffs Allsvinn",
-              "driver": "Jorma Kontio",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Mons Wild Odin",
-              "driver": "Ulf Ohlsson",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Augusta W.",
-              "driver": "Rikard N Skoglund",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Arvid W.",
-              "driver": "Kevin Svedlund",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Haderian",
-              "driver": "Jimmy Jonsson",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Beguro",
-              "driver": "Linda S Hedström",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Myllkärrs Fia",
-              "driver": "Erik Braekken",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "Andre Walter J.M.",
-              "driver": "Oskar Kylin Blom",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Jonases Lykka",
-              "driver": "Wiktor Kylin-Blom",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 13,
-              "name": "Hu så Hemskt",
-              "driver": "Robert Skoglund",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 14,
-              "name": "Eld Donna",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 15,
-              "name": "Grevinnan Stöen",
-              "driver": "Henrik Kihle",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            }
-          ]
-        },
-        {
           "leg": 6,
-          "title": "V75-6 · Presenteras av LENTOM BYGGENTREPRENAD AB",
+          "title": "Avdelning 6",
           "horses": [
             {
               "nr": 1,
-              "name": "Thyra A'lir",
-              "driver": "Jan Ove Olsen",
-              "pick": false,
-              "rank": "C",
+              "name": "Häst 1",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
-              "name": "Ajlexes Anton",
-              "driver": "Tomas Pettersson",
-              "pick": false,
-              "rank": "C",
+              "name": "Häst 2",
+              "driver": "Kusk",
+              "pick": true,
+              "rank": "B",
               "scratch": false
             },
             {
               "nr": 3,
-              "name": "Rienzi Boko",
-              "driver": "Magnus A Djuse",
+              "name": "Häst 3",
+              "driver": "Kusk",
               "pick": true,
               "rank": "B",
               "scratch": false
             },
             {
               "nr": 4,
-              "name": "Princess Montana",
-              "driver": "Olle Alsén",
-              "pick": false,
+              "name": "Häst 4",
+              "driver": "Kusk",
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
             {
               "nr": 5,
-              "name": "Altair",
-              "driver": "Peter G Norman",
+              "name": "Häst 5",
+              "driver": "Kusk",
               "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Rocket",
-              "driver": "Ulf Ohlsson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Pacefull",
-              "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "I'm a Bad Boy",
-              "driver": "Oskar Kylin Blom",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Valeria Vici",
-              "driver": "Jorma Kontio",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Västerbo Surprised",
-              "driver": "Kajsa Frick",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "Lover Boy",
-              "driver": "Fredrik Plassen",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Gårandå",
-              "driver": "Katrin K Frick",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 13,
-              "name": "Gipsy Moth",
-              "driver": "Örjan Kihlström",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 14,
-              "name": "Twigs Like U.",
-              "driver": "Rikard N Skoglund",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 15,
-              "name": "Elias K.J.",
-              "driver": "Erik Braekken",
-              "pick": false,
               "rank": "C",
               "scratch": false
             }
@@ -709,799 +199,27 @@
         },
         {
           "leg": 7,
-          "title": "V75-7 · Spårtrappa Presenteras av BOLLNÄS KOMMUN",
+          "title": "Avdelning 7",
           "horses": [
             {
               "nr": 1,
-              "name": "Briskeby Pilen",
-              "driver": "Örjan Kihlström",
+              "name": "Häst 1",
+              "driver": "Kusk",
               "pick": true,
               "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
-              "name": "Guli Hektor",
-              "driver": "Mats E Djuse",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Klack Vidar",
-              "driver": "Oskar Kylin Blom",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Guldhagens Pirat",
-              "driver": "Ulf Ohlsson",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Jonases Ninja",
-              "driver": "Jan-Olov Åberg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Basisten",
-              "driver": "Jan Ove Olsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Bleke Borken",
-              "driver": "Noralf Braekken",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Kalmar",
-              "driver": "Marcus Lilius",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Tiras Perla",
-              "driver": "Fredrik Plassen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Pyrotek",
-              "driver": "Jan-Olov Persson",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 11,
-              "name": "Höstbo Wille",
-              "driver": "Jorma Kontio",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Bonaldo",
-              "driver": "Tomas Pettersson",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "v64-V64_2026-12-24_54_1",
-      "game": "V64",
-      "track": "Skive",
-      "date": "2026-12-24",
-      "start_time": "11:00",
-      "row_price": 1.0,
-      "target_budget": 192.0,
-      "recommended_rows": 192,
-      "note": "Hämtad från ATG racinginfo API (V64_2026-12-24_54_1). Strykningar markerade automatiskt.",
-      "legs": [
-        {
-          "leg": 1,
-          "title": "V64-1 · 2000",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Modern Dust",
-              "driver": "Jan Dahlgaard",
+              "name": "Häst 2",
+              "driver": "Kusk",
               "pick": true,
               "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Montmartre Cash",
-              "driver": "Knud Mønster",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Global Heavenly",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 4,
-              "name": "Murphy's Law",
-              "driver": "Kasper Foget",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Malik",
-              "driver": "Magnus M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Mrs Thy",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Noon d'Atout",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "My Game Gardenia",
-              "driver": "Martin Andreasen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Thorin E P",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Miss Kiss",
-              "driver": "Jeppe Rask",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "MayIdancenow",
-              "driver": "Patrick Larsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "M D",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 13,
-              "name": "Little Bit Love",
-              "driver": "Mads Hviid",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 14,
-              "name": "Melvin K",
-              "driver": "Christian Sejer",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 2,
-          "title": "V64-2 · 2060",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Leonardo P",
-              "driver": "Kent Friborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Mai Lee",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Kåtstone B",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Maserati Flamingo",
-              "driver": "Magnus M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Legacy P",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Miami",
-              "driver": "Knud Mønster",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Lovely Day",
-              "driver": "Patrick Larsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Last Night",
-              "driver": "Kasper Foget",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Huff N Puff",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 3,
-          "title": "V64-3 · 2000",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Daniella Gardenia",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Gladys Knight",
-              "driver": "Freja Klitgaard",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Jarl Lund",
-              "driver": "Per Juul",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Junker Hydrup",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Nobel B M",
-              "driver": "Jonas Urth Pedersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Twins in a Harry",
-              "driver": "Harald Dyhrberg",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 7,
-              "name": "Ingar Halbak",
-              "driver": "Dennis Kristiansen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Go To Win The Game",
-              "driver": "Martin Andreasen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Florican Rold",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Ericano",
-              "driver": "Kenneth Andersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 11,
-              "name": "Escape A P",
-              "driver": "Kristian Juul",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 12,
-              "name": "Mostpeoplearegood",
-              "driver": "Lucas Kirk",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 13,
-              "name": "Enforalle P",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 4,
-          "title": "V64-4 · 2060",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Lucid Flame",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Let It Go",
-              "driver": "Jeppe Rask",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Maddie S",
-              "driver": "Knud Mønster",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Lucky Time",
-              "driver": "Kenneth Andersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Keystone Flamingo",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "I'm Vici",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Lovely Music",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Le Mans",
-              "driver": "Morten Friis",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Kiss Goodbye",
-              "driver": "Mads Hviid",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 5,
-          "title": "V64-5 · 2060",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Natural Aveve",
-              "driver": "Julie Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": true
-            },
-            {
-              "nr": 2,
-              "name": "Ique",
-              "driver": "Patrick Larsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Imagine Light",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Larenne Hill",
-              "driver": "Kasper Foget",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Kun Sem",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Optimaal",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Kick of Glory",
-              "driver": "Kent Friborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Juan",
-              "driver": "Jeppe Juel",
-              "pick": false,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Jack Wee",
-              "driver": "Martin Nørlem",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Jaguar",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            }
-          ]
-        },
-        {
-          "leg": 6,
-          "title": "V64-6 · 2060",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Jeteye Boom Bay",
-              "driver": "Jeppe Rask",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 2,
-              "name": "Kingston Flamingo",
-              "driver": "Patrick Larsen",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 3,
-              "name": "Initus",
-              "driver": "Nicklas Korfitsen",
-              "pick": true,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 4,
-              "name": "Komsålangborg",
-              "driver": "Knud Mønster",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 5,
-              "name": "Lara Barosso",
-              "driver": "Jan Dahlgaard",
-              "pick": true,
-              "rank": "A",
-              "scratch": false
-            },
-            {
-              "nr": 6,
-              "name": "Gogo Gucci",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 7,
-              "name": "Moses di Quattro",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "B",
-              "scratch": false
-            },
-            {
-              "nr": 8,
-              "name": "Houdini Shadow",
-              "driver": "Kasper Foget",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 9,
-              "name": "Hendrix",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false
-            },
-            {
-              "nr": 10,
-              "name": "Fighter K J",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
               "scratch": false
             }
           ]
         }
       ]
     }
-  ],
-  "updated_at": "2026-12-23T19:14:59.295207+00:00",
-  "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
-  "atg_rounds_fetched": 2,
-  "source_health": {
-    "atg": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": false,
-      "horse_hits": 0,
-      "matched_terms": [],
-      "error": null
-    },
-    "sverigetravet": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 10,
-      "matched_terms": [
-        "v75",
-        "v64",
-        "v86",
-        "gs75",
-        "startlista",
-        "tränare",
-        "avdelning",
-        "lopp"
-      ],
-      "error": null
-    },
-    "svensktravsport": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": false,
-      "horse_hits": 0,
-      "matched_terms": [],
-      "error": null
-    },
-    "travronden": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 10,
-      "matched_terms": [
-        "v75",
-        "kusk",
-        "tränare",
-        "odds",
-        "spik",
-        "skräll",
-        "stryk",
-        "lopp"
-      ],
-      "error": null
-    },
-    "farsanstrav": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 14,
-      "matched_terms": [
-        "v75",
-        "v64",
-        "v86",
-        "gs75",
-        "startlista",
-        "kusk",
-        "tränare",
-        "auto"
-      ],
-      "error": null
-    },
-    "nastagangare": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 10,
-      "matched_terms": [
-        "v75",
-        "v64",
-        "v86",
-        "gs75",
-        "startlista",
-        "kusk",
-        "streck",
-        "lopp"
-      ],
-      "error": null
-    },
-    "trav365": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 10,
-      "matched_terms": [
-        "v75",
-        "v64",
-        "v86",
-        "gs75",
-        "tränare",
-        "spik",
-        "skräll",
-        "lopp"
-      ],
-      "error": null
-    },
-    "expressen_trav": {
-      "status": 200,
-      "ok": true,
-      "has_horse_data": true,
-      "horse_hits": 14,
-      "matched_terms": [
-        "v75",
-        "v64",
-        "v86",
-        "gs75",
-        "kusk",
-        "tränare",
-        "auto",
-        "odds"
-      ],
-      "error": null
-    }
-  }
+  ]
 }

@@ -17,11 +17,6 @@ from typing import Any
 TARGET_BUDGET_SEK = 192.00
 DATA_FILE = Path(__file__).resolve().parent.parent / "public" / "data.json"
 
-ATG_GAME_ENDPOINTS = {
-    "V75": "https://www.atg.se/services/racing/v1/games/V75",
-    "V64": "https://www.atg.se/services/racing/v1/games/V64",
-}
-
 SOURCE_URLS = {
     "atg": "https://www.atg.se/spel",
     "sverigetravet": "https://www.sverigetravet.se/",
@@ -36,10 +31,32 @@ SOURCE_URLS = {
 HORSE_DATA_KEYWORDS = (
     "v75", "v64", "v86", "gs75", "startlista", "kusk", "tränare",
     "auto", "volt", "odds", "streck", "spik", "skräll", "stryk",
-    "avdelning", "distans", "lopp", "trav", "häst",
+    "avdelning", "distans", "lopp", "trav", "häst", "skor", "barfota",
 )
 
 FORBIDDEN_PLACEHOLDERS = ("ej fastställd", "tbd", "placeholder", "todo")
+
+FALLBACK_SEED: dict[str, Any] = {
+    "data_status": "seed_awaiting_live_sync",
+    "storage_mode": "embedded_seed",
+    "sources": list(SOURCE_URLS.values()),
+    "rounds": [
+        {
+            "id": "v75-seed",
+            "game": "V75",
+            "track": "Väntar på ATG-synk",
+            "date": "2026-12-23",
+            "start_time": "20:00",
+            "row_price": 0.6,
+            "target_budget": 192.0,
+            "recommended_rows": 320,
+            "note": "Inbyggd startmall (0,60 kr/rad, 320 rader = 192,00 kr).",
+            "legs": [
+                {"leg": 1, "title": "Avdelning 1", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
+            ],
+        }
+    ],
+}
 
 
 class _TextExtractor(HTMLParser):
@@ -75,7 +92,7 @@ def _http_request(
     json_body: dict[str, Any] | None = None,
     timeout: int = 10,
 ) -> tuple[int, str, bool]:
-    req_headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.0)"}
+    req_headers = {"User-Agent": "Mozilla/5.0 (compatible; TravAgent/2.1)"}
     if headers:
         req_headers.update(headers)
     data_bytes = None
@@ -93,33 +110,48 @@ def _http_request(
         return exc.code, body, False
 
 
-FALLBACK_SEED: dict[str, Any] = {
-    "data_status": "seed_awaiting_live_sync",
-    "storage_mode": "embedded_seed",
-    "sources": list(SOURCE_URLS.values()),
-    "rounds": [
-        {
-            "id": "v75-seed",
-            "game": "V75",
-            "track": "Väntar på ATG-synk",
-            "date": "2026-12-23",
-            "start_time": "20:00",
-            "row_price": 0.6,
-            "target_budget": 192.0,
-            "recommended_rows": 320,
-            "note": "Inbyggd startmall (0,60 kr/rad, 320 rader = 192,00 kr).",
-            "legs": [
-                {"leg": 1, "title": "Avdelning 1", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
-                {"leg": 2, "title": "Avdelning 2", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
-                {"leg": 3, "title": "Avdelning 3", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}]},
-                {"leg": 4, "title": "Avdelning 4", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
-                {"leg": 5, "title": "Avdelning 5", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
-                {"leg": 6, "title": "Avdelning 6", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 3, "name": "Häst 3", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}, {"nr": 4, "name": "Häst 4", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}, {"nr": 5, "name": "Häst 5", "driver": "Kusk", "pick": True, "rank": "C", "scratch": False}]},
-                {"leg": 7, "title": "Avdelning 7", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}, {"nr": 2, "name": "Häst 2", "driver": "Kusk", "pick": True, "rank": "B", "scratch": False}]}
-            ]
-        }
-    ]
-}
+def _extract_shoe_summary(horse_obj: dict[str, Any], start_obj: dict[str, Any]) -> str:
+    shoe_info = horse_obj.get("shoeInfo") or start_obj.get("shoeInfo") or {}
+    if isinstance(shoe_info, dict):
+        front = shoe_info.get("front") or {}
+        back = shoe_info.get("back") or {}
+        f_shoe = "BF" if front.get("shoe") is False else ("S" if front.get("shoe") is True else "?")
+        b_shoe = "BF" if back.get("shoe") is False else ("S" if back.get("shoe") is True else "?")
+        f_chg = "ny" if front.get("changed") else ""
+        b_chg = "ny" if back.get("changed") else ""
+        return f"F:{f_shoe}{f_chg}/B:{b_shoe}{b_chg}"
+    return ""
+
+
+def _extract_form_summary(horse_obj: dict[str, Any]) -> str:
+    record = horse_obj.get("record") or {}
+    if isinstance(record, dict):
+        code = record.get("code") or ""
+        time_str = record.get("time") or ""
+        if code or time_str:
+            return f"{code} {time_str}".strip()
+    results = horse_obj.get("results")
+    if isinstance(results, list) and results:
+        return ",".join(str(r) for r in results[:5])
+    return ""
+
+
+def _extract_odds_and_share(start_obj: dict[str, Any], game: str) -> tuple[float | None, float | None]:
+    pools = start_obj.get("pools") or {}
+    game_pool = pools.get(game) or {}
+    share = game_pool.get("betDistribution")
+    vinnar = (pools.get("Vinnare") or {}).get("odds")
+    if vinnar is None:
+        vinnar = (start_obj.get("liveOdds") or {}).get("odds")
+    try:
+        share_val = float(share) if share is not None else None
+    except (TypeError, ValueError):
+        share_val = None
+    try:
+        odds_val = float(vinnar) / 100.0 if isinstance(vinnar, (int, float)) and vinnar > 200 else (float(vinnar) if vinnar is not None else None)
+    except (TypeError, ValueError):
+        odds_val = None
+    return odds_val, share_val
 
 
 def load_base_data() -> dict[str, Any]:
@@ -132,13 +164,11 @@ def load_base_data() -> dict[str, Any]:
     return seed
 
 
-LAST_ATG_DEBUG: list[dict[str, Any]] = []
-
-
-def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
-    """Hämtar strukturerade startlistor från ATGs fungerande racinginfo-API."""
+def fetch_atg_structured_rounds() -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Hämtar startlistor samt rik signaldata (form, skor, vagn, odds, streck, distans) från ATG racinginfo."""
     headers = {"Accept": "application/json", "Referer": "https://www.atg.se/"}
     rounds: list[dict[str, Any]] = []
+    dossiers: dict[str, Any] = {}
 
     for game in ("V75", "V64", "V86", "GS75"):
         row_price = 0.6 if game == "V75" else (0.25 if game == "V86" else 1.0)
@@ -150,12 +180,10 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
                 continue
             payload = json.loads(body)
             upcoming = payload.get("upcoming")
-            game_id = None
-            if isinstance(upcoming, list) and upcoming:
-                game_id = upcoming[0].get("id")
-            elif isinstance(upcoming, dict):
-                game_id = upcoming.get("id")
-            game_id = game_id or payload.get("id")
+            game_id = (
+                upcoming[0].get("id") if isinstance(upcoming, list) and upcoming
+                else (upcoming.get("id") if isinstance(upcoming, dict) else None)
+            ) or payload.get("id")
             if not game_id:
                 continue
 
@@ -178,20 +206,44 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
             )
             start_time = str(gdata.get("startTime") or races[0].get("startTime") or "")
             game_date = start_time[:10] if len(start_time) >= 10 else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            round_id = f"{game.lower()}-{game_id}"
 
             legs: list[dict[str, Any]] = []
+            dossier_legs: list[dict[str, Any]] = []
+
             for idx, race in enumerate(races[:target_legs], start=1):
+                distance = race.get("distance")
+                start_method = race.get("startMethod") or ""
+                conditions = race.get("conditions") or ""
                 horses: list[dict[str, Any]] = []
+                race_signals: list[dict[str, Any]] = []
+
                 for s in (race.get("starts") or []):
                     scratched = bool(s.get("scratched"))
-                    name = (s.get("horse") or {}).get("name") or f"Häst {s.get('number')}"
+                    horse_obj = s.get("horse") or {}
                     driver_obj = s.get("driver") or {}
-                    driver = f"{driver_obj.get('firstName', '')} {driver_obj.get('lastName', '')}".strip() or driver_obj.get("name") or "Okänd kusk"
-                    dist = (((s.get("pools") or {}).get(game) or {}).get("betDistribution"))
-                    rank = (
-                        "A" if isinstance(dist, (int, float)) and dist >= 2500
-                        else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
+                    name = horse_obj.get("name") or f"Häst {s.get('number')}"
+                    driver = (
+                        f"{driver_obj.get('firstName', '')} {driver_obj.get('lastName', '')}".strip()
+                        or driver_obj.get("name")
+                        or "Okänd kusk"
                     )
+                    odds_val, share_val = _extract_odds_and_share(s, game)
+                    shoes_str = _extract_shoe_summary(horse_obj, s)
+                    form_str = _extract_form_summary(horse_obj)
+                    sulky = (horse_obj.get("sulky") or {}).get("type") or s.get("sulky") or ""
+                    post_pos = s.get("postPosition") or s.get("number")
+
+                    # Grundvärde som kombinerar streckandel och lågt odds (värdeindikator)
+                    score = 0.0
+                    if share_val is not None:
+                        score += share_val / 100.0
+                    if odds_val is not None and odds_val > 0:
+                        score += min(25.0, 40.0 / odds_val)
+                    if "BF" in shoes_str:
+                        score += 6.0
+
+                    rank = "A" if score >= 32 else ("B" if score >= 14 else "C")
                     horses.append({
                         "nr": s.get("number"),
                         "name": name,
@@ -199,17 +251,43 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
                         "pick": not scratched,
                         "rank": rank,
                         "scratch": scratched,
+                        "odds": odds_val,
+                        "share_pct": round(share_val / 100.0, 1) if share_val is not None else None,
+                        "shoes": shoes_str,
+                        "form": form_str,
                     })
+                    race_signals.append({
+                        "nr": s.get("number"),
+                        "name": name,
+                        "driver": driver,
+                        "post": post_pos,
+                        "scratch": scratched,
+                        "odds": odds_val,
+                        "share_pct": round(share_val / 100.0, 1) if share_val is not None else None,
+                        "shoes": shoes_str,
+                        "sulky": sulky,
+                        "form": form_str,
+                    })
+
                 if horses:
                     legs.append({
                         "leg": idx,
-                        "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
+                        "title": f"{game}-{idx} · {race.get('name') or distance or ''}".strip(" ·"),
+                        "distance": distance,
+                        "start_method": start_method,
                         "horses": horses,
+                    })
+                    dossier_legs.append({
+                        "leg": idx,
+                        "distance": distance,
+                        "start_method": start_method,
+                        "conditions": str(conditions)[:160],
+                        "starts": race_signals,
                     })
 
             if len(legs) == target_legs:
                 round_obj = {
-                    "id": f"{game.lower()}-{game_id}",
+                    "id": round_id,
                     "game": game,
                     "track": track_name,
                     "date": game_date,
@@ -217,14 +295,16 @@ def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
                     "row_price": row_price,
                     "target_budget": TARGET_BUDGET_SEK,
                     "recommended_rows": int(round(TARGET_BUDGET_SEK / row_price)),
-                    "note": f"Hämtad från ATG racinginfo API ({game_id}). Strykningar markerade automatiskt.",
+                    "note": f"ATG racinginfo ({game_id}) + form/skor/odds/streck-analys.",
                     "legs": legs,
                 }
                 rounds.append(balance_round_to_192(round_obj))
+                dossiers[round_id] = dossier_legs
         except Exception:
             continue
 
-    return rounds
+    return rounds, dossiers
+
 
 def fetch_source_snippets() -> dict[str, dict[str, Any]]:
     snapshots: dict[str, dict[str, Any]] = {}
@@ -242,7 +322,7 @@ def fetch_source_snippets() -> dict[str, dict[str, Any]]:
                 "has_horse_data": has_horse_data,
                 "horse_hits": len(matched),
                 "matched_terms": matched[:8],
-                "snippet": text[:2000] if has_horse_data else "",
+                "snippet": text[:2400] if has_horse_data else "",
             }
         except Exception as exc:
             snapshots[name] = {
@@ -300,8 +380,6 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
         if idx == n_legs:
             return [] if remaining == 1 else None
         max_k = min(caps[idx], remaining)
-        # Prioritera balanserade värden nära geometriska medelvärdet (t.ex. 2–4 per lopp)
-        # och undvik onödiga spikar/maxgarderingar
         candidates = [k for k in range(1, max_k + 1) if remaining % k == 0]
         candidates.sort(key=lambda k: (abs(k - ideal_k), 1 if k == 1 else 0, -k))
         for k in candidates:
@@ -317,7 +395,13 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
             for h in horses:
                 h["pick"] = False
             available = [h for h in horses if not h.get("scratch")]
-            available.sort(key=lambda h: rank_order.get(h.get("rank", "C"), 3))
+            available.sort(
+                key=lambda h: (
+                    rank_order.get(h.get("rank", "C"), 3),
+                    -(h.get("share_pct") or 0.0),
+                    h.get("odds") if isinstance(h.get("odds"), (int, float)) else 999.0,
+                )
+            )
             for h in available[:k]:
                 h["pick"] = True
 
@@ -327,33 +411,38 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
     round_data["recommended_rows"] = total
     return round_data
 
+
 def _clean_json_text(text: str) -> str:
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip(), flags=re.MULTILINE).strip()
     start = cleaned.find("{")
     end = cleaned.rfind("}")
     if start != -1 and end != -1 and end > start:
         cleaned = cleaned[start:end + 1]
-    # Ta bort // kommentarer och trailing commas som ibland slinker med
     cleaned = re.sub(r"(?m)^\s*//.*$", "", cleaned)
     cleaned = re.sub(r",\s*([}\]])", r"\1", cleaned)
     return cleaned.strip()
 
 
-def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]) -> tuple[dict[str, Any], str]:
+def run_ai_agent(
+    base_data: dict[str, Any],
+    snapshots: dict[str, dict[str, Any]],
+    dossiers: dict[str, Any],
+) -> tuple[dict[str, Any], str]:
     valid_sources = {
         k: v.get("snippet", "")
         for k, v in snapshots.items()
         if v.get("has_horse_data") and v.get("snippet")
     }
     prompt = (
-        "Du är en svensk travagent för V75 och V64. "
-        "Granska befintlig JSON och verifierade källutdrag. "
-        "Uppdatera A/B/C-ranking och pick/scratch-flaggor baserat på källorna. "
-        "Hitta INTE på hästnamn eller kuskar som inte finns i indatan. "
-        "Behåll exakt JSON-schema (rounds, legs, horses med nr, name, driver, pick, rank, scratch). "
-        "Svara ENDAST med giltig JSON.\n\n"
-        f"DATA={json.dumps(base_data, ensure_ascii=False)}\n\n"
-        f"KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:8000]}"
+        "Du är en svensk travexpert och spelanalytiker för V75, V64, V86 och GS75. "
+        "Analysera varje häst utifrån ATG-signalerna (odds, streckandel, skor/barfota, sulky, spår, formrad, strykningar) "
+        "och källutdragen från svenska travsajter. Väg in spelvärde (understreckade/bra odds med stark form/skor) "
+        "tillsammans med favoriter. Hitta INTE på hästar eller kuskar som inte finns i indatan. "
+        "Uppdatera rank ('A', 'B', 'C'), scratch och lägg till kort 'note' (max 8 ord) på varje häst. "
+        "Behåll exakt JSON-schema (rounds, legs, horses). Svara ENDAST med giltig JSON.\n\n"
+        f"ATG_SIGNALER={json.dumps(dossiers, ensure_ascii=False)[:9000]}\n\n"
+        f"DATA={json.dumps(base_data, ensure_ascii=False)[:9000]}\n\n"
+        f"KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:6000]}"
     )
 
     gemini_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
@@ -382,38 +471,6 @@ def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]
                 return parsed, f"gemini_api:{model}"
         except Exception as exc:
             return base_data, f"gemini_api_error:{exc}"
-
-    anthropic_key = os.getenv("ANTHROPIC_API_KEY", "").strip()
-    if anthropic_key:
-        model = os.getenv("CLAUDE_MODEL", "claude-sonnet-4-5").strip()
-        try:
-            status, body, ok = _http_request(
-                "https://api.anthropic.com/v1/messages",
-                method="POST",
-                headers={
-                    "x-api-key": anthropic_key,
-                    "anthropic-version": "2023-06-01",
-                },
-                json_body={
-                    "model": model,
-                    "max_tokens": 3500,
-                    "messages": [{"role": "user", "content": prompt}],
-                },
-                timeout=25,
-            )
-            if not ok:
-                return base_data, f"claude_api_http_{status}:{body[:180]}"
-            payload = json.loads(body)
-            text = "".join(
-                block.get("text", "")
-                for block in payload.get("content", [])
-                if block.get("type") == "text"
-            )
-            parsed = json.loads(_clean_json_text(text))
-            if isinstance(parsed, dict) and isinstance(parsed.get("rounds"), list) and parsed["rounds"]:
-                return parsed, f"claude_api:{model}"
-        except Exception as exc:
-            return base_data, f"claude_api_error:{exc}"
 
     return base_data, "deterministic_fallback_no_api_key"
 
@@ -455,7 +512,7 @@ def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
 
 def execute_pipeline() -> dict[str, Any]:
     base_data = load_base_data()
-    atg_rounds = fetch_atg_structured_rounds()
+    atg_rounds, dossiers = fetch_atg_structured_rounds()
     snapshots = fetch_source_snippets()
 
     working_data = dict(base_data)
@@ -465,17 +522,18 @@ def execute_pipeline() -> dict[str, Any]:
     else:
         working_data["data_status"] = base_data.get("data_status", "seed_awaiting_live_sync")
 
-    candidate, agent_mode = run_ai_agent(working_data, snapshots)
+    candidate, agent_mode = run_ai_agent(working_data, snapshots, dossiers)
 
     ok_ph, ph_msg = hook_validate_no_placeholders(candidate)
     if not ok_ph:
         return {
             "status": "blocked_by_placeholder_hook",
             "reason": ph_msg,
-            "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
+            "agent_mode": agent_mode,
         }
 
     checks = []
+    balanced_rounds = []
     for r in candidate.get("rounds", []):
         r = balance_round_to_192(r)
         ok, msg, rows, cost = hook_validate_budget(r)
@@ -483,10 +541,12 @@ def execute_pipeline() -> dict[str, Any]:
         if not ok:
             return {
                 "status": "blocked_by_budget_hook",
-                "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
+                "agent_mode": agent_mode,
                 "checks": checks,
             }
+        balanced_rounds.append(r)
 
+    candidate["rounds"] = balanced_rounds
     candidate["updated_at"] = datetime.now(timezone.utc).isoformat()
     candidate["agent_mode"] = agent_mode
     candidate["atg_rounds_fetched"] = len(atg_rounds)
@@ -506,8 +566,14 @@ def execute_pipeline() -> dict[str, Any]:
     candidate["storage_mode"] = "github_api_persisted" if persistence.get("persisted") else "ephemeral_memory"
     return {
         "status": "ok",
-        "agent_mode": agent_mode, "debug": {"data_file_exists": DATA_FILE.exists(), "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()), "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()), "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip())},
-        "atg_rounds_fetched": len(atg_rounds), "atg_debug": LAST_ATG_DEBUG,
+        "agent_mode": agent_mode,
+        "debug": {
+            "data_file_exists": DATA_FILE.exists(),
+            "has_gemini_key": bool((os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()),
+            "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()),
+            "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip()),
+        },
+        "atg_rounds_fetched": len(atg_rounds),
         "persistence": persistence,
         "data": candidate,
         "checks": checks,
