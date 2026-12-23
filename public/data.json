@@ -1,4 +1,16 @@
 {
+  "data_status": "atg_live_api",
+  "storage_mode": "embedded_seed",
+  "sources": [
+    "https://www.atg.se/spel",
+    "https://www.sverigetravet.se/",
+    "https://www.travsport.se/",
+    "https://www.travronden.se/",
+    "https://www.farsanstrav.se/",
+    "https://www.nastagangare.se/",
+    "https://www.aftonbladet.se/sportbladet/trav365",
+    "https://www.expressen.se/sport/trav/"
+  ],
   "rounds": [
     {
       "id": "v75-V75_2026-12-23_12_5",
@@ -21,14 +33,13 @@
               "nr": 1,
               "name": "Diamond Jackie",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 4.5,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}",
-              "note": "Fint spår men tufft motstånd här."
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}"
             },
             {
               "nr": 2,
@@ -40,34 +51,31 @@
               "odds": null,
               "share_pct": 0.3,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 8}",
-              "note": "struken."
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 8}"
             },
             {
               "nr": 3,
               "name": "Olivia Greenwood",
               "driver": "Fredrik Plassen",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 17.5,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 6}",
-              "note": "Vettig form, räknas tidigt bakom."
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 6}"
             },
             {
               "nr": 4,
               "name": "Ronja Muscles",
               "driver": "Marcus Lilius",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 1.1,
               "shoes": "F:?/B:?",
-              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}",
-              "note": "Bara en utfyllnad i detta sällskap."
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}"
             },
             {
               "nr": 5,
@@ -77,10 +85,9 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 24.9,
+              "share_pct": 24.8,
               "shoes": "F:?/B:?",
-              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 6}",
-              "note": "Favorit via spelprocenten, ett givet streck."
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 6}"
             },
             {
               "nr": 6,
@@ -92,8 +99,7 @@
               "odds": null,
               "share_pct": 0.4,
               "shoes": "F:?/B:?",
-              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 9}",
-              "note": "struken."
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 9}"
             },
             {
               "nr": 7,
@@ -103,36 +109,33 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 20.5,
+              "share_pct": 20.6,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 8}",
-              "note": "Kihlström upp, spännande segerbud direkt."
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 8}"
             },
             {
               "nr": 8,
               "name": "Datos Marianna",
               "driver": "Viktor Lyck",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.3,
+              "share_pct": 5.4,
               "shoes": "F:?/B:?",
-              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 0}",
-              "note": "Svårt läge, skrällbud på fotot."
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 0}"
             },
             {
               "nr": 9,
               "name": "Ajlexes MagicWoman",
               "driver": "Tomas Pettersson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 9.6,
+              "share_pct": 9.5,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}",
-              "note": "Helt ok form men lite chansartad."
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}"
             },
             {
               "nr": 10,
@@ -144,21 +147,19 @@
               "odds": null,
               "share_pct": 0.2,
               "shoes": "F:?/B:?",
-              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}",
-              "note": "struken."
+              "form": "aM {'minutes': 1, 'seconds': 12, 'tenths': 7}"
             },
             {
               "nr": 11,
               "name": "Tactic Lane",
               "driver": "Rikard N Skoglund",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 15.7,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 4}",
-              "note": "Snabb i beagen, formstark outsider."
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 4}"
             },
             {
               "nr": 12,
@@ -170,8 +171,7 @@
               "odds": null,
               "share_pct": 0.0,
               "shoes": "F:?/B:?",
-              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 5}",
-              "note": "struken."
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 5}"
             }
           ]
         },
@@ -185,14 +185,13 @@
               "nr": 1,
               "name": "Sol Flamma",
               "driver": "Tomas Pettersson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 3.6,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}",
-              "note": "Inte het nog i nuläget."
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}"
             },
             {
               "nr": 2,
@@ -202,23 +201,21 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.5,
+              "share_pct": 1.6,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 8}",
-              "note": "Får nöja sig med smyglopp."
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 8}"
             },
             {
               "nr": 3,
               "name": "Fjellkos Borka",
               "driver": "Ulf Ohlsson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.6,
+              "share_pct": 5.7,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}",
-              "note": "Fart finns, men tveksam form."
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}"
             },
             {
               "nr": 4,
@@ -230,8 +227,7 @@
               "odds": null,
               "share_pct": 22.1,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 25, 'tenths': 7}",
-              "note": "Spännande lärlingskörd häst med bra fart."
+              "form": "K {'minutes': 1, 'seconds': 25, 'tenths': 7}"
             },
             {
               "nr": 5,
@@ -243,8 +239,7 @@
               "odds": null,
               "share_pct": 1.0,
               "shoes": "F:?/B:?",
-              "form": "L {'minutes': 1, 'seconds': 28, 'tenths': 4}",
-              "note": "Bara en statist i gänget."
+              "form": "L {'minutes': 1, 'seconds': 28, 'tenths': 4}"
             },
             {
               "nr": 6,
@@ -256,8 +251,7 @@
               "odds": null,
               "share_pct": 0.3,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 6}",
-              "note": "Liten galopprisk, svårbedömd."
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 6}"
             },
             {
               "nr": 7,
@@ -267,36 +261,33 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 30.4,
+              "share_pct": 30.3,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 3}",
-              "note": "Omgångens mest streckade, ska med."
+              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 3}"
             },
             {
               "nr": 8,
               "name": "Lill Tesla",
               "driver": "Kajsa Frick",
               "pick": false,
-              "Rank": "C",
+              "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 0.3,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 28, 'tenths': 4}",
-              "note": "Behövs lopp i kroppen."
+              "form": "M {'minutes': 1, 'seconds': 28, 'tenths': 4}"
             },
             {
               "nr": 9,
               "name": "Dhyana S.",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 9.5,
+              "share_pct": 9.6,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 1}",
-              "note": "Kan spurta vasst vid klaff."
+              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 1}"
             },
             {
               "nr": 10,
@@ -308,8 +299,7 @@
               "odds": null,
               "share_pct": 1.0,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 27, 'tenths': 2}",
-              "note": "Får svårt att nå fram."
+              "form": "K {'minutes': 1, 'seconds': 27, 'tenths': 2}"
             },
             {
               "nr": 11,
@@ -321,47 +311,43 @@
               "odds": null,
               "share_pct": 0.2,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 26, 'tenths': 6}",
-              "note": "Ute efter en premie."
+              "form": "M {'minutes': 1, 'seconds': 26, 'tenths': 6}"
             },
             {
               "nr": 12,
               "name": "Östby Saga",
               "driver": "Magnus A Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 1.7,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}",
-              "note": "Inte het nog i detta sällskap."
+              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}"
             },
             {
               "nr": 13,
               "name": "Saga Kiro",
               "driver": "Örjan Kihlström",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 6.7,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 24, 'tenths': 5}",
-              "note": "Kihlström upp lyfter alltid chanserna."
+              "form": "M {'minutes': 1, 'seconds': 24, 'tenths': 5}"
             },
             {
               "nr": 14,
               "name": "Sjö Kosa",
               "driver": "Marcus Lilius",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 14.5,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}",
-              "note": "Startsnabb och stark, tidigt bud."
+              "form": "K {'minutes': 1, 'seconds': 24, 'tenths': 1}"
             },
             {
               "nr": 15,
@@ -373,8 +359,7 @@
               "odds": null,
               "share_pct": 1.5,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 2}",
-              "note": "Långt bak från start."
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 2}"
             }
           ]
         },
@@ -388,14 +373,13 @@
               "nr": 1,
               "name": "Konnässör",
               "driver": "Marcus Lilius",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 2.8,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 6}",
-              "note": "Tuff stayerdistans, svårt motstånd."
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 6}"
             },
             {
               "nr": 2,
@@ -407,34 +391,31 @@
               "odds": null,
               "share_pct": 0.6,
               "shoes": "F:?/B:?",
-              "form": "L {'minutes': 1, 'seconds': 14, 'tenths': 8}",
-              "note": "Kihlström kör men formen frågetecken."
+              "form": "L {'minutes': 1, 'seconds': 14, 'tenths': 8}"
             },
             {
               "nr": 3,
               "name": "Sundancekid",
               "driver": "Kevin Svedlund",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 1.2,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 7}",
-              "note": "Får jaga en mindre peng."
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 7}"
             },
             {
               "nr": 4,
               "name": "Vidar Burge",
               "driver": "Mika Forss",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 8.6,
+              "share_pct": 8.5,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 5}",
-              "note": "Kan göra ett starkt lopp i det tysta."
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 5}"
             },
             {
               "nr": 5,
@@ -446,8 +427,7 @@
               "odds": null,
               "share_pct": 14.2,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 5}",
-              "note": "Intressant form och kusk i stayerloppet."
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 5}"
             },
             {
               "nr": 6,
@@ -459,8 +439,7 @@
               "odds": null,
               "share_pct": 0.3,
               "shoes": "F:?/B:?",
-              "form": "L {'minutes': 1, 'seconds': 15, 'tenths': 3}",
-              "note": "Bara outsider i gänget."
+              "form": "L {'minutes': 1, 'seconds': 15, 'tenths': 3}"
             },
             {
               "nr": 7,
@@ -472,21 +451,19 @@
               "odds": null,
               "share_pct": 0.2,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 9}",
-              "note": "Få procent, tufft att räcka till."
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 9}"
             },
             {
               "nr": 8,
               "name": "Global Fighter",
               "driver": "Oskar Kylin Blom",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
               "share_pct": 4.3,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 3}",
-              "note": "Testas över tre varv, outsider."
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 3}"
             },
             {
               "nr": 9,
@@ -498,8 +475,7 @@
               "odds": null,
               "share_pct": 0.2,
               "shoes": "F:?/B:?",
-              "form": "K {'minutes': 1, 'seconds': 11, 'tenths': 7}",
-              "note": "Liten chans i detta tuffa gäng."
+              "form": "K {'minutes': 1, 'seconds': 11, 'tenths': 7}"
             },
             {
               "nr": 10,
@@ -511,16 +487,1560 @@
               "odds": null,
               "share_pct": 0.2,
               "shoes": "F:?/B:?",
-              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 1}",
-              "note": "Svårt uppdrag från tillägg."
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 3}"
+            },
+            {
+              "nr": 11,
+              "name": "Katzenjammer",
+              "driver": "Fredrik Plassen",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 52.7,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 13, 'tenths': 3}"
+            },
+            {
+              "nr": 12,
+              "name": "Alberto Ray",
+              "driver": "Kajsa Frick",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.1,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 13, 'tenths': 1}"
+            },
+            {
+              "nr": 13,
+              "name": "Tyson Renegade",
+              "driver": "Sybille Tinter",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 13.7,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 13, 'tenths': 6}"
+            },
+            {
+              "nr": 14,
+              "name": "Ajson",
+              "driver": "Zeb Jonasson",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.0,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 14, 'tenths': 3}"
+            },
+            {
+              "nr": 15,
+              "name": "Perseus Digital",
+              "driver": "David Nylander",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.9,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 4}"
+            }
+          ]
+        },
+        {
+          "leg": 4,
+          "title": "V75-4 · Spårtrappa Presenteras av PREZERO",
+          "distance": 2140,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Mago Launcher",
+              "driver": "Olle Alsén",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 11, 'tenths': 4}"
+            },
+            {
+              "nr": 2,
+              "name": "Elvis T.C.B.",
+              "driver": "Marcus Lilius",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 7}"
+            },
+            {
+              "nr": 3,
+              "name": "Esposito",
+              "driver": "Mats E Djuse",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 5}"
+            },
+            {
+              "nr": 4,
+              "name": "Portofino",
+              "driver": "Fredrik Plassen",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 11, 'tenths': 2}"
+            },
+            {
+              "nr": 5,
+              "name": "Ajlexes Hans",
+              "driver": "Tomas Pettersson",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 15.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 5}"
+            },
+            {
+              "nr": 6,
+              "name": "Kapten Nemo",
+              "driver": "Peter G Norman",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.2,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 9, 'tenths': 7}"
+            },
+            {
+              "nr": 7,
+              "name": "Santos de Castella",
+              "driver": "Ulf Ohlsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 4}"
+            },
+            {
+              "nr": 8,
+              "name": "Versace Face",
+              "driver": "Jennifer Persson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 9}"
+            },
+            {
+              "nr": 9,
+              "name": "Currency Artist",
+              "driver": "Rikard N Skoglund",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 64.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 10, 'tenths': 4}"
+            }
+          ]
+        },
+        {
+          "leg": 5,
+          "title": "V75-5 · Kjell Erikssons Minne - Fyraåringslopp Presenteras av DAT PROFESSIONELL LJUD OCH BILD",
+          "distance": 1640,
+          "start_method": "volte",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Hade Tur",
+              "driver": "Marcus Lilius",
+              "pick": false,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 16.0,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 27, 'tenths': 0}"
+            },
+            {
+              "nr": 2,
+              "name": "Måns W.J.",
+              "driver": "Robert Wilhelmsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.0,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 29, 'tenths': 7}"
+            },
+            {
+              "nr": 3,
+              "name": "Väskinge Helmi",
+              "driver": "Tomas Pettersson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.1,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 30, 'tenths': 1}"
+            },
+            {
+              "nr": 4,
+              "name": "Seffs Allsvinn",
+              "driver": "Jorma Kontio",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 29, 'tenths': 4}"
+            },
+            {
+              "nr": 5,
+              "name": "Mons Wild Odin",
+              "driver": "Ulf Ohlsson",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 24.1,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 29, 'tenths': 2}"
+            },
+            {
+              "nr": 6,
+              "name": "Augusta W.",
+              "driver": "Rikard N Skoglund",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.9,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 29, 'tenths': 0}"
+            },
+            {
+              "nr": 7,
+              "name": "Arvid W.",
+              "driver": "Kevin Svedlund",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.8,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 29, 'tenths': 5}"
+            },
+            {
+              "nr": 8,
+              "name": "Haderian",
+              "driver": "Jimmy Jonsson",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 24.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 28, 'tenths': 6}"
+            },
+            {
+              "nr": 9,
+              "name": "Beguro",
+              "driver": "Linda S Hedström",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 29, 'tenths': 2}"
+            },
+            {
+              "nr": 10,
+              "name": "Myllkärrs Fia",
+              "driver": "Erik Braekken",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 26, 'tenths': 8}"
+            },
+            {
+              "nr": 11,
+              "name": "Andre Walter J.M.",
+              "driver": "Oskar Kylin Blom",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 26, 'tenths': 1}"
+            },
+            {
+              "nr": 12,
+              "name": "Jonases Lykka",
+              "driver": "Wiktor Kylin-Blom",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 29, 'tenths': 4}"
+            },
+            {
+              "nr": 13,
+              "name": "Hu så Hemskt",
+              "driver": "Robert Skoglund",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 28, 'tenths': 8}"
+            },
+            {
+              "nr": 14,
+              "name": "Eld Donna",
+              "driver": "Mats E Djuse",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 26, 'tenths': 9}"
+            },
+            {
+              "nr": 15,
+              "name": "Grevinnan Stöen",
+              "driver": "Henrik Kihle",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 8.5,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 27, 'tenths': 3}"
+            }
+          ]
+        },
+        {
+          "leg": 6,
+          "title": "V75-6 · Presenteras av LENTOM BYGGENTREPRENAD AB",
+          "distance": 2140,
+          "start_method": "volte",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Thyra A'lir",
+              "driver": "Jan Ove Olsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 9}"
+            },
+            {
+              "nr": 2,
+              "name": "Ajlexes Anton",
+              "driver": "Tomas Pettersson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.1,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 5}"
+            },
+            {
+              "nr": 3,
+              "name": "Rienzi Boko",
+              "driver": "Magnus A Djuse",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.9,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 17, 'tenths': 4}"
+            },
+            {
+              "nr": 4,
+              "name": "Princess Montana",
+              "driver": "Olle Alsén",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 6}"
+            },
+            {
+              "nr": 5,
+              "name": "Altair",
+              "driver": "Peter G Norman",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 22.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 5}"
+            },
+            {
+              "nr": 6,
+              "name": "Rocket",
+              "driver": "Ulf Ohlsson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 7}"
+            },
+            {
+              "nr": 7,
+              "name": "Pacefull",
+              "driver": "Mats E Djuse",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 20.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 9}"
+            },
+            {
+              "nr": 8,
+              "name": "I'm a Bad Boy",
+              "driver": "Oskar Kylin Blom",
+              "pick": false,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 16.8,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 4}"
+            },
+            {
+              "nr": 9,
+              "name": "Valeria Vici",
+              "driver": "Jorma Kontio",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 3}"
+            },
+            {
+              "nr": 10,
+              "name": "Västerbo Surprised",
+              "driver": "Kajsa Frick",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 9}"
+            },
+            {
+              "nr": 11,
+              "name": "Lover Boy",
+              "driver": "Fredrik Plassen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.0,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 8}"
+            },
+            {
+              "nr": 12,
+              "name": "Gårandå",
+              "driver": "Katrin K Frick",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.0,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 9}"
+            },
+            {
+              "nr": 13,
+              "name": "Gipsy Moth",
+              "driver": "Örjan Kihlström",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.3,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 15, 'tenths': 9}"
+            },
+            {
+              "nr": 14,
+              "name": "Twigs Like U.",
+              "driver": "Rikard N Skoglund",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 8.0,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 13, 'tenths': 0}"
+            },
+            {
+              "nr": 15,
+              "name": "Elias K.J.",
+              "driver": "Erik Braekken",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.9,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 13, 'tenths': 7}"
+            }
+          ]
+        },
+        {
+          "leg": 7,
+          "title": "V75-7 · Spårtrappa Presenteras av BOLLNÄS KOMMUN",
+          "distance": 2140,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Briskeby Pilen",
+              "driver": "Örjan Kihlström",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 26.6,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 22, 'tenths': 9}"
+            },
+            {
+              "nr": 2,
+              "name": "Guli Hektor",
+              "driver": "Mats E Djuse",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 6.8,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 23, 'tenths': 4}"
+            },
+            {
+              "nr": 3,
+              "name": "Klack Vidar",
+              "driver": "Oskar Kylin Blom",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.4,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 22, 'tenths': 3}"
+            },
+            {
+              "nr": 4,
+              "name": "Guldhagens Pirat",
+              "driver": "Ulf Ohlsson",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.0,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 23, 'tenths': 7}"
+            },
+            {
+              "nr": 5,
+              "name": "Jonases Ninja",
+              "driver": "Jan-Olov Åberg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.2,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 23, 'tenths': 4}"
+            },
+            {
+              "nr": 6,
+              "name": "Basisten",
+              "driver": "Jan Ove Olsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.9,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 22, 'tenths': 9}"
+            },
+            {
+              "nr": 7,
+              "name": "Bleke Borken",
+              "driver": "Noralf Braekken",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 52.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 22, 'tenths': 1}"
+            },
+            {
+              "nr": 8,
+              "name": "Kalmar",
+              "driver": "Marcus Lilius",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.0,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 21, 'tenths': 4}"
+            },
+            {
+              "nr": 9,
+              "name": "Tiras Perla",
+              "driver": "Fredrik Plassen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.0,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 21, 'tenths': 8}"
+            },
+            {
+              "nr": 10,
+              "name": "Pyrotek",
+              "driver": "Jan-Olov Persson",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.1,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 23, 'tenths': 7}"
+            },
+            {
+              "nr": 11,
+              "name": "Höstbo Wille",
+              "driver": "Jorma Kontio",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.4,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 23, 'tenths': 4}"
+            },
+            {
+              "nr": 12,
+              "name": "Bonaldo",
+              "driver": "Tomas Pettersson",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 23, 'tenths': 0}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v64-V64_2026-12-24_54_1",
+      "game": "V64",
+      "track": "Skive",
+      "date": "2026-12-24",
+      "start_time": "11:00",
+      "row_price": 1.0,
+      "target_budget": 192.0,
+      "recommended_rows": 192,
+      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys.",
+      "legs": [
+        {
+          "leg": 1,
+          "title": "V64-1 · 2000",
+          "distance": 2000,
+          "start_method": "volte",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Modern Dust",
+              "driver": "Jan Dahlgaard",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 24.3,
+              "shoes": "F:?/B:?",
+              "form": ""
+            },
+            {
+              "nr": 2,
+              "name": "Montmartre Cash",
+              "driver": "Knud Mønster",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 19, 'tenths': 3}"
+            },
+            {
+              "nr": 3,
+              "name": "Global Heavenly",
+              "driver": "Nicklas Korfitsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 4.3,
+              "shoes": "F:?/B:?",
+              "form": ""
+            },
+            {
+              "nr": 4,
+              "name": "Murphy's Law",
+              "driver": "Kasper Foget",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 9.5,
+              "shoes": "F:?/B:?",
+              "form": ""
+            },
+            {
+              "nr": 5,
+              "name": "Malik",
+              "driver": "Magnus M. Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 21, 'tenths': 8}"
+            },
+            {
+              "nr": 6,
+              "name": "Mrs Thy",
+              "driver": "Casper M. Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 24, 'tenths': 2}"
+            },
+            {
+              "nr": 7,
+              "name": "Noon d'Atout",
+              "driver": "Jeppe Juel",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 38.5,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 18, 'tenths': 8}"
+            },
+            {
+              "nr": 8,
+              "name": "My Game Gardenia",
+              "driver": "Martin Andreasen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 18, 'tenths': 6}"
+            },
+            {
+              "nr": 9,
+              "name": "Thorin E P",
+              "driver": "Morten Friis",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.9,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 17, 'tenths': 7}"
+            },
+            {
+              "nr": 10,
+              "name": "Miss Kiss",
+              "driver": "Jeppe Rask",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.5,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 18, 'tenths': 9}"
+            },
+            {
+              "nr": 11,
+              "name": "MayIdancenow",
+              "driver": "Patrick Larsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.5,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 19, 'tenths': 3}"
+            },
+            {
+              "nr": 12,
+              "name": "M D",
+              "driver": "Birger Jørgensen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 19, 'tenths': 3}"
+            },
+            {
+              "nr": 13,
+              "name": "Little Bit Love",
+              "driver": "Mads Hviid",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 18, 'tenths': 2}"
+            },
+            {
+              "nr": 14,
+              "name": "Melvin K",
+              "driver": "Christian Sejer",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.4,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 19, 'tenths': 9}"
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "title": "V64-2 · 2060",
+          "distance": 2060,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Leonardo P",
+              "driver": "Kent Friborg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.7,
+              "shoes": "F:?/B:?",
+              "form": "aL {'minutes': 1, 'seconds': 16, 'tenths': 0}"
+            },
+            {
+              "nr": 2,
+              "name": "Mai Lee",
+              "driver": "Birger Jørgensen",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 40.5,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 16, 'tenths': 2}"
+            },
+            {
+              "nr": 3,
+              "name": "Kåtstone B",
+              "driver": "Henrik Lønborg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.7,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 16, 'tenths': 3}"
+            },
+            {
+              "nr": 4,
+              "name": "Maserati Flamingo",
+              "driver": "Magnus M. Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.1,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 16, 'tenths': 6}"
+            },
+            {
+              "nr": 5,
+              "name": "Legacy P",
+              "driver": "Jeppe Juel",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 11.6,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 14, 'tenths': 3}"
+            },
+            {
+              "nr": 6,
+              "name": "Miami",
+              "driver": "Knud Mønster",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 19.4,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 9}"
+            },
+            {
+              "nr": 7,
+              "name": "Lovely Day",
+              "driver": "Patrick Larsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.2,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 16, 'tenths': 5}"
+            },
+            {
+              "nr": 8,
+              "name": "Last Night",
+              "driver": "Kasper Foget",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.9,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 14, 'tenths': 7}"
+            },
+            {
+              "nr": 9,
+              "name": "Huff N Puff",
+              "driver": "Morten Friis",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.1,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 15, 'tenths': 6}"
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "title": "V64-3 · 2000",
+          "distance": 2000,
+          "start_method": "volte",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Daniella Gardenia",
+              "driver": "Birger Jørgensen",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 54.5,
+              "shoes": "F:?/B:?",
+              "form": "K {'minutes': 1, 'seconds': 13, 'tenths': 7}"
+            },
+            {
+              "nr": 2,
+              "name": "Gladys Knight",
+              "driver": "Freja Klitgaard",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.3,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 1}"
+            },
+            {
+              "nr": 3,
+              "name": "Jarl Lund",
+              "driver": "Per Juul",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 7}"
+            },
+            {
+              "nr": 4,
+              "name": "Junker Hydrup",
+              "driver": "Casper M. Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 18, 'tenths': 8}"
+            },
+            {
+              "nr": 5,
+              "name": "Nobel B M",
+              "driver": "Jonas Urth Pedersen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.8,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 17, 'tenths': 8}"
+            },
+            {
+              "nr": 6,
+              "name": "Twins in a Harry",
+              "driver": "Harald Dyhrberg",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.9,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 5}"
+            },
+            {
+              "nr": 7,
+              "name": "Ingar Halbak",
+              "driver": "Dennis Kristiansen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.6,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 16, 'tenths': 4}"
+            },
+            {
+              "nr": 8,
+              "name": "Go To Win The Game",
+              "driver": "Martin Andreasen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 5}"
+            },
+            {
+              "nr": 9,
+              "name": "Florican Rold",
+              "driver": "Morten Friis",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.0,
+              "shoes": "F:?/B:?",
+              "form": "L {'minutes': 1, 'seconds': 14, 'tenths': 9}"
+            },
+            {
+              "nr": 10,
+              "name": "Ericano",
+              "driver": "Kenneth Andersen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 0}"
+            },
+            {
+              "nr": 11,
+              "name": "Escape A P",
+              "driver": "Kristian Juul",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 6.8,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 1}"
+            },
+            {
+              "nr": 12,
+              "name": "Mostpeoplearegood",
+              "driver": "Lucas Kirk",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.2,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 15, 'tenths': 4}"
+            },
+            {
+              "nr": 13,
+              "name": "Enforalle P",
+              "driver": "Nicklas Korfitsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 10.1,
+              "shoes": "F:?/B:?",
+              "form": "M {'minutes': 1, 'seconds': 14, 'tenths': 5}"
+            }
+          ]
+        },
+        {
+          "leg": 4,
+          "title": "V64-4 · 2060",
+          "distance": 2060,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Lucid Flame",
+              "driver": "Jeppe Juel",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.4,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 15, 'tenths': 2}"
+            },
+            {
+              "nr": 2,
+              "name": "Let It Go",
+              "driver": "Jeppe Rask",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 15, 'tenths': 1}"
+            },
+            {
+              "nr": 3,
+              "name": "Maddie S",
+              "driver": "Knud Mønster",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 7.9,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 15, 'tenths': 1}"
+            },
+            {
+              "nr": 4,
+              "name": "Lucky Time",
+              "driver": "Kenneth Andersen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.8,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 6}"
+            },
+            {
+              "nr": 5,
+              "name": "Keystone Flamingo",
+              "driver": "Henrik Lønborg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 16, 'tenths': 0}"
+            },
+            {
+              "nr": 6,
+              "name": "I'm Vici",
+              "driver": "Nicklas Korfitsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 14, 'tenths': 8}"
+            },
+            {
+              "nr": 7,
+              "name": "Lovely Music",
+              "driver": "Birger Jørgensen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.8,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 7}"
+            },
+            {
+              "nr": 8,
+              "name": "Le Mans",
+              "driver": "Morten Friis",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 69.7,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 13, 'tenths': 9}"
+            },
+            {
+              "nr": 9,
+              "name": "Kiss Goodbye",
+              "driver": "Mads Hviid",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.5,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 4}"
+            }
+          ]
+        },
+        {
+          "leg": 5,
+          "title": "V64-5 · 2060",
+          "distance": 2060,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Natural Aveve",
+              "driver": "Julie Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": true,
+              "odds": null,
+              "share_pct": 0.6,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 0}"
+            },
+            {
+              "nr": 2,
+              "name": "Ique",
+              "driver": "Patrick Larsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 7}"
+            },
+            {
+              "nr": 3,
+              "name": "Imagine Light",
+              "driver": "Morten Friis",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 2.1,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 13, 'tenths': 2}"
+            },
+            {
+              "nr": 4,
+              "name": "Larenne Hill",
+              "driver": "Kasper Foget",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 27.6,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}"
+            },
+            {
+              "nr": 5,
+              "name": "Kun Sem",
+              "driver": "Henrik Lønborg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.6,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 15, 'tenths': 4}"
+            },
+            {
+              "nr": 6,
+              "name": "Optimaal",
+              "driver": "Birger Jørgensen",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 33.8,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 14, 'tenths': 0}"
+            },
+            {
+              "nr": 7,
+              "name": "Kick of Glory",
+              "driver": "Kent Friborg",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.9,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 13, 'tenths': 4}"
+            },
+            {
+              "nr": 8,
+              "name": "Juan",
+              "driver": "Jeppe Juel",
+              "pick": false,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 20.9,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 5}"
+            },
+            {
+              "nr": 9,
+              "name": "Jack Wee",
+              "driver": "Martin Nørlem",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.1,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 2}"
+            },
+            {
+              "nr": 10,
+              "name": "Jaguar",
+              "driver": "Nicklas Korfitsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 3.2,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 13, 'tenths': 2}"
+            }
+          ]
+        },
+        {
+          "leg": 6,
+          "title": "V64-6 · 2060",
+          "distance": 2060,
+          "start_method": "auto",
+          "horses": [
+            {
+              "nr": 1,
+              "name": "Jeteye Boom Bay",
+              "driver": "Jeppe Rask",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 6.8,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 0}"
+            },
+            {
+              "nr": 2,
+              "name": "Kingston Flamingo",
+              "driver": "Patrick Larsen",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 8.1,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 13, 'tenths': 1}"
+            },
+            {
+              "nr": 3,
+              "name": "Initus",
+              "driver": "Nicklas Korfitsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 0.7,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 13, 'tenths': 3}"
+            },
+            {
+              "nr": 4,
+              "name": "Komsålangborg",
+              "driver": "Knud Mønster",
+              "pick": true,
+              "rank": "A",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 33.5,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}"
+            },
+            {
+              "nr": 5,
+              "name": "Lara Barosso",
+              "driver": "Jan Dahlgaard",
+              "pick": true,
+              "rank": "B",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 25.7,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 13, 'tenths': 5}"
+            },
+            {
+              "nr": 6,
+              "name": "Gogo Gucci",
+              "driver": "Casper M. Nielsen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 5.3,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 2}"
+            },
+            {
+              "nr": 7,
+              "name": "Moses di Quattro",
+              "driver": "Jeppe Juel",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 8.6,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 3}"
+            },
+            {
+              "nr": 8,
+              "name": "Houdini Shadow",
+              "driver": "Kasper Foget",
+              "pick": true,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 6.0,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 5}"
+            },
+            {
+              "nr": 9,
+              "name": "Hendrix",
+              "driver": "Morten Friis",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 4.0,
+              "shoes": "F:?/B:?",
+              "form": "aK {'minutes': 1, 'seconds': 12, 'tenths': 4}"
+            },
+            {
+              "nr": 10,
+              "name": "Fighter K J",
+              "driver": "Birger Jørgensen",
+              "pick": false,
+              "rank": "C",
+              "scratch": false,
+              "odds": null,
+              "share_pct": 1.3,
+              "shoes": "F:?/B:?",
+              "form": "aM {'minutes': 1, 'seconds': 14, 'tenths': 4}"
             }
           ]
         }
       ]
     }
   ],
-  "updated_at": "2026-12-23T19:24:21.679733+00:00",
-  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "updated_at": "2026-12-23T19:26:10.813234+00:00",
+  "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
   "atg_rounds_fetched": 2,
   "source_health": {
     "atg": {
