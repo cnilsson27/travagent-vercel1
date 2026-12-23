@@ -64,7 +64,7 @@
               "share_pct": 17.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,6",
-              "note": "Tidig utmanare i loppet"
+              "note": "Plassen uppsatt med chans"
             },
             {
               "nr": 4,
@@ -89,7 +89,7 @@
               "share_pct": 24.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,6",
-              "note": "Mest spelad och stark form"
+              "note": "Mest spelad och stark favorit"
             },
             {
               "nr": 6,
@@ -114,7 +114,7 @@
               "share_pct": 20.9,
               "shoes": "F:S*/B:S",
               "form": "aK 1.11,8",
-              "note": "Vass kusk och fin kapacitet"
+              "note": "Kihlström kör giftig häst"
             },
             {
               "nr": 8,
@@ -163,7 +163,7 @@
               "share_pct": 15.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,4",
-              "note": "Intressant läge och form"
+              "note": "Skoglund travar starkt"
             },
             {
               "nr": 12,
@@ -232,7 +232,7 @@
               "share_pct": 22.0,
               "shoes": "F:S/B:S",
               "form": "K 1.25,7",
-              "note": "Stark form och bra streckprocent"
+              "note": "Kihle med stark formhäst"
             },
             {
               "nr": 5,
@@ -269,7 +269,7 @@
               "share_pct": 30.1,
               "shoes": "F:S*/B:S",
               "form": "M 1.27,3",
-              "note": "Omgångens mest spelade kallblod"
+              "note": "Omgångens mest betrodda"
             },
             {
               "nr": 8,
@@ -354,7 +354,7 @@
               "share_pct": 14.5,
               "shoes": "F:S/B:S",
               "form": "K 1.24,1",
-              "note": "Vojlock med god segerchans"
+              "note": "Lilius kan overraska"
             },
             {
               "nr": 15,
@@ -435,7 +435,7 @@
               "share_pct": 14.1,
               "shoes": "F:S/B:S",
               "form": "M 1.13,5",
-              "note": "Tipset bakom favoriten"
+              "note": "Djuse kör intressant motbud"
             },
             {
               "nr": 6,
@@ -508,7 +508,7 @@
               "share_pct": 52.9,
               "shoes": "F:S/B:S",
               "form": "L 1.13,3",
-              "note": "Klar favorit och jätteprocent"
+              "note": "Storprocentig spik i avdelningen"
             },
             {
               "nr": 12,
@@ -625,7 +625,7 @@
               "share_pct": 15.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,5",
-              "note": "Ska med på större system"
+              "note": "Pettersson utmanar favoriten"
             },
             {
               "nr": 6,
@@ -674,7 +674,7 @@
               "share_pct": 64.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4",
-              "note": "Omgångens största streckfavorit"
+              "note": "Klar favorit på strecken"
             }
           ]
         },
@@ -695,7 +695,7 @@
               "share_pct": 15.9,
               "shoes": "F:S/B:S",
               "form": "M 1.27,0",
-              "note": "Tidig position och form"
+              "note": "Lilius tractar från startspår"
             },
             {
               "nr": 2,
@@ -744,7 +744,7 @@
               "share_pct": 23.9,
               "shoes": "F:S/B:S",
               "form": "K 1.29,2",
-              "note": "Hög kapacitet i kullen"
+              "note": "Ohlsson med bra segerchans"
             },
             {
               "nr": 6,
@@ -781,7 +781,7 @@
               "share_pct": 24.6,
               "shoes": "F:S/B:S",
               "form": "M 1.28,6",
-              "note": "Betrodd direkt av spelarna"
+              "note": "Jonsson kör omgångens favorit"
             },
             {
               "nr": 9,
@@ -1612,7 +1612,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.7,
+              "share_pct": 3.6,
               "shoes": "F:BF/B:BF*",
               "form": "M 1.14,5"
             },
@@ -1880,7 +1880,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.9,
+              "share_pct": 1.8,
               "shoes": "F:BF/B:BF",
               "form": "aK 1.13,4"
             },
@@ -1936,7 +1936,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.6,
+              "share_pct": 6.5,
               "shoes": "F:BF*/B:BF*",
               "form": "aM 1.14,0"
             },
@@ -1972,7 +1972,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 33.5,
+              "share_pct": 33.6,
               "shoes": "F:S*/B:BF",
               "form": "aK 1.12,4"
             },
@@ -1984,7 +1984,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 26.2,
+              "share_pct": 26.1,
               "shoes": "F:BF*/B:S",
               "form": "aM 1.13,5"
             },
@@ -2053,7 +2053,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T20:02:16.834846+00:00",
+  "updated_at": "2026-12-23T20:04:22.631631+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "atg_rounds_fetched": 2,
   "source_health": {
