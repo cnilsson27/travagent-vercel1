@@ -1,19 +1,11 @@
-{
+﻿{
   "version": 2,
   "crons": [
-    {
-      "path": "/api/cron",
-      "schedule": "0 11 * * *"
-    },
-    {
-      "path": "/api/cron",
-      "schedule": "30 17 * * *"
-    }
+    { "path": "/api/cron", "schedule": "0 11 * * *" },
+    { "path": "/api/cron", "schedule": "30 17 * * *" }
   ],
   "rewrites": [
-    {
-      "source": "/",
-      "destination": "/public/index.html"
-    }
+    { "source": "/api/(.*)", "destination": "/api/index.py" },
+    { "source": "/", "destination": "/public/index.html" }
   ]
 }

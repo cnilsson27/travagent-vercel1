@@ -1,2 +1,2 @@
 ﻿[tool.vercel]
-entrypoint = "api.travdata:handler"
+entrypoint = "api.index:handler"
