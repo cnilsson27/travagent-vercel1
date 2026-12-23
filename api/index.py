@@ -136,102 +136,93 @@ LAST_ATG_DEBUG: list[dict[str, Any]] = []
 
 
 def fetch_atg_structured_rounds() -> list[dict[str, Any]]:
-    global LAST_ATG_DEBUG
-    LAST_ATG_DEBUG = []
+    """Hämtar strukturerade startlistor från ATGs fungerande racinginfo-API."""
     headers = {"Accept": "application/json", "Referer": "https://www.atg.se/"}
     rounds: list[dict[str, Any]] = []
 
     for game in ("V75", "V64", "V86", "GS75"):
         row_price = 0.6 if game == "V75" else (0.25 if game == "V86" else 1.0)
         target_legs = 7 if game in ("V75", "GS75") else (8 if game == "V86" else 6)
-        candidate_urls = (
-            f"https://www.atg.se/services/racinginfo/v1/api/products/{game}",
-            f"https://www.atg.se/services/racing/v1/games/{game}",
-        )
-        for url in candidate_urls:
-            try:
-                status, body, ok = _http_request(url, headers=headers, timeout=10)
-                if not ok:
-                    LAST_ATG_DEBUG.append({"game": game, "url": url, "status": status, "error": body[:160]})
-                    continue
-                payload = json.loads(body)
-                upcoming = payload.get("upcoming")
-                game_id = None
-                if isinstance(upcoming, list) and upcoming:
-                    game_id = upcoming[0].get("id")
-                elif isinstance(upcoming, dict):
-                    game_id = upcoming.get("id")
-                game_id = game_id or payload.get("id")
-                if not game_id:
-                    LAST_ATG_DEBUG.append({"game": game, "url": url, "status": status, "keys": list(payload.keys())[:8], "error": "no_game_id"})
-                    continue
-
-                game_url = (
-                    f"https://www.atg.se/services/racinginfo/v1/api/games/{game_id}"
-                    if "racinginfo" in url
-                    else f"https://www.atg.se/services/racing/v1/games/{game_id}"
-                )
-                gstatus, gbody, gok = _http_request(game_url, headers=headers, timeout=10)
-                if not gok:
-                    LAST_ATG_DEBUG.append({"game": game, "url": game_url, "status": gstatus, "error": gbody[:160]})
-                    continue
-                gdata = json.loads(gbody)
-                races = gdata.get("races") or []
-                if len(races) < target_legs:
-                    LAST_ATG_DEBUG.append({"game": game, "game_id": game_id, "races": len(races), "error": "too_few_races"})
-                    continue
-
-                track_name = (
-                    (gdata.get("tracks") or [{}])[0].get("name")
-                    or (races[0].get("track") or {}).get("name")
-                    or "ATG"
-                )
-                start_time = str(gdata.get("startTime") or races[0].get("startTime") or "")
-                game_date = start_time[:10] if len(start_time) >= 10 else datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
-                legs: list[dict[str, Any]] = []
-                for idx, race in enumerate(races[:target_legs], start=1):
-                    horses: list[dict[str, Any]] = []
-                    for s in (race.get("starts") or []):
-                        scratched = bool(s.get("scratched"))
-                        name = (s.get("horse") or {}).get("name") or f"Häst {s.get('number')}"
-                        driver = (s.get("driver") or {}).get("name") or "Okänd kusk"
-                        dist = (((s.get("pools") or {}).get(game) or {}).get("betDistribution"))
-                        rank = "A" if isinstance(dist, (int, float)) and dist >= 2500 else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
-                        horses.append({
-                            "nr": s.get("number"),
-                            "name": name,
-                            "driver": driver,
-                            "pick": not scratched,
-                            "rank": rank,
-                            "scratch": scratched,
-                        })
-                    if horses:
-                        legs.append({
-                            "leg": idx,
-                            "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
-                            "horses": horses,
-                        })
-
-                if len(legs) == target_legs:
-                    round_obj = {
-                        "id": f"{game.lower()}-{game_id}",
-                        "game": game,
-                        "track": track_name,
-                        "date": game_date,
-                        "start_time": start_time[11:16] if len(start_time) >= 16 else "",
-                        "row_price": row_price,
-                        "target_budget": TARGET_BUDGET_SEK,
-                        "recommended_rows": int(round(TARGET_BUDGET_SEK / row_price)),
-                        "note": f"Hämtad från ATG API ({game_id}). Strykningar markerade automatiskt.",
-                        "legs": legs,
-                    }
-                    rounds.append(balance_round_to_192(round_obj))
-                    LAST_ATG_DEBUG.append({"game": game, "game_id": game_id, "ok": True, "legs": len(legs)})
-                    break
-            except Exception as exc:
-                LAST_ATG_DEBUG.append({"game": game, "url": url, "error": str(exc)})
+        url = f"https://www.atg.se/services/racinginfo/v1/api/products/{game}"
+        try:
+            _, body, ok = _http_request(url, headers=headers, timeout=10)
+            if not ok:
                 continue
+            payload = json.loads(body)
+            upcoming = payload.get("upcoming")
+            game_id = None
+            if isinstance(upcoming, list) and upcoming:
+                game_id = upcoming[0].get("id")
+            elif isinstance(upcoming, dict):
+                game_id = upcoming.get("id")
+            game_id = game_id or payload.get("id")
+            if not game_id:
+                continue
+
+            _, gbody, gok = _http_request(
+                f"https://www.atg.se/services/racinginfo/v1/api/games/{game_id}",
+                headers=headers,
+                timeout=10,
+            )
+            if not gok:
+                continue
+            gdata = json.loads(gbody)
+            races = gdata.get("races") or []
+            if len(races) < target_legs:
+                continue
+
+            track_name = (
+                (gdata.get("tracks") or [{}])[0].get("name")
+                or (races[0].get("track") or {}).get("name")
+                or "ATG"
+            )
+            start_time = str(gdata.get("startTime") or races[0].get("startTime") or "")
+            game_date = start_time[:10] if len(start_time) >= 10 else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+            legs: list[dict[str, Any]] = []
+            for idx, race in enumerate(races[:target_legs], start=1):
+                horses: list[dict[str, Any]] = []
+                for s in (race.get("starts") or []):
+                    scratched = bool(s.get("scratched"))
+                    name = (s.get("horse") or {}).get("name") or f"Häst {s.get('number')}"
+                    driver_obj = s.get("driver") or {}
+                    driver = f"{driver_obj.get('firstName', '')} {driver_obj.get('lastName', '')}".strip() or driver_obj.get("name") or "Okänd kusk"
+                    dist = (((s.get("pools") or {}).get(game) or {}).get("betDistribution"))
+                    rank = (
+                        "A" if isinstance(dist, (int, float)) and dist >= 2500
+                        else ("B" if isinstance(dist, (int, float)) and dist >= 800 else "C")
+                    )
+                    horses.append({
+                        "nr": s.get("number"),
+                        "name": name,
+                        "driver": driver,
+                        "pick": not scratched,
+                        "rank": rank,
+                        "scratch": scratched,
+                    })
+                if horses:
+                    legs.append({
+                        "leg": idx,
+                        "title": f"{game}-{idx} · {race.get('name') or race.get('distance', '')}".strip(" ·"),
+                        "horses": horses,
+                    })
+
+            if len(legs) == target_legs:
+                round_obj = {
+                    "id": f"{game.lower()}-{game_id}",
+                    "game": game,
+                    "track": track_name,
+                    "date": game_date,
+                    "start_time": start_time[11:16] if len(start_time) >= 16 else "",
+                    "row_price": row_price,
+                    "target_budget": TARGET_BUDGET_SEK,
+                    "recommended_rows": int(round(TARGET_BUDGET_SEK / row_price)),
+                    "note": f"Hämtad från ATG racinginfo API ({game_id}). Strykningar markerade automatiskt.",
+                    "legs": legs,
+                }
+                rounds.append(balance_round_to_192(round_obj))
+        except Exception:
+            continue
 
     return rounds
 
