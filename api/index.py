@@ -292,7 +292,15 @@ def balance_round_to_192(round_data: dict[str, Any]) -> dict[str, Any]:
 
 
 def _clean_json_text(text: str) -> str:
-    return re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip(), flags=re.MULTILINE).strip()
+    start = cleaned.find("{")
+    end = cleaned.rfind("}")
+    if start != -1 and end != -1 and end > start:
+        cleaned = cleaned[start:end + 1]
+    # Ta bort // kommentarer och trailing commas som ibland slinker med
+    cleaned = re.sub(r"(?m)^\s*//.*$", "", cleaned)
+    cleaned = re.sub(r",\s*([}\]])", r"\1", cleaned)
+    return cleaned.strip()
 
 
 def run_ai_agent(base_data: dict[str, Any], snapshots: dict[str, dict[str, Any]]) -> tuple[dict[str, Any], str]:
