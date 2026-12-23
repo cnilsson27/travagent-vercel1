@@ -194,10 +194,15 @@ def load_base_data() -> dict[str, Any]:
     return seed
 
 
+LAST_SHOE_SAMPLE: dict[str, Any] = {}
+
+
 def fetch_atg_structured_rounds() -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Hämtar startlistor samt rik signaldata (form, skor, vagn, odds, streck, distans) från ATG racinginfo."""
     headers = {"Accept": "application/json", "Referer": "https://www.atg.se/"}
     rounds: list[dict[str, Any]] = []
+    global LAST_SHOE_SAMPLE
+    LAST_SHOE_SAMPLE = {}
     dossiers: dict[str, Any] = {}
 
     for game in ("V75", "V64", "V86", "GS75"):
@@ -259,6 +264,12 @@ def fetch_atg_structured_rounds() -> tuple[list[dict[str, Any]], dict[str, Any]]
                         or "Okänd kusk"
                     )
                     odds_val, share_val = _extract_odds_and_share(s, game)
+                    if not LAST_SHOE_SAMPLE:
+                        LAST_SHOE_SAMPLE = {
+                            "horse_shoes": horse_obj.get("shoes"),
+                            "horse_shoeInfo": horse_obj.get("shoeInfo"),
+                            "start_keys": list(s.keys())[:15],
+                        }
                     shoes_str = _extract_shoe_summary(horse_obj, s)
                     form_str = _extract_form_summary(horse_obj)
                     sulky = (horse_obj.get("sulky") or {}).get("type") or s.get("sulky") or ""
@@ -677,7 +688,7 @@ def execute_pipeline() -> dict[str, Any]:
             "has_github_token": bool(os.getenv("GITHUB_TOKEN", "").strip()),
             "has_github_repo": bool(os.getenv("GITHUB_REPO", "").strip()),
         },
-        "atg_rounds_fetched": len(atg_rounds),
+        "atg_rounds_fetched": len(atg_rounds), "atg_shoe_sample": LAST_SHOE_SAMPLE,
         "persistence": persistence,
         "data": candidate,
         "checks": checks,

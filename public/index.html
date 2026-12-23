@@ -129,7 +129,7 @@
             h.driver || '',
             h.share_pct != null ? `${h.share_pct}%` : '',
             h.odds != null ? `odds ${h.odds}` : '',
-            h.shoes && h.shoes !== 'F:?/B:?' ? h.shoes : '',
+            h.shoes && !h.shoes.includes('?:') && h.shoes !== 'F:?/B:?' && h.shoes !== 'F:?*/B:?' && h.shoes !== 'F:?/B:?*' && h.shoes !== 'F:?*/B:?*' ? h.shoes : '',
             h.form || ''
           ].filter(Boolean).join(' · ');
           const noteLine = h.note ? `<div class="sub" style="color:#cbd5e1;">${h.note}</div>` : '';
