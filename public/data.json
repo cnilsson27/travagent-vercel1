@@ -31,7 +31,7 @@
               "nr": 1,
               "name": "Diamond Jackie",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -55,7 +55,7 @@
               "nr": 4,
               "name": "Ronja Muscles",
               "driver": "Marcus Lilius",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -79,7 +79,7 @@
               "nr": 7,
               "name": "Global Good Girl",
               "driver": "Örjan Kihlström",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -87,7 +87,7 @@
               "nr": 8,
               "name": "Datos Marianna",
               "driver": "Viktor Lyck",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -95,7 +95,7 @@
               "nr": 9,
               "name": "Ajlexes MagicWoman",
               "driver": "Tomas Pettersson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -111,7 +111,7 @@
               "nr": 11,
               "name": "Tactic Lane",
               "driver": "Rikard N Skoglund",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -133,7 +133,7 @@
               "nr": 1,
               "name": "Sol Flamma",
               "driver": "Tomas Pettersson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -141,7 +141,7 @@
               "nr": 2,
               "name": "Teknopuma",
               "driver": "Olle Alsén",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -149,7 +149,7 @@
               "nr": 3,
               "name": "Fjellkos Borka",
               "driver": "Ulf Ohlsson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -165,7 +165,7 @@
               "nr": 5,
               "name": "Hulte Janina",
               "driver": "Johanna Stark",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -173,7 +173,7 @@
               "nr": 6,
               "name": "Belse Tösen",
               "driver": "Jimmy H Andersson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -189,7 +189,7 @@
               "nr": 8,
               "name": "Lill Tesla",
               "driver": "Kajsa Frick",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -197,7 +197,7 @@
               "nr": 9,
               "name": "Dhyana S.",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -237,7 +237,7 @@
               "nr": 14,
               "name": "Sjö Kosa",
               "driver": "Marcus Lilius",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -291,7 +291,7 @@
               "nr": 5,
               "name": "Light the Lamp",
               "driver": "Mats E Djuse",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -355,7 +355,7 @@
               "nr": 13,
               "name": "Tyson Renegade",
               "driver": "Sybille Tinter",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -417,7 +417,7 @@
               "nr": 5,
               "name": "Ajlexes Hans",
               "driver": "Tomas Pettersson",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -463,7 +463,7 @@
               "nr": 1,
               "name": "Hade Tur",
               "driver": "Marcus Lilius",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -496,7 +496,7 @@
               "name": "Mons Wild Odin",
               "driver": "Ulf Ohlsson",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
@@ -605,7 +605,7 @@
               "nr": 3,
               "name": "Rienzi Boko",
               "driver": "Magnus A Djuse",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -622,7 +622,7 @@
               "name": "Altair",
               "driver": "Peter G Norman",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false
             },
             {
@@ -715,15 +715,15 @@
               "nr": 1,
               "name": "Briskeby Pilen",
               "driver": "Örjan Kihlström",
-              "pick": false,
-              "rank": "B",
+              "pick": true,
+              "rank": "A",
               "scratch": false
             },
             {
               "nr": 2,
               "name": "Guli Hektor",
               "driver": "Mats E Djuse",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -731,7 +731,7 @@
               "nr": 3,
               "name": "Klack Vidar",
               "driver": "Oskar Kylin Blom",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -739,7 +739,7 @@
               "nr": 4,
               "name": "Guldhagens Pirat",
               "driver": "Ulf Ohlsson",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -838,7 +838,7 @@
               "nr": 2,
               "name": "Montmartre Cash",
               "driver": "Knud Mønster",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -854,7 +854,7 @@
               "nr": 4,
               "name": "Murphy's Law",
               "driver": "Kasper Foget",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -862,7 +862,7 @@
               "nr": 5,
               "name": "Malik",
               "driver": "Magnus M. Nielsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -870,7 +870,7 @@
               "nr": 6,
               "name": "Mrs Thy",
               "driver": "Casper M. Nielsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -886,7 +886,7 @@
               "nr": 8,
               "name": "My Game Gardenia",
               "driver": "Martin Andreasen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -894,7 +894,7 @@
               "nr": 9,
               "name": "Thorin E P",
               "driver": "Morten Friis",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -902,7 +902,7 @@
               "nr": 10,
               "name": "Miss Kiss",
               "driver": "Jeppe Rask",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -910,7 +910,7 @@
               "nr": 11,
               "name": "MayIdancenow",
               "driver": "Patrick Larsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -918,7 +918,7 @@
               "nr": 12,
               "name": "M D",
               "driver": "Birger Jørgensen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -926,7 +926,7 @@
               "nr": 13,
               "name": "Little Bit Love",
               "driver": "Mads Hviid",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -948,7 +948,7 @@
               "nr": 1,
               "name": "Leonardo P",
               "driver": "Kent Friborg",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -964,7 +964,7 @@
               "nr": 3,
               "name": "Kåtstone B",
               "driver": "Henrik Lønborg",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -972,7 +972,7 @@
               "nr": 4,
               "name": "Maserati Flamingo",
               "driver": "Magnus M. Nielsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -988,7 +988,7 @@
               "nr": 6,
               "name": "Miami",
               "driver": "Knud Mønster",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -996,7 +996,7 @@
               "nr": 7,
               "name": "Lovely Day",
               "driver": "Patrick Larsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false
             },
@@ -1004,7 +1004,7 @@
               "nr": 8,
               "name": "Last Night",
               "driver": "Kasper Foget",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false
             },
@@ -1136,7 +1136,7 @@
               "nr": 1,
               "name": "Lucid Flame",
               "driver": "Jeppe Juel",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -1254,7 +1254,7 @@
               "nr": 6,
               "name": "Optimaal",
               "driver": "Birger Jørgensen",
-              "pick": false,
+              "pick": true,
               "rank": "A",
               "scratch": false
             },
@@ -1300,7 +1300,7 @@
               "nr": 1,
               "name": "Jeteye Boom Bay",
               "driver": "Jeppe Rask",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -1308,7 +1308,7 @@
               "nr": 2,
               "name": "Kingston Flamingo",
               "driver": "Patrick Larsen",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -1316,7 +1316,7 @@
               "nr": 3,
               "name": "Initus",
               "driver": "Nicklas Korfitsen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false
             },
@@ -1332,7 +1332,7 @@
               "nr": 5,
               "name": "Lara Barosso",
               "driver": "Jan Dahlgaard",
-              "pick": false,
+              "pick": true,
               "rank": "A",
               "scratch": false
             },
@@ -1348,7 +1348,7 @@
               "nr": 7,
               "name": "Moses di Quattro",
               "driver": "Jeppe Juel",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false
             },
@@ -1381,8 +1381,8 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T19:12:47.212209+00:00",
-  "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "updated_at": "2026-12-23T19:14:59.295207+00:00",
+  "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
   "atg_rounds_fetched": 2,
   "source_health": {
     "atg": {
