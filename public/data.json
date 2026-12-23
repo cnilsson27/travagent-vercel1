@@ -63,8 +63,7 @@
               "odds": null,
               "share_pct": 17.6,
               "shoes": "F:S/B:S",
-              "form": "aK 1.12,6",
-              "note": "Tidig utmanare i felfritt lopp"
+              "form": "aK 1.12,6"
             },
             {
               "nr": 4,
@@ -83,13 +82,13 @@
               "name": "Monnier Mearas",
               "driver": "Magnus A Djuse",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 24.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,6",
-              "note": "Mest spelad och stark form"
+              "note": "Hög bettprocent och stark form"
             },
             {
               "nr": 6,
@@ -113,8 +112,7 @@
               "odds": null,
               "share_pct": 20.9,
               "shoes": "F:S*/B:S",
-              "form": "aK 1.11,8",
-              "note": "Farlig motbud med Kihlström"
+              "form": "aK 1.11,8"
             },
             {
               "nr": 8,
@@ -162,8 +160,7 @@
               "odds": null,
               "share_pct": 15.6,
               "shoes": "F:S/B:S",
-              "form": "aK 1.11,4",
-              "note": "Intressant segerbud från bakspår"
+              "form": "aK 1.11,4"
             },
             {
               "nr": 12,
@@ -231,8 +228,7 @@
               "odds": null,
               "share_pct": 22.0,
               "shoes": "F:S/B:S",
-              "form": "K 1.25,7",
-              "note": "Kallblod med god kapacitet"
+              "form": "K 1.25,7"
             },
             {
               "nr": 5,
@@ -263,13 +259,13 @@
               "name": "Kalida",
               "driver": "Jorma Kontio",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 30.1,
               "shoes": "F:S*/B:S",
               "form": "M 1.27,3",
-              "note": "Omgångens mest spelade kalla"
+              "note": "Favorit i omgången med chans"
             },
             {
               "nr": 8,
@@ -353,8 +349,7 @@
               "odds": null,
               "share_pct": 14.5,
               "shoes": "F:S/B:S",
-              "form": "K 1.24,1",
-              "note": "Tipset räcker långt i volten"
+              "form": "K 1.24,1"
             },
             {
               "nr": 15,
@@ -434,8 +429,7 @@
               "odds": null,
               "share_pct": 14.1,
               "shoes": "F:S/B:S",
-              "form": "M 1.13,5",
-              "note": "Formstark utmanare bakom favoriten"
+              "form": "M 1.13,5"
             },
             {
               "nr": 6,
@@ -508,7 +502,7 @@
               "share_pct": 52.9,
               "shoes": "F:S/B:S",
               "form": "L 1.13,3",
-              "note": "Jättefavorit och klar A-häst"
+              "note": "Omgångens storfavorit och spik"
             },
             {
               "nr": 12,
@@ -543,7 +537,7 @@
               "scratch": true,
               "odds": null,
               "share_pct": 0.0,
-              "shoes": "F:S*/B:S*",
+              "shoes": "",
               "form": "L 1.14,3"
             },
             {
@@ -624,8 +618,7 @@
               "odds": null,
               "share_pct": 15.6,
               "shoes": "F:S/B:S",
-              "form": "aK 1.10,5",
-              "note": "Tidig vid gardering"
+              "form": "aK 1.10,5"
             },
             {
               "nr": 6,
@@ -674,7 +667,7 @@
               "share_pct": 64.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4",
-              "note": "Omgångens största streckfavorit"
+              "note": "Tung favorit i avdelningen"
             }
           ]
         },
@@ -694,8 +687,7 @@
               "odds": null,
               "share_pct": 15.9,
               "shoes": "F:S/B:S",
-              "form": "M 1.27,0",
-              "note": "Intressant läge och tidig"
+              "form": "M 1.27,0"
             },
             {
               "nr": 2,
@@ -743,8 +735,7 @@
               "odds": null,
               "share_pct": 23.9,
               "shoes": "F:S/B:S",
-              "form": "K 1.29,2",
-              "note": "Vass form och Ulf Ohlsson"
+              "form": "K 1.29,2"
             },
             {
               "nr": 6,
@@ -775,13 +766,13 @@
               "name": "Haderian",
               "driver": "Jimmy Jonsson",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 24.6,
               "shoes": "F:S/B:S",
               "form": "M 1.28,6",
-              "note": "Spelad till favoritskap i avdelningen"
+              "note": "Meest spelade i kallblodsloppet"
             },
             {
               "nr": 9,
@@ -1220,7 +1211,7 @@
       "row_price": 1.0,
       "target_budget": 192.0,
       "recommended_rows": 192,
-      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys.",
+      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys. | Strategi: Spikar Le Mans och Daniella Gardenia, garderar övriga jämna lopp.",
       "legs": [
         {
           "leg": 1,
@@ -1236,7 +1227,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 24.6,
+              "share_pct": 24.4,
               "shoes": "F:S/B:S",
               "form": ""
             },
@@ -1260,7 +1251,7 @@
               "rank": "C",
               "scratch": true,
               "odds": null,
-              "share_pct": 4.0,
+              "share_pct": 3.9,
               "shoes": "",
               "form": ""
             },
@@ -1268,11 +1259,11 @@
               "nr": 4,
               "name": "Murphy's Law",
               "driver": "Kasper Foget",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 9.3,
+              "share_pct": 9.2,
               "shoes": "F:S/B:S",
               "form": ""
             },
@@ -1296,7 +1287,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.5,
               "shoes": "",
               "form": "M 1.24,2"
             },
@@ -1308,7 +1299,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 39.1,
+              "share_pct": 39.4,
               "shoes": "F:S/B:S",
               "form": "M 1.18,8"
             },
@@ -1328,7 +1319,7 @@
               "nr": 9,
               "name": "Thorin E P",
               "driver": "Morten Friis",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1368,7 +1359,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.7,
+              "share_pct": 0.8,
               "shoes": "",
               "form": "M 1.19,3"
             },
@@ -1380,7 +1371,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.7,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "M 1.18,2"
             },
@@ -1424,7 +1415,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 41.8,
+              "share_pct": 42.0,
               "shoes": "",
               "form": "aM 1.16,2"
             },
@@ -1456,11 +1447,11 @@
               "nr": 5,
               "name": "Legacy P",
               "driver": "Jeppe Juel",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 11.5,
+              "share_pct": 11.6,
               "shoes": "",
               "form": "aK 1.14,3"
             },
@@ -1472,7 +1463,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 19.2,
+              "share_pct": 19.3,
               "shoes": "F:BF/B:BF",
               "form": "aM 1.14,9"
             },
@@ -1492,11 +1483,11 @@
               "nr": 8,
               "name": "Last Night",
               "driver": "Kasper Foget",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.6,
+              "share_pct": 10.5,
               "shoes": "F:BF/B:S",
               "form": "aK 1.14,7"
             },
@@ -1508,7 +1499,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.9,
+              "share_pct": 3.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,6"
             }
@@ -1528,7 +1519,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 54.9,
+              "share_pct": 55.2,
               "shoes": "F:S/B:BF*",
               "form": "K 1.13,7"
             },
@@ -1600,7 +1591,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.6,
+              "share_pct": 5.5,
               "shoes": "",
               "form": "M 1.16,4"
             },
@@ -1612,7 +1603,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.6,
+              "share_pct": 3.5,
               "shoes": "F:BF/B:BF*",
               "form": "M 1.14,5"
             },
@@ -1624,7 +1615,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.9,
+              "share_pct": 4.8,
               "shoes": "",
               "form": "L 1.14,9"
             },
@@ -1668,11 +1659,11 @@
               "nr": 13,
               "name": "Enforalle P",
               "driver": "Nicklas Korfitsen",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.3,
+              "share_pct": 10.4,
               "shoes": "",
               "form": "M 1.14,5"
             }
@@ -1692,7 +1683,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.2,
+              "share_pct": 5.1,
               "shoes": "",
               "form": "aK 1.15,2"
             },
@@ -1704,7 +1695,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.8,
+              "share_pct": 0.7,
               "shoes": "F:BF/B:BF",
               "form": "aK 1.15,1"
             },
@@ -1712,7 +1703,7 @@
               "nr": 3,
               "name": "Maddie S",
               "driver": "Knud Mønster",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1740,7 +1731,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.4,
+              "share_pct": 4.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,0"
             },
@@ -1764,7 +1755,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.9,
+              "share_pct": 6.1,
               "shoes": "",
               "form": "aM 1.14,7"
             },
@@ -1776,7 +1767,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 70.1,
+              "share_pct": 69.9,
               "shoes": "F:BF/B:S*",
               "form": "aM 1.13,9"
             },
@@ -1788,7 +1779,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.4,
+              "share_pct": 3.5,
               "shoes": "F:BF*/B:S",
               "form": "aM 1.14,4"
             }
@@ -1808,7 +1799,7 @@
               "rank": "C",
               "scratch": true,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.5,
               "shoes": "",
               "form": "aM 1.14,0"
             },
@@ -1816,7 +1807,7 @@
               "nr": 2,
               "name": "Ique",
               "driver": "Patrick Larsen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -1832,7 +1823,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.2,
+              "share_pct": 2.1,
               "shoes": "F:BF/B:BF*",
               "form": "aK 1.13,2"
             },
@@ -1868,7 +1859,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 34.0,
+              "share_pct": 34.1,
               "shoes": "",
               "form": "aK 1.14,0"
             },
@@ -1888,11 +1879,11 @@
               "nr": 8,
               "name": "Juan",
               "driver": "Jeppe Juel",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 20.9,
+              "share_pct": 21.0,
               "shoes": "",
               "form": "aM 1.14,5"
             },
@@ -1904,7 +1895,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.0,
+              "share_pct": 2.9,
               "shoes": "F:BF*/B:BF*",
               "form": "aM 1.14,2"
             },
@@ -1916,7 +1907,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.0,
+              "share_pct": 3.1,
               "shoes": "",
               "form": "aK 1.13,2"
             }
@@ -1932,11 +1923,11 @@
               "nr": 1,
               "name": "Jeteye Boom Bay",
               "driver": "Jeppe Rask",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.5,
+              "share_pct": 6.4,
               "shoes": "F:BF*/B:BF*",
               "form": "aM 1.14,0"
             },
@@ -1948,7 +1939,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 8.1,
+              "share_pct": 8.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,1"
             },
@@ -1972,7 +1963,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 33.6,
+              "share_pct": 33.7,
               "shoes": "F:S*/B:BF",
               "form": "aK 1.12,4"
             },
@@ -1984,7 +1975,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 26.2,
+              "share_pct": 26.3,
               "shoes": "F:BF*/B:S",
               "form": "aM 1.13,5"
             },
@@ -1996,7 +1987,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.2,
+              "share_pct": 5.1,
               "shoes": "",
               "form": "aK 1.12,2"
             },
@@ -2004,11 +1995,11 @@
               "nr": 7,
               "name": "Moses di Quattro",
               "driver": "Jeppe Juel",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 8.3,
+              "share_pct": 8.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,3"
             },
@@ -2016,11 +2007,11 @@
               "nr": 8,
               "name": "Houdini Shadow",
               "driver": "Kasper Foget",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.1,
+              "share_pct": 6.2,
               "shoes": "F:S*/B:S",
               "form": "aK 1.12,5"
             },
@@ -2050,11 +2041,16 @@
             }
           ]
         }
-      ]
+      ],
+      "optimizer_strategy": "Spikar Le Mans och Daniella Gardenia, garderar övriga jämna lopp."
     }
   ],
-  "updated_at": "2026-12-23T20:26:09.298822+00:00",
+  "updated_at": "2026-12-23T20:47:37.728412+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
+  "optimizer_modes": {
+    "v75-V75_2026-12-23_12_5": "optimizer_fallback_http_503",
+    "v64-V64_2026-12-24_54_1": "optimizer_ok:4x4x1x1x4x3"
+  },
   "atg_rounds_fetched": 2,
   "source_health": {
     "atg": {
