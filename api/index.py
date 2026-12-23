@@ -111,23 +111,53 @@ def _http_request(
 
 
 def _extract_shoe_summary(horse_obj: dict[str, Any], start_obj: dict[str, Any]) -> str:
-    shoe_info = horse_obj.get("shoeInfo") or start_obj.get("shoeInfo") or {}
+    shoe_info = horse_obj.get("shoeInfo") or start_obj.get("shoeInfo") or horse_obj.get("shoes") or start_obj.get("shoes") or {}
     if isinstance(shoe_info, dict):
         front = shoe_info.get("front") or {}
         back = shoe_info.get("back") or {}
-        f_shoe = "BF" if front.get("shoe") is False else ("S" if front.get("shoe") is True else "?")
-        b_shoe = "BF" if back.get("shoe") is False else ("S" if back.get("shoe") is True else "?")
-        f_chg = "ny" if front.get("changed") else ""
-        b_chg = "ny" if back.get("changed") else ""
-        return f"F:{f_shoe}{f_chg}/B:{b_shoe}{b_chg}"
-    return ""
+        def _side(d: Any) -> str:
+            if not isinstance(d, dict):
+                return "?"
+            if d.get("shoe") is False or d.get("barefoot") is True:
+                tag = "BF"
+            elif d.get("shoe") is True:
+                tag = "S"
+            else:
+                tag = "?"
+            return tag + ("*" if d.get("changed") else "")
+        return f"F:{_side(front)}/B:{_side(back)}"
+    return str(shoe_info).strip()
+
+
+def _format_record_time(val: Any) -> str:
+    if isinstance(val, dict):
+        m = val.get("minutes")
+        s = val.get("seconds")
+        t = val.get("tenths")
+        if m is not None and s is not None:
+            sec = f"{int(s):02d}" if int(m) > 0 else f"{int(s)}"
+            tenth = f",{int(t)}" if t is not None else ""
+            return f"{int(m)}.{sec}{tenth}"
+    if val is None:
+        return ""
+    raw = str(val).strip()
+    if raw.startswith("{") and "minutes" in raw:
+        m_match = re.search(r"['\"]?minutes['\"]?\s*:\s*(\d+)", raw)
+        s_match = re.search(r"['\"]?seconds['\"]?\s*:\s*(\d+)", raw)
+        t_match = re.search(r"['\"]?tenths['\"]?\s*:\s*(\d+)", raw)
+        if m_match and s_match:
+            m_i = int(m_match.group(1))
+            s_i = int(s_match.group(1))
+            t_s = f",{int(t_match.group(1))}" if t_match else ""
+            return f"{m_i}.{s_i:02d}{t_s}" if m_i > 0 else f"{s_i}{t_s}"
+    return raw
 
 
 def _extract_form_summary(horse_obj: dict[str, Any]) -> str:
     record = horse_obj.get("record") or {}
     if isinstance(record, dict):
-        code = record.get("code") or ""
-        time_str = record.get("time") or ""
+        code = str(record.get("code") or "").strip()
+        time_str = _format_record_time(record.get("time"))
         if code or time_str:
             return f"{code} {time_str}".strip()
     results = horse_obj.get("results")
@@ -423,6 +453,56 @@ def _clean_json_text(text: str) -> str:
     return cleaned.strip()
 
 
+def _merge_ai_annotations(base_data: dict[str, Any], parsed: dict[str, Any]) -> dict[str, Any]:
+    merged = json.loads(json.dumps(base_data, ensure_ascii=False))
+    annotations: dict[tuple[str, int, int], dict[str, Any]] = {}
+
+    raw_picks = parsed.get("picks")
+    if isinstance(raw_picks, list):
+        for item in raw_picks:
+            if not isinstance(item, dict):
+                continue
+            try:
+                key = (str(item.get("round_id", "")), int(item.get("leg", 0)), int(item.get("nr", 0)))
+                annotations[key] = item
+            except (TypeError, ValueError):
+                continue
+
+    # Bakåtkompatibilitet om modellen ändå skickade rounds
+    if not annotations and isinstance(parsed.get("rounds"), list):
+        for r in parsed["rounds"]:
+            rid = str(r.get("id", ""))
+            for leg in (r.get("legs") or []):
+                lnum = int(leg.get("leg", 0) or 0)
+                for h in (leg.get("horses") or []):
+                    try:
+                        annotations[(rid, lnum, int(h.get("nr", 0)))] = h
+                    except (TypeError, ValueError):
+                        continue
+
+    for r in (merged.get("rounds") or []):
+        rid = str(r.get("id", ""))
+        for leg in (r.get("legs") or []):
+            lnum = int(leg.get("leg", 0) or 0)
+            for h in (leg.get("horses") or []):
+                try:
+                    nr = int(h.get("nr", 0))
+                except (TypeError, ValueError):
+                    continue
+                ann = annotations.get((rid, lnum, nr))
+                if not ann:
+                    continue
+                rank = str(ann.get("rank") or "").upper()
+                if rank in ("A", "B", "C"):
+                    h["rank"] = rank
+                note = str(ann.get("note") or "").strip()
+                if note:
+                    h["note"] = note[:90]
+                if "scratch" in ann and isinstance(ann["scratch"], bool) and h.get("scratch") is False:
+                    h["scratch"] = ann["scratch"]
+    return merged
+
+
 def run_ai_agent(
     base_data: dict[str, Any],
     snapshots: dict[str, dict[str, Any]],
@@ -433,16 +513,35 @@ def run_ai_agent(
         for k, v in snapshots.items()
         if v.get("has_horse_data") and v.get("snippet")
     }
+    compact_rounds = []
+    for r in (base_data.get("rounds") or []):
+        legs_summary = []
+        for leg in (r.get("legs") or []):
+            horses_summary = [
+                {
+                    "nr": h.get("nr"),
+                    "name": h.get("name"),
+                    "driver": h.get("driver"),
+                    "rank": h.get("rank"),
+                    "scratch": h.get("scratch"),
+                    "share_pct": h.get("share_pct"),
+                    "shoes": h.get("shoes"),
+                    "form": _format_record_time(h.get("form")),
+                }
+                for h in (leg.get("horses") or [])
+            ]
+            legs_summary.append({"leg": leg.get("leg"), "horses": horses_summary})
+        compact_rounds.append({"id": r.get("id"), "game": r.get("game"), "track": r.get("track"), "legs": legs_summary})
+
     prompt = (
         "Du är en svensk travexpert och spelanalytiker för V75, V64, V86 och GS75. "
-        "Analysera varje häst utifrån ATG-signalerna (odds, streckandel, skor/barfota, sulky, spår, formrad, strykningar) "
-        "och källutdragen från svenska travsajter. Väg in spelvärde (understreckade/bra odds med stark form/skor) "
-        "tillsammans med favoriter. Hitta INTE på hästar eller kuskar som inte finns i indatan. "
-        "Uppdatera rank ('A', 'B', 'C'), scratch och lägg till kort 'note' (max 8 ord) på varje häst. "
-        "Behåll exakt JSON-schema (rounds, legs, horses). Svara ENDAST med giltig JSON.\n\n"
-        f"ATG_SIGNALER={json.dumps(dossiers, ensure_ascii=False)[:9000]}\n\n"
-        f"DATA={json.dumps(base_data, ensure_ascii=False)[:9000]}\n\n"
-        f"KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:6000]}"
+        "Bedöm ALLA omgångar och avdelningar i DATA utifrån ATG_SIGNALER och KALLOR. "
+        "Returnera ENDAST JSON med nyckeln 'picks': en lista av objekt "
+        "{\"round_id\":\"...\",\"leg\":1,\"nr\":5,\"rank\":\"A|B|C\",\"note\":\"kort motivering max 8 ord\"}. "
+        "Skriv INTE om rounds eller legs. Hitta INTE på hästar eller kuskar.\n\n"
+        f"DATA={json.dumps(compact_rounds, ensure_ascii=False)[:10000]}\n\n"
+        f"ATG_SIGNALER={json.dumps(dossiers, ensure_ascii=False)[:6000]}\n\n"
+        f"KALLOR={json.dumps(valid_sources, ensure_ascii=False)[:4000]}"
     )
 
     gemini_key = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
@@ -458,7 +557,7 @@ def run_ai_agent(
                 method="POST",
                 json_body={
                     "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"responseMimeType": "application/json"},
+                    "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 8192},
                 },
                 timeout=25,
             )
@@ -467,13 +566,13 @@ def run_ai_agent(
             payload = json.loads(body)
             text = payload["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(_clean_json_text(text))
-            if isinstance(parsed, dict) and isinstance(parsed.get("rounds"), list) and parsed["rounds"]:
-                return parsed, f"gemini_api:{model}"
+            if isinstance(parsed, dict) and (isinstance(parsed.get("picks"), list) or isinstance(parsed.get("rounds"), list)):
+                merged = _merge_ai_annotations(base_data, parsed)
+                return merged, f"gemini_api:{model}"
         except Exception as exc:
             return base_data, f"gemini_api_error:{exc}"
 
     return base_data, "deterministic_fallback_no_api_key"
-
 
 def persist_to_github_if_configured(data: dict[str, Any]) -> dict[str, Any]:
     token = os.getenv("GITHUB_TOKEN", "").strip()
@@ -522,6 +621,11 @@ def execute_pipeline() -> dict[str, Any]:
     else:
         working_data["data_status"] = base_data.get("data_status", "seed_awaiting_live_sync")
 
+    for _r in (working_data.get("rounds") or []):
+        for _l in (_r.get("legs") or []):
+            for _h in (_l.get("horses") or []):
+                if "form" in _h:
+                    _h["form"] = _format_record_time(_h.get("form"))
     candidate, agent_mode = run_ai_agent(working_data, snapshots, dossiers)
 
     ok_ph, ph_msg = hook_validate_no_placeholders(candidate)
