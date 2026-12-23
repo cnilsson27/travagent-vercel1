@@ -802,7 +802,8 @@ def execute_pipeline() -> dict[str, Any]:
 
     candidate["rounds"] = balanced_rounds
     candidate["updated_at"] = datetime.now(timezone.utc).isoformat()
-    candidate["agent_mode"] = agent_mode`n    candidate["optimizer_modes"] = optimizer_modes
+    candidate["agent_mode"] = agent_mode
+    candidate["optimizer_modes"] = optimizer_modes
     candidate["atg_rounds_fetched"] = len(atg_rounds)
     candidate["source_health"] = {
         k: {
