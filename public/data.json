@@ -21,7 +21,7 @@
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "ATG racinginfo (V75_2026-12-25_27_5) + form/skor/odds/streck-analys. | Strategi: Spikar säkra favoriter och garderar i jämna lopp för optimal utdelning.",
+      "note": "ATG racinginfo (V75_2026-12-25_27_5) + form/skor/odds/streck-analys. | Strategi: Reducerad produkt på 320 rader med spikar på klara favoriter.",
       "legs": [
         {
           "leg": 1,
@@ -37,7 +37,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.5,
+              "share_pct": 3.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7"
             },
@@ -49,7 +49,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.8,
+              "share_pct": 4.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,4"
             },
@@ -61,7 +61,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.6,
+              "share_pct": 1.7,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7"
             },
@@ -82,10 +82,10 @@
               "name": "Hjalmar Xpress",
               "driver": "Hanna Olofsson",
               "pick": true,
-              "rank": "C",
+              "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 13.4,
+              "share_pct": 15.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,0"
             },
@@ -97,7 +97,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.7,
+              "share_pct": 10.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,1"
             },
@@ -109,7 +109,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.5,
+              "share_pct": 0.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9"
             },
@@ -121,7 +121,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 30.0,
+              "share_pct": 26.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,3"
             },
@@ -133,7 +133,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.3,
+              "share_pct": 4.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,8"
             },
@@ -157,7 +157,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 31.7,
+              "share_pct": 30.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,9"
             },
@@ -169,7 +169,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.8,
+              "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,9"
             }
@@ -189,7 +189,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.9,
+              "share_pct": 8.5,
               "shoes": "F:S/B:S",
               "form": "K 1.30,1"
             },
@@ -201,7 +201,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.0,
+              "share_pct": 3.4,
               "shoes": "F:S/B:S",
               "form": "M 1.27,3"
             },
@@ -213,7 +213,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.0,
+              "share_pct": 6.7,
               "shoes": "F:S/B:S",
               "form": "K 1.28,6"
             },
@@ -237,7 +237,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.0,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "K 1.26,6"
             },
@@ -249,7 +249,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 7.3,
+              "share_pct": 8.9,
               "shoes": "F:S/B:S",
               "form": "K 1.27,4"
             },
@@ -261,7 +261,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.2,
+              "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "K 1.29,6"
             },
@@ -273,7 +273,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.1,
+              "share_pct": 0.7,
               "shoes": "F:S/B:S",
               "form": "M 1.27,3"
             },
@@ -285,7 +285,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.1,
+              "share_pct": 2.5,
               "shoes": "F:S/B:S",
               "form": "K 1.25,1"
             },
@@ -321,7 +321,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.8,
+              "share_pct": 0.7,
               "shoes": "F:S/B:S",
               "form": "K 1.26,7"
             },
@@ -333,7 +333,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 47.6,
+              "share_pct": 41.2,
               "shoes": "F:S/B:S",
               "form": "K 1.26,3"
             },
@@ -357,7 +357,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 19.1,
+              "share_pct": 22.2,
               "shoes": "F:S/B:S*",
               "form": "K 1.27,1"
             }
@@ -377,7 +377,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.4,
+              "share_pct": 0.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4"
             },
@@ -389,7 +389,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.4,
+              "share_pct": 6.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.11,5"
             },
@@ -413,7 +413,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.2,
+              "share_pct": 10.7,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4"
             },
@@ -425,7 +425,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.1,
+              "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,9"
             },
@@ -437,7 +437,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 10.2,
+              "share_pct": 12.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,1"
             },
@@ -449,7 +449,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,3"
             },
@@ -459,9 +459,9 @@
               "driver": "Petter Lundberg",
               "pick": false,
               "rank": "C",
-              "scratch": false,
+              "scratch": true,
               "odds": null,
-              "share_pct": 0.9,
+              "share_pct": 0.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,3"
             },
@@ -473,7 +473,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 43.6,
+              "share_pct": 41.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4"
             },
@@ -485,7 +485,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 23.4,
+              "share_pct": 23.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,1"
             }
@@ -505,7 +505,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.6,
+              "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "K 1.27,1"
             },
@@ -513,11 +513,11 @@
               "nr": 2,
               "name": "General Japp",
               "driver": "Mats E Djuse",
-              "pick": false,
-              "rank": "C",
+              "pick": true,
+              "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 12.7,
+              "share_pct": 16.0,
               "shoes": "F:S/B:S*",
               "form": "K 1.26,0"
             },
@@ -529,7 +529,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.8,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "K 1.27,0"
             },
@@ -541,7 +541,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.8,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "K 1.25,8"
             },
@@ -562,10 +562,10 @@
               "name": "Eldbrand",
               "driver": "Christian Månsson",
               "pick": true,
-              "rank": "A",
+              "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 32.8,
+              "share_pct": 31.3,
               "shoes": "F:S/B:S",
               "form": "K 1.24,5"
             },
@@ -577,7 +577,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.7,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "M 1.25,0"
             },
@@ -589,7 +589,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.5,
+              "share_pct": 0.4,
               "shoes": "F:S/B:S",
               "form": "K 1.24,6"
             },
@@ -601,7 +601,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.4,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "K 1.25,5"
             },
@@ -613,7 +613,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 34.1,
+              "share_pct": 32.9,
               "shoes": "F:S/B:S",
               "form": "M 1.24,5"
             },
@@ -625,7 +625,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.1,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "M 1.24,5"
             },
@@ -633,11 +633,11 @@
               "nr": 12,
               "name": "Teknologen",
               "driver": "Robert Skoglund",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 5.8,
+              "share_pct": 8.1,
               "shoes": "F:S/B:S",
               "form": "K 1.23,9"
             },
@@ -649,7 +649,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.4,
+              "share_pct": 0.8,
               "shoes": "F:S*/B:S",
               "form": "M 1.23,9"
             },
@@ -661,7 +661,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.5,
+              "share_pct": 5.4,
               "shoes": "F:S/B:S",
               "form": "M 1.24,3"
             },
@@ -673,7 +673,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.9,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "K 1.23,6"
             }
@@ -693,7 +693,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.6,
+              "share_pct": 2.2,
               "shoes": "F:S/B:S",
               "form": "M 1.14,8"
             },
@@ -705,7 +705,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.4,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             },
@@ -717,7 +717,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.8,
+              "share_pct": 4.7,
               "shoes": "F:S/B:S",
               "form": "M 1.14,8"
             },
@@ -729,7 +729,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.3,
+              "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             },
@@ -741,7 +741,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 47.7,
+              "share_pct": 47.8,
               "shoes": "F:S/B:S",
               "form": "M 1.16,1"
             },
@@ -753,7 +753,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 6.4,
+              "share_pct": 7.5,
               "shoes": "F:S/B:S",
               "form": "K 1.15,5"
             },
@@ -765,7 +765,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.5,
+              "share_pct": 0.3,
               "shoes": "F:S/B:S",
               "form": "M 1.14,9"
             },
@@ -777,7 +777,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.9,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "M 1.15,9"
             },
@@ -789,7 +789,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.7,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "K 1.13,2"
             },
@@ -813,7 +813,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "K 1.14,6"
             },
@@ -825,7 +825,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.6,
+              "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             },
@@ -833,11 +833,11 @@
               "nr": 13,
               "name": "Babish",
               "driver": "Sandra Eriksson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 21.7,
+              "share_pct": 23.4,
               "shoes": "F:S/B:S",
               "form": "M 1.14,0"
             },
@@ -849,7 +849,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.6,
+              "share_pct": 4.0,
               "shoes": "F:S/B:S",
               "form": "M 1.13,3"
             },
@@ -861,7 +861,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.1,
+              "share_pct": 3.5,
               "shoes": "F:S*/B:S*",
               "form": "M 1.13,5"
             }
@@ -881,7 +881,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 47.3,
+              "share_pct": 52.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,6"
             },
@@ -893,7 +893,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 9.3,
+              "share_pct": 6.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,2"
             },
@@ -917,7 +917,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.2,
+              "share_pct": 0.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,2"
             },
@@ -929,7 +929,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 12.2,
+              "share_pct": 12.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,8"
             },
@@ -941,7 +941,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.7,
+              "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,1"
             },
@@ -953,7 +953,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,6"
             },
@@ -965,7 +965,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7"
             },
@@ -977,7 +977,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.9,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,1"
             },
@@ -989,7 +989,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.1,
+              "share_pct": 0.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,9"
             },
@@ -1001,7 +1001,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.2,
+              "share_pct": 3.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,3"
             },
@@ -1013,7 +1013,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 19.1,
+              "share_pct": 18.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,9"
             }
@@ -1033,7 +1033,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 4.6,
+              "share_pct": 7.1,
               "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             },
@@ -1043,9 +1043,9 @@
               "driver": "Robert Skoglund",
               "pick": false,
               "rank": "C",
-              "scratch": false,
+              "scratch": true,
               "odds": null,
-              "share_pct": 0.6,
+              "share_pct": 0.3,
               "shoes": "F:S/B:S",
               "form": "M 1.15,7"
             },
@@ -1053,11 +1053,11 @@
               "nr": 3,
               "name": "Flip Flop n'Fly",
               "driver": "Ove A Lindqvist",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.0,
+              "share_pct": 2.8,
               "shoes": "F:S/B:S",
               "form": "K 1.16,6"
             },
@@ -1069,7 +1069,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.2,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "M 1.16,7"
             },
@@ -1081,7 +1081,7 @@
               "rank": "B",
               "scratch": false,
               "odds": null,
-              "share_pct": 16.2,
+              "share_pct": 19.8,
               "shoes": "F:S/B:S",
               "form": "M 1.14,9"
             },
@@ -1093,7 +1093,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.5,
+              "share_pct": 0.4,
               "shoes": "F:S/B:S",
               "form": "M 1.15,7"
             },
@@ -1105,7 +1105,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.9,
+              "share_pct": 1.3,
               "shoes": "F:S/B:S",
               "form": "M 1.14,5"
             },
@@ -1113,11 +1113,11 @@
               "nr": 8,
               "name": "True Exception",
               "driver": "Sandra Eriksson",
-              "pick": true,
+              "pick": false,
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 3.7,
+              "share_pct": 2.2,
               "shoes": "F:S/B:S",
               "form": "M 1.17,4"
             },
@@ -1129,7 +1129,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.0,
+              "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "M 1.14,7"
             },
@@ -1141,7 +1141,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 2.3,
+              "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "M 1.14,9"
             },
@@ -1153,7 +1153,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 7.7,
+              "share_pct": 8.7,
               "shoes": "F:S/B:S",
               "form": "M 1.15,3"
             },
@@ -1165,7 +1165,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.2,
+              "share_pct": 1.3,
               "shoes": "F:S/B:S",
               "form": "M 1.14,4"
             },
@@ -1177,7 +1177,7 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 1.7,
+              "share_pct": 1.2,
               "shoes": "F:S/B:S",
               "form": "M 1.17,2"
             },
@@ -1189,7 +1189,7 @@
               "rank": "A",
               "scratch": false,
               "odds": null,
-              "share_pct": 52.9,
+              "share_pct": 50.5,
               "shoes": "F:S/B:S",
               "form": "L 1.14,8"
             },
@@ -1201,865 +1201,22 @@
               "rank": "C",
               "scratch": false,
               "odds": null,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "M 1.15,0"
             }
           ]
         }
       ],
-      "optimizer_strategy": "Spikar säkra favoriter och garderar i jämna lopp för optimal utdelning."
-    },
-    {
-      "id": "v64-V64_2026-12-24_54_1",
-      "game": "V64",
-      "track": "Skive",
-      "date": "2026-12-24",
-      "start_time": "11:00",
-      "row_price": 1.0,
-      "target_budget": 192.0,
-      "recommended_rows": 192,
-      "note": "ATG racinginfo (V64_2026-12-24_54_1) + form/skor/odds/streck-analys. | Strategi: Spikar omgångens tryggaste favoriter och garderar övriga lopp smart.",
-      "legs": [
-        {
-          "leg": 1,
-          "title": "V64-1 · 2000",
-          "distance": 2000,
-          "start_method": "volte",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Modern Dust",
-              "driver": "Jan Dahlgaard",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 26.5,
-              "shoes": "F:S/B:S",
-              "form": ""
-            },
-            {
-              "nr": 2,
-              "name": "Montmartre Cash",
-              "driver": "Knud Mønster",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.0,
-              "shoes": "F:S/B:S",
-              "form": "M 1.19,3"
-            },
-            {
-              "nr": 3,
-              "name": "Global Heavenly",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 0.9,
-              "shoes": "",
-              "form": ""
-            },
-            {
-              "nr": 4,
-              "name": "Murphy's Law",
-              "driver": "Kasper Foget",
-              "pick": true,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 8.5,
-              "shoes": "F:S/B:S",
-              "form": ""
-            },
-            {
-              "nr": 5,
-              "name": "Malik",
-              "driver": "Magnus M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.7,
-              "shoes": "F:S/B:S",
-              "form": "M 1.21,8"
-            },
-            {
-              "nr": 6,
-              "name": "Mrs Thy",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.4,
-              "shoes": "F:S/B:BF",
-              "form": "M 1.24,2"
-            },
-            {
-              "nr": 7,
-              "name": "Noon d'Atout",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 36.5,
-              "shoes": "F:S/B:S",
-              "form": "M 1.18,8"
-            },
-            {
-              "nr": 8,
-              "name": "My Game Gardenia",
-              "driver": "Martin Andreasen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.3,
-              "shoes": "F:S/B:S",
-              "form": "K 1.18,6"
-            },
-            {
-              "nr": 9,
-              "name": "Thorin E P",
-              "driver": "Morten Friis",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 15.9,
-              "shoes": "F:S/B:S",
-              "form": "aM 1.17,7"
-            },
-            {
-              "nr": 10,
-              "name": "Miss Kiss",
-              "driver": "Jeppe Rask",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.7,
-              "shoes": "F:S/B:S",
-              "form": "M 1.18,9"
-            },
-            {
-              "nr": 11,
-              "name": "MayIdancenow",
-              "driver": "Patrick Larsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 3.8,
-              "shoes": "F:S/B:S",
-              "form": "M 1.19,3"
-            },
-            {
-              "nr": 12,
-              "name": "M D",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.6,
-              "shoes": "F:S/B:S",
-              "form": "M 1.19,3"
-            },
-            {
-              "nr": 13,
-              "name": "Little Bit Love",
-              "driver": "Mads Hviid",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.8,
-              "shoes": "F:S/B:S",
-              "form": "M 1.18,2"
-            },
-            {
-              "nr": 14,
-              "name": "Melvin K",
-              "driver": "Christian Sejer",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.4,
-              "shoes": "F:S/B:S",
-              "form": "M 1.19,9"
-            }
-          ]
-        },
-        {
-          "leg": 2,
-          "title": "V64-2 · 2060",
-          "distance": 2060,
-          "start_method": "auto",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Leonardo P",
-              "driver": "Kent Friborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.0,
-              "shoes": "",
-              "form": "aL 1.16,0"
-            },
-            {
-              "nr": 2,
-              "name": "Mai Lee",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 42.8,
-              "shoes": "F:BF/B:S",
-              "form": "aM 1.16,2"
-            },
-            {
-              "nr": 3,
-              "name": "Kåtstone B",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.3,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.16,3"
-            },
-            {
-              "nr": 4,
-              "name": "Maserati Flamingo",
-              "driver": "Magnus M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.9,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.16,6"
-            },
-            {
-              "nr": 5,
-              "name": "Legacy P",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 16.0,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.14,3"
-            },
-            {
-              "nr": 6,
-              "name": "Miami",
-              "driver": "Knud Mønster",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 22.8,
-              "shoes": "F:BF/B:BF",
-              "form": "aM 1.14,9"
-            },
-            {
-              "nr": 7,
-              "name": "Lovely Day",
-              "driver": "Patrick Larsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.1,
-              "shoes": "F:BF/B:S",
-              "form": "aM 1.16,5"
-            },
-            {
-              "nr": 8,
-              "name": "Last Night",
-              "driver": "Kasper Foget",
-              "pick": false,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 9.5,
-              "shoes": "F:BF/B:S",
-              "form": "aK 1.14,7"
-            },
-            {
-              "nr": 9,
-              "name": "Huff N Puff",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.6,
-              "shoes": "F:S/B:S",
-              "form": "aM 1.15,6"
-            }
-          ]
-        },
-        {
-          "leg": 3,
-          "title": "V64-3 · 2000",
-          "distance": 2000,
-          "start_method": "volte",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Daniella Gardenia",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 64.9,
-              "shoes": "F:S/B:BF*",
-              "form": "K 1.13,7"
-            },
-            {
-              "nr": 2,
-              "name": "Gladys Knight",
-              "driver": "Freja Klitgaard",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.2,
-              "shoes": "",
-              "form": "M 1.15,1"
-            },
-            {
-              "nr": 3,
-              "name": "Jarl Lund",
-              "driver": "Per Juul",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.4,
-              "shoes": "F:S/B:S",
-              "form": "M 1.16,7"
-            },
-            {
-              "nr": 4,
-              "name": "Junker Hydrup",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.7,
-              "shoes": "F:S/B:S",
-              "form": "M 1.18,8"
-            },
-            {
-              "nr": 5,
-              "name": "Nobel B M",
-              "driver": "Jonas Urth Pedersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.8,
-              "shoes": "F:S/B:BF*",
-              "form": "M 1.17,8"
-            },
-            {
-              "nr": 6,
-              "name": "Twins in a Harry",
-              "driver": "Harald Dyhrberg",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 0.2,
-              "shoes": "",
-              "form": "M 1.16,5"
-            },
-            {
-              "nr": 7,
-              "name": "Ingar Halbak",
-              "driver": "Dennis Kristiansen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 3.8,
-              "shoes": "F:S/B:BF",
-              "form": "M 1.16,4"
-            },
-            {
-              "nr": 8,
-              "name": "Go To Win The Game",
-              "driver": "Martin Andreasen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.1,
-              "shoes": "F:BF/B:BF*",
-              "form": "M 1.14,5"
-            },
-            {
-              "nr": 9,
-              "name": "Florican Rold",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 3.3,
-              "shoes": "F:S/B:S",
-              "form": "L 1.14,9"
-            },
-            {
-              "nr": 10,
-              "name": "Ericano",
-              "driver": "Kenneth Andersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.4,
-              "shoes": "F:S/B:S",
-              "form": "M 1.15,0"
-            },
-            {
-              "nr": 11,
-              "name": "Escape A P",
-              "driver": "Kristian Juul",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 6.6,
-              "shoes": "F:S*/B:S",
-              "form": "M 1.15,1"
-            },
-            {
-              "nr": 12,
-              "name": "Mostpeoplearegood",
-              "driver": "Lucas Kirk",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 4.4,
-              "shoes": "",
-              "form": "M 1.15,4"
-            },
-            {
-              "nr": 13,
-              "name": "Enforalle P",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 12.1,
-              "shoes": "",
-              "form": "M 1.14,5"
-            }
-          ]
-        },
-        {
-          "leg": 4,
-          "title": "V64-4 · 2060",
-          "distance": 2060,
-          "start_method": "auto",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Lucid Flame",
-              "driver": "Jeppe Juel",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 4.4,
-              "shoes": "F:S*/B:S*",
-              "form": "aK 1.15,2"
-            },
-            {
-              "nr": 2,
-              "name": "Let It Go",
-              "driver": "Jeppe Rask",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 0.5,
-              "shoes": "F:BF/B:BF",
-              "form": "aK 1.15,1"
-            },
-            {
-              "nr": 3,
-              "name": "Maddie S",
-              "driver": "Knud Mønster",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 7.0,
-              "shoes": "F:BF/B:BF",
-              "form": "aM 1.15,1"
-            },
-            {
-              "nr": 4,
-              "name": "Lucky Time",
-              "driver": "Kenneth Andersen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.3,
-              "shoes": "F:BF*/B:S",
-              "form": "aM 1.14,6"
-            },
-            {
-              "nr": 5,
-              "name": "Keystone Flamingo",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 4.5,
-              "shoes": "F:S/B:S",
-              "form": "aM 1.16,0"
-            },
-            {
-              "nr": 6,
-              "name": "I'm Vici",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.4,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.14,8"
-            },
-            {
-              "nr": 7,
-              "name": "Lovely Music",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 4.6,
-              "shoes": "F:BF/B:BF*",
-              "form": "aM 1.14,7"
-            },
-            {
-              "nr": 8,
-              "name": "Le Mans",
-              "driver": "Morten Friis",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 72.9,
-              "shoes": "F:BF/B:S*",
-              "form": "aM 1.13,9"
-            },
-            {
-              "nr": 9,
-              "name": "Kiss Goodbye",
-              "driver": "Mads Hviid",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.6,
-              "shoes": "F:BF*/B:S",
-              "form": "aM 1.14,4"
-            }
-          ]
-        },
-        {
-          "leg": 5,
-          "title": "V64-5 · 2060",
-          "distance": 2060,
-          "start_method": "auto",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Natural Aveve",
-              "driver": "Julie Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 0.1,
-              "shoes": "",
-              "form": "aM 1.14,0"
-            },
-            {
-              "nr": 2,
-              "name": "Ique",
-              "driver": "Patrick Larsen",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 8.7,
-              "shoes": "F:BF/B:S",
-              "form": "aM 1.14,7"
-            },
-            {
-              "nr": 3,
-              "name": "Imagine Light",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.5,
-              "shoes": "F:BF/B:BF*",
-              "form": "aK 1.13,2"
-            },
-            {
-              "nr": 4,
-              "name": "Larenne Hill",
-              "driver": "Kasper Foget",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 22.1,
-              "shoes": "F:BF/B:BF",
-              "form": "aK 1.12,4"
-            },
-            {
-              "nr": 5,
-              "name": "Kun Sem",
-              "driver": "Henrik Lønborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.4,
-              "shoes": "F:BF/B:BF",
-              "form": "aM 1.15,4"
-            },
-            {
-              "nr": 6,
-              "name": "Optimaal",
-              "driver": "Birger Jørgensen",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 33.0,
-              "shoes": "F:BF*/B:BF*",
-              "form": "aK 1.14,0"
-            },
-            {
-              "nr": 7,
-              "name": "Kick of Glory",
-              "driver": "Kent Friborg",
-              "pick": false,
-              "rank": "C",
-              "scratch": true,
-              "odds": null,
-              "share_pct": 2.3,
-              "shoes": "F:BF/B:BF",
-              "form": "aK 1.13,4"
-            },
-            {
-              "nr": 8,
-              "name": "Juan",
-              "driver": "Jeppe Juel",
-              "pick": true,
-              "rank": "B",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 25.2,
-              "shoes": "F:BF/B:S",
-              "form": "aM 1.14,5"
-            },
-            {
-              "nr": 9,
-              "name": "Jack Wee",
-              "driver": "Martin Nørlem",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.2,
-              "shoes": "F:BF*/B:BF*",
-              "form": "aM 1.14,2"
-            },
-            {
-              "nr": 10,
-              "name": "Jaguar",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 3.4,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.13,2"
-            }
-          ]
-        },
-        {
-          "leg": 6,
-          "title": "V64-6 · 2060",
-          "distance": 2060,
-          "start_method": "auto",
-          "horses": [
-            {
-              "nr": 1,
-              "name": "Jeteye Boom Bay",
-              "driver": "Jeppe Rask",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 3.1,
-              "shoes": "F:BF*/B:BF*",
-              "form": "aM 1.14,0"
-            },
-            {
-              "nr": 2,
-              "name": "Kingston Flamingo",
-              "driver": "Patrick Larsen",
-              "pick": true,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 7.9,
-              "shoes": "F:S/B:S",
-              "form": "aM 1.13,1"
-            },
-            {
-              "nr": 3,
-              "name": "Initus",
-              "driver": "Nicklas Korfitsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 0.7,
-              "shoes": "F:BF*/B:BF*",
-              "form": "aM 1.13,3"
-            },
-            {
-              "nr": 4,
-              "name": "Komsålangborg",
-              "driver": "Knud Mønster",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 31.4,
-              "shoes": "F:S*/B:BF",
-              "form": "aK 1.12,4"
-            },
-            {
-              "nr": 5,
-              "name": "Lara Barosso",
-              "driver": "Jan Dahlgaard",
-              "pick": true,
-              "rank": "A",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 28.9,
-              "shoes": "F:BF*/B:S",
-              "form": "aM 1.13,5"
-            },
-            {
-              "nr": 6,
-              "name": "Gogo Gucci",
-              "driver": "Casper M. Nielsen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 6.9,
-              "shoes": "F:S/B:S*",
-              "form": "aK 1.12,2"
-            },
-            {
-              "nr": 7,
-              "name": "Moses di Quattro",
-              "driver": "Jeppe Juel",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 6.1,
-              "shoes": "F:S/B:S",
-              "form": "aK 1.12,3"
-            },
-            {
-              "nr": 8,
-              "name": "Houdini Shadow",
-              "driver": "Kasper Foget",
-              "pick": true,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 10.3,
-              "shoes": "F:S*/B:S",
-              "form": "aK 1.12,5"
-            },
-            {
-              "nr": 9,
-              "name": "Hendrix",
-              "driver": "Morten Friis",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 2.9,
-              "shoes": "F:S*/B:S",
-              "form": "aK 1.12,4"
-            },
-            {
-              "nr": 10,
-              "name": "Fighter K J",
-              "driver": "Birger Jørgensen",
-              "pick": false,
-              "rank": "C",
-              "scratch": false,
-              "odds": null,
-              "share_pct": 1.8,
-              "shoes": "F:BF/B:S",
-              "form": "aM 1.14,4"
-            }
-          ]
-        }
-      ],
-      "optimizer_strategy": "Spikar omgångens tryggaste favoriter och garderar övriga lopp smart."
+      "optimizer_strategy": "Reducerad produkt på 320 rader med spikar på klara favoriter."
     }
   ],
-  "updated_at": "2026-12-24T08:49:50.938356+00:00",
+  "updated_at": "2026-12-25T09:27:26.078736+00:00",
   "agent_mode": "gemini_api_http_503:{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"U",
   "optimizer_modes": {
-    "v75-V75_2026-12-25_27_5": "optimizer_ok:4x4x1x2x2x1x5",
-    "v64-V64_2026-12-24_54_1": "optimizer_ok:4x3x1x1x4x4"
+    "v75-V75_2026-12-25_27_5": "optimizer_ok:4x4x1x4x1x1x5"
   },
-  "atg_rounds_fetched": 2,
+  "atg_rounds_fetched": 1,
   "source_health": {
     "atg": {
       "status": 200,
@@ -2132,16 +1289,16 @@
       "status": 200,
       "ok": true,
       "has_horse_data": true,
-      "horse_hits": 9,
+      "horse_hits": 8,
       "matched_terms": [
         "v75",
         "v64",
         "v86",
         "startlista",
-        "kusk",
         "streck",
         "lopp",
-        "trav"
+        "trav",
+        "häst"
       ],
       "error": null
     },
@@ -2166,7 +1323,7 @@
       "status": 200,
       "ok": true,
       "has_horse_data": true,
-      "horse_hits": 14,
+      "horse_hits": 15,
       "matched_terms": [
         "v75",
         "v64",
