@@ -174,9 +174,30 @@ def _extract_odds_and_share(start_obj: dict[str, Any], game: str) -> tuple[float
 
 def load_base_data() -> dict[str, Any]:
     if DATA_FILE.exists():
-        data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-        if isinstance(data, dict) and data.get("rounds"):
-            return data
+        try:
+            data = json.loads(DATA_FILE.read_text(encoding="utf-8-sig"))
+            if isinstance(data, dict) and data.get("rounds"):
+                return data
+        except Exception:
+            pass
+    # P? Vercel ligger public/data.json p? CDN och inte alltid p? disk i Python-funktionen
+    import urllib.request
+    base = (
+        os.environ.get("VERCEL_PROJECT_PRODUCTION_URL")
+        or os.environ.get("VERCEL_URL")
+        or "travagent-vercel1.vercel.app"
+    ).strip().removeprefix("https://").removeprefix("http://").rstrip("/")
+    try:
+        req = urllib.request.Request(
+            f"https://{base}/data.json",
+            headers={"User-Agent": "travagent-api", "Cache-Control": "no-cache"},
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8-sig"))
+            if isinstance(data, dict) and data.get("rounds"):
+                return data
+    except Exception:
+        pass
     seed = json.loads(json.dumps(FALLBACK_SEED))
     seed["updated_at"] = datetime.now(timezone.utc).isoformat()
     return seed
