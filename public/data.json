@@ -1,7 +1,7 @@
 {
   "data_status": "atg_live_api",
   "storage_mode": "github_api_persisted",
-  "updated_at": "2026-12-26T17:55:55.376335+00:00",
+  "updated_at": "2026-12-26T18:02:02.852644+00:00",
   "agent_mode": "gemini_api:gemini-3.5-flash-lite",
   "model_gate_passed": true,
   "edge_vs_market_logloss": 0.01792,
@@ -31,7 +31,7 @@
       "row_price": 0.6,
       "target_budget": 192.0,
       "recommended_rows": 320,
-      "note": "ATG racinginfo (V75_2026-12-27_32_5) + form/skor/odds/streck-analys. | Strategi: Säkra favoriter tidigt, gardera det mycket öppna avslutningsloppet brett.",
+      "note": "ATG racinginfo (V75_2026-12-27_32_5) + form/skor/odds/streck-analys. | Strategi: Spikar Solöns Ivar och Sandsjöns Cantona, garderar öppet.",
       "legs": [
         {
           "leg": 1,
@@ -62,7 +62,7 @@
               "share_pct": 43.5,
               "shoes": "F:S/B:S",
               "form": "M 1.15,9",
-              "note": "Klart A-häst med Örjan Kihlström i sulkyn"
+              "note": "Klart starkaste budet i inledningen."
             },
             {
               "nr": 3,
@@ -104,7 +104,7 @@
               "nr": 6,
               "name": "Innkeeper",
               "driver": "Conrad Lugauer",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -159,13 +159,13 @@
               "share_pct": 20.9,
               "shoes": "F:S/B:S",
               "form": "M 1.14,3",
-              "note": "Carl Johan Jepson kör intressant utmanare"
+              "note": "Viktig utmanare med fint utgångsläge."
             },
             {
               "nr": 11,
               "name": "Surpriced Tooma",
               "driver": "Fredrik B Larsson",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -257,7 +257,7 @@
               "nr": 3,
               "name": "Sparky's Dream",
               "driver": "Jorma Kontio",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -269,7 +269,7 @@
               "nr": 4,
               "name": "Frazze",
               "driver": "Ole Johan Östre",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -288,7 +288,7 @@
               "share_pct": 30.4,
               "shoes": "F:S/B:S",
               "form": "aM 1.11,9",
-              "note": "Markus B Svedberg lotsar spännande bud"
+              "note": "Giftig i striden om teten."
             },
             {
               "nr": 6,
@@ -361,7 +361,7 @@
               "share_pct": 35.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.11,2",
-              "note": "Hög streckprocent och stark form"
+              "note": "Hög kapacitet och streckvärd favorit."
             },
             {
               "nr": 12,
@@ -471,14 +471,14 @@
               "nr": 8,
               "name": "Global Enforcement",
               "driver": "Micael Stjernström",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 16.2,
               "shoes": "F:S/B:S",
               "form": "M 1.14,4",
-              "note": "Tidig utmanare bakom favoriten"
+              "note": "Vass form och ska inte glömmas."
             },
             {
               "nr": 9,
@@ -491,7 +491,7 @@
               "share_pct": 49.4,
               "shoes": "F:S/B:S",
               "form": "M 1.14,3",
-              "note": "Omgångens största favorit med toppchans"
+              "note": "Given tipsetta med passande förutsättningar."
             },
             {
               "nr": 10,
@@ -632,7 +632,7 @@
               "share_pct": 50.4,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,8",
-              "note": "Jorma Kontio kör stor favoriten"
+              "note": "Omgångens sunkhäst med toppchans."
             },
             {
               "nr": 6,
@@ -686,14 +686,14 @@
               "nr": 10,
               "name": "M.T.Televinken",
               "driver": "Petter Karlsson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
               "share_pct": 14.5,
               "shoes": "F:S/B:S*",
               "form": "aM 1.13,7",
-              "note": "Roligt bud med Petter Karlsson"
+              "note": "Rysare bakom favoriten."
             },
             {
               "nr": 11,
@@ -738,7 +738,7 @@
               "share_pct": 56.9,
               "shoes": "F:S/B:S",
               "form": "aL 1.13,8",
-              "note": "Solklar favorit streckad högt"
+              "note": "Klassig spik för den modige."
             },
             {
               "nr": 2,
@@ -756,7 +756,7 @@
               "nr": 3,
               "name": "Gocciadoro C.G.",
               "driver": "Fredrik Plassen",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -799,7 +799,7 @@
               "share_pct": 15.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,1",
-              "note": "André Eklundh kör intressant skräll"
+              "note": "Spännande motbud vid gardering."
             },
             {
               "nr": 7,
@@ -829,7 +829,7 @@
               "nr": 9,
               "name": "Prevail'em",
               "driver": "Jorma Kontio",
-              "pick": false,
+              "pick": true,
               "rank": "C",
               "scratch": false,
               "odds": null,
@@ -921,7 +921,7 @@
               "nr": 4,
               "name": "Deeply Express",
               "driver": "Markus B Svedberg",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
               "odds": null,
@@ -1180,11 +1180,11 @@
           ]
         }
       ],
-      "optimizer_strategy": "Säkra favoriter tidigt, gardera det mycket öppna avslutningsloppet brett."
+      "optimizer_strategy": "Spikar Solöns Ivar och Sandsjöns Cantona, garderar öppet."
     }
   ],
   "optimizer_modes": {
-    "v75-V75_2026-12-27_32_5": "optimizer_ok:2x2x2x2x2x2x5"
+    "v75-V75_2026-12-27_32_5": "optimizer_ok:4x4x1x1x4x1x5"
   },
   "atg_rounds_fetched": 1,
   "source_health": {
