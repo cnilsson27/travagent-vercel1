@@ -50,7 +50,7 @@ FALLBACK_SEED: dict[str, Any] = {
             "row_price": 0.6,
             "target_budget": 192.0,
             "recommended_rows": 320,
-            "note": "Inbyggd startmall (0,60 kr/rad, 320 rader = 192,00 kr).",
+            "note": "Inbyggd startmall (0,60 kr/rad, dynamiskt radantal).",
             "legs": [
                 {"leg": 1, "title": "Avdelning 1", "horses": [{"nr": 1, "name": "Häst 1", "driver": "Kusk", "pick": True, "rank": "A", "scratch": False}]},
             ],
