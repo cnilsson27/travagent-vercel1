@@ -47,7 +47,6 @@
       <div class="toolbar">
         <input type="password" id="secretInput" placeholder="AGENT_SECRET (valfri)" />
         <button class="primary" id="runAgentBtn" onclick="runAgent()">Kör Agent &amp; ATG</button>
-        <button onclick="balanceTo192()">Anpassa till 192 kr</button>
         <button onclick="saveCoupon()">Spara kupong till GitHub</button>
         <button onclick="exportJson()">Exportera JSON</button>
         <button onclick="toggleLog()">Logg</button>
@@ -154,7 +153,7 @@
       document.getElementById('rowCount').textContent = rows.toLocaleString('sv-SE');
       const el = document.getElementById('totalCost');
       el.textContent = cost.toFixed(2).replace('.', ',') + ' kr';
-      el.className = 'value ' + (Math.abs(cost - 192) < 0.01 ? 'ok' : cost < 192 ? 'warn' : 'bad');
+      el.className = 'value ' + (cost > 0 ? 'ok' : 'warn');
     }
 
     function balanceTo192() {
