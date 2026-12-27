@@ -343,8 +343,8 @@ def fetch_atg_structured_rounds() -> tuple[list[dict[str, Any]], dict[str, Any]]
                     "date": game_date,
                     "start_time": start_time[11:16] if len(start_time) >= 16 else "",
                     "row_price": row_price,
-                    "target_budget": TARGET_BUDGET_SEK,
-                    "recommended_rows": int(round(TARGET_BUDGET_SEK / row_price)),
+                    "target_budget": None,
+                    "recommended_rows": 1,
                     "note": f"ATG racinginfo ({game_id}) + form/skor/odds/streck-analys.",
                     "legs": legs,
                 }
