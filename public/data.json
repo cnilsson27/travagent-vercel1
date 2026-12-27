@@ -1,10 +1,10 @@
 {
   "data_status": "quant_ev_local",
   "storage_mode": "github_api_persisted",
-  "updated_at": "2026-12-27T12:47:09.874200+00:00",
+  "updated_at": "2026-12-27T21:27:30.164323+00:00",
   "agent_mode": "quant_ev_optimizer_v3",
   "model_gate_passed": true,
-  "edge_vs_market_logloss": 0.01783,
+  "edge_vs_market_logloss": 0.0175,
   "no_bet_warning": null,
   "drift_status": {
     "updated_at": "2026-12-25T10:55:21+00:00",
@@ -1135,7 +1135,7 @@
               "shoes": "F:S/B:S",
               "form": "aK 1.11,3",
               "model_prob": 0.0792,
-              "ev_score": 0.921
+              "ev_score": 0.908
             },
             {
               "nr": 2,
@@ -1166,7 +1166,7 @@
               "shoes": "F:S/B:S",
               "form": "aK 1.11,3",
               "model_prob": 0.1568,
-              "ev_score": 0.512
+              "ev_score": 0.505
             },
             {
               "nr": 4,
@@ -1181,7 +1181,7 @@
               "shoes": "F:S/B:S*",
               "form": "aK 1.11,0",
               "model_prob": 0.2008,
-              "ev_score": 0.97
+              "ev_score": 0.957
             },
             {
               "nr": 5,
@@ -1196,7 +1196,7 @@
               "shoes": "F:S/B:S",
               "form": "aK 1.12,4",
               "model_prob": 0.0686,
-              "ev_score": 0.501
+              "ev_score": 0.5
             },
             {
               "nr": 6,
@@ -1227,7 +1227,7 @@
               "shoes": "F:S/B:S",
               "form": "aM 1.12,6",
               "model_prob": 0.0419,
-              "ev_score": 1.047
+              "ev_score": 1.032
             },
             {
               "nr": 8,
@@ -1242,7 +1242,7 @@
               "shoes": "F:S/B:S",
               "form": "aM 1.12,7",
               "model_prob": 0.0471,
-              "ev_score": 0.646
+              "ev_score": 0.637
             },
             {
               "nr": 9,
@@ -1251,14 +1251,15 @@
               "trainer": "Fredrik Wallin",
               "pick": false,
               "rank": "C",
-              "scratch": false,
+              "scratch": true,
               "odds": 31.86,
               "share_pct": 1.4,
-              "shoes": "F:S/B:S",
+              "shoes": "",
               "form": "aK 1.12,1",
-              "model_prob": 0.0544,
-              "ev_score": 2.2,
-              "note": "Värdedrag (EV 2.20)"
+              "_model_prob_raw": 0.05439041443761266,
+              "_value_ratio_raw": 1.0016650909320932,
+              "model_prob": 0.0,
+              "ev_score": 0.0
             },
             {
               "nr": 10,
@@ -1289,7 +1290,7 @@
               "shoes": "F:S/B:S",
               "form": "aM 1.12,1",
               "model_prob": 0.0666,
-              "ev_score": 0.888
+              "ev_score": 0.876
             },
             {
               "nr": 12,
