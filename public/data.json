@@ -1,7 +1,11 @@
 {
   "data_status": "quant_ev_local",
   "storage_mode": "github_api_persisted",
+<<<<<<< Updated upstream
   "updated_at": "2026-12-27T21:39:58.441567+00:00",
+=======
+  "updated_at": "2026-12-27T21:40:43.433552+00:00",
+>>>>>>> Stashed changes
   "agent_mode": "quant_ev_optimizer_v3",
   "model_gate_passed": true,
   "edge_vs_market_logloss": 0.0175,
