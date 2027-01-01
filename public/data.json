@@ -1,7 +1,7 @@
 {
   "data_status": "quant_ev_local",
   "storage_mode": "github_api_persisted",
-  "updated_at": "2027-01-01T08:01:32.222525+00:00",
+  "updated_at": "2027-01-01T10:01:25.891041+00:00",
   "agent_mode": "quant_ev_optimizer_v3",
   "model_gate_passed": true,
   "edge_vs_market_logloss": 0.01566,
@@ -47,11 +47,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 1.69,
-              "share_pct": 23.3,
+              "odds": 3.13,
+              "share_pct": 24.4,
               "shoes": "F:BF/B:S",
               "form": "M 1.33,0",
-              "model_prob": 0.233,
+              "model_prob": 0.244,
               "ev_score": 1.0
             },
             {
@@ -62,11 +62,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.64,
-              "share_pct": 6.6,
+              "odds": 9.68,
+              "share_pct": 6.5,
               "shoes": "F:S/B:S",
               "form": "M 1.31,4",
-              "model_prob": 0.066,
+              "model_prob": 0.065,
               "ev_score": 1.0
             },
             {
@@ -77,11 +77,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 13.44,
-              "share_pct": 1.6,
+              "odds": 7.26,
+              "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "M 1.31,7",
-              "model_prob": 0.016,
+              "model_prob": 0.014,
               "ev_score": 1.0
             },
             {
@@ -92,11 +92,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 6.72,
-              "share_pct": 2.5,
+              "odds": 14.01,
+              "share_pct": 2.3,
               "shoes": "F:S/B:S",
               "form": "M 1.30,9",
-              "model_prob": 0.025,
+              "model_prob": 0.023,
               "ev_score": 1.0
             },
             {
@@ -107,11 +107,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 6.9,
-              "share_pct": 46.5,
+              "odds": 4.52,
+              "share_pct": 46.8,
               "shoes": "F:S/B:S",
               "form": "M 1.32,5",
-              "model_prob": 0.465,
+              "model_prob": 0.468,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -123,11 +123,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 13.44,
-              "share_pct": 15.0,
+              "odds": 4.67,
+              "share_pct": 14.5,
               "shoes": "F:S/B:S",
               "form": "M 1.31,1",
-              "model_prob": 0.15,
+              "model_prob": 0.145,
               "ev_score": 1.0
             },
             {
@@ -138,11 +138,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 4.5,
+              "odds": 5.6,
+              "share_pct": 4.0,
               "shoes": "F:S/B:S",
               "form": "M 1.32,1",
-              "model_prob": 0.045,
+              "model_prob": 0.04,
               "ev_score": 1.0
             }
           ]
@@ -161,11 +161,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 7.76,
-              "share_pct": 28.6,
+              "odds": 9.64,
+              "share_pct": 29.3,
               "shoes": "F:S/B:S",
               "form": "M 1.34,8",
-              "model_prob": 0.286,
+              "model_prob": 0.297,
               "ev_score": 1.0
             },
             {
@@ -176,7 +176,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 24.4,
+              "odds": 30.3,
               "share_pct": 0.3,
               "shoes": "F:S/B:S",
               "form": "M 1.36,6",
@@ -192,10 +192,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.4,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "M 1.39,1",
-              "model_prob": 0.004,
+              "model_prob": 0.0051,
               "ev_score": 1.0
             },
             {
@@ -204,14 +204,16 @@
               "driver": "Adrian Solberg Akselsen",
               "trainer": "Monica Farsjø",
               "pick": false,
-              "rank": "B",
-              "scratch": false,
+              "rank": "C",
+              "scratch": true,
               "odds": 4.19,
               "share_pct": 1.3,
-              "shoes": "F:S/B:S",
+              "shoes": "",
               "form": "M 1.42,8",
-              "model_prob": 0.013,
-              "ev_score": 1.0
+              "_model_prob_raw": 0.0,
+              "_value_ratio_raw": 1.0,
+              "model_prob": 0.0,
+              "ev_score": 0.0
             },
             {
               "nr": 5,
@@ -225,7 +227,7 @@
               "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "M 1.36,0",
-              "model_prob": 0.01,
+              "model_prob": 0.0101,
               "ev_score": 1.0
             },
             {
@@ -237,10 +239,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.6,
+              "share_pct": 0.7,
               "shoes": "F:S/B:S",
               "form": "M 1.37,2",
-              "model_prob": 0.006,
+              "model_prob": 0.0071,
               "ev_score": 1.0
             },
             {
@@ -251,11 +253,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.61,
-              "share_pct": 0.4,
+              "odds": 4.44,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "",
-              "model_prob": 0.004,
+              "model_prob": 0.0051,
               "ev_score": 1.0
             },
             {
@@ -266,11 +268,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 46.21,
-              "share_pct": 32.6,
+              "odds": 57.38,
+              "share_pct": 31.9,
               "shoes": "F:S/B:S",
               "form": "M 1.34,7",
-              "model_prob": 0.326,
+              "model_prob": 0.3234,
               "ev_score": 1.0
             },
             {
@@ -281,11 +283,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 46.21,
-              "share_pct": 5.8,
+              "odds": 57.38,
+              "share_pct": 5.6,
               "shoes": "F:S/B:S",
               "form": "M 1.36,1",
-              "model_prob": 0.058,
+              "model_prob": 0.0568,
               "ev_score": 1.0
             },
             {
@@ -296,11 +298,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 46.21,
-              "share_pct": 2.0,
+              "odds": 57.38,
+              "share_pct": 1.9,
               "shoes": "F:S/B:S",
               "form": "M 1.35,4",
-              "model_prob": 0.02,
+              "model_prob": 0.0193,
               "ev_score": 1.0
             },
             {
@@ -311,11 +313,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 12.0,
+              "odds": 28.69,
+              "share_pct": 11.5,
               "shoes": "F:S/B:S",
               "form": "M 1.35,0",
-              "model_prob": 0.12,
+              "model_prob": 0.1166,
               "ev_score": 1.0
             },
             {
@@ -326,11 +328,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.2,
-              "share_pct": 13.5,
+              "odds": 1.4,
+              "share_pct": 13.7,
               "shoes": "F:S/B:S",
               "form": "M 1.35,4",
-              "model_prob": 0.135,
+              "model_prob": 0.1389,
               "ev_score": 1.0
             },
             {
@@ -341,11 +343,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 9.23,
-              "share_pct": 1.4,
+              "odds": 11.47,
+              "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "M 1.34,6",
-              "model_prob": 0.014,
+              "model_prob": 0.0162,
               "ev_score": 1.0
             }
           ]
@@ -364,11 +366,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 6.16,
-              "share_pct": 15.7,
+              "odds": 9.27,
+              "share_pct": 15.0,
               "shoes": "F:S/B:S",
               "form": "M 1.17,0",
-              "model_prob": 0.157,
+              "model_prob": 0.15,
               "ev_score": 1.0
             },
             {
@@ -379,11 +381,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 12.5,
-              "share_pct": 1.9,
+              "odds": 12.3,
+              "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,4",
-              "model_prob": 0.019,
+              "model_prob": 0.016,
               "ev_score": 1.0
             },
             {
@@ -394,11 +396,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.73,
-              "share_pct": 2.1,
+              "odds": 2.37,
+              "share_pct": 1.9,
               "shoes": "F:S/B:S",
               "form": "aM 1.17,2",
-              "model_prob": 0.021,
+              "model_prob": 0.019,
               "ev_score": 1.0
             },
             {
@@ -409,7 +411,7 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 3.97,
+              "odds": 5.98,
               "share_pct": 21.9,
               "shoes": "F:S/B:S",
               "form": "M 1.17,1",
@@ -425,10 +427,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.9,
+              "share_pct": 0.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.17,4",
-              "model_prob": 0.009,
+              "model_prob": 0.008,
               "ev_score": 1.0
             },
             {
@@ -439,11 +441,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 1.98,
-              "share_pct": 53.3,
+              "odds": 2.26,
+              "share_pct": 55.1,
               "shoes": "F:S/B:S",
               "form": "M 1.18,4",
-              "model_prob": 0.5329,
+              "model_prob": 0.551,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -456,10 +458,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.2,
+              "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,8",
-              "model_prob": 0.022,
+              "model_prob": 0.021,
               "ev_score": 1.0
             },
             {
@@ -470,11 +472,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 23.67,
-              "share_pct": 0.6,
+              "odds": 35.6,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,8",
-              "model_prob": 0.006,
+              "model_prob": 0.005,
               "ev_score": 1.0
             },
             {
@@ -486,10 +488,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.2,
+              "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.18,0",
-              "model_prob": 0.012,
+              "model_prob": 0.011,
               "ev_score": 1.0
             }
           ]
@@ -508,11 +510,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 22.91,
-              "share_pct": 2.1,
+              "odds": 38.82,
+              "share_pct": 1.9,
               "shoes": "F:S/B:S",
               "form": "aM 1.29,0",
-              "model_prob": 0.021,
+              "model_prob": 0.019,
               "ev_score": 1.0
             },
             {
@@ -523,11 +525,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 8.06,
-              "share_pct": 14.0,
+              "odds": 13.66,
+              "share_pct": 13.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.28,5",
-              "model_prob": 0.14,
+              "model_prob": 0.133,
               "ev_score": 1.0
             },
             {
@@ -539,10 +541,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.9,
+              "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.31,5",
-              "model_prob": 0.009,
+              "model_prob": 0.01,
               "ev_score": 1.0
             },
             {
@@ -553,11 +555,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 22.91,
-              "share_pct": 3.8,
+              "odds": 38.82,
+              "share_pct": 3.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.28,9",
-              "model_prob": 0.038,
+              "model_prob": 0.032,
               "ev_score": 1.0
             },
             {
@@ -568,11 +570,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 24.2,
-              "share_pct": 1.2,
+              "odds": 41.0,
+              "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.29,7",
-              "model_prob": 0.012,
+              "model_prob": 0.011,
               "ev_score": 1.0
             },
             {
@@ -584,10 +586,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.4,
+              "share_pct": 6.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.28,8",
-              "model_prob": 0.064,
+              "model_prob": 0.065,
               "ev_score": 1.0
             },
             {
@@ -599,10 +601,10 @@
               "rank": "A",
               "scratch": false,
               "odds": 1.0,
-              "share_pct": 71.5,
+              "share_pct": 73.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.27,1",
-              "model_prob": 0.7151,
+              "model_prob": 0.73,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             }
@@ -622,11 +624,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 5.37,
-              "share_pct": 26.9,
+              "odds": 9.54,
+              "share_pct": 27.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9",
-              "model_prob": 0.269,
+              "model_prob": 0.27,
               "ev_score": 1.0
             },
             {
@@ -637,11 +639,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 14.2,
-              "share_pct": 6.6,
+              "odds": 4.01,
+              "share_pct": 7.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,7",
-              "model_prob": 0.066,
+              "model_prob": 0.07,
               "ev_score": 1.0
             },
             {
@@ -652,11 +654,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 3.2,
+              "odds": 9.54,
+              "share_pct": 2.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,5",
-              "model_prob": 0.032,
+              "model_prob": 0.028,
               "ev_score": 1.0
             },
             {
@@ -667,7 +669,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 26.89,
+              "odds": 47.72,
               "share_pct": 2.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,8",
@@ -682,11 +684,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 26.89,
-              "share_pct": 30.7,
+              "odds": 3.97,
+              "share_pct": 30.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,6",
-              "model_prob": 0.307,
+              "model_prob": 0.308,
               "ev_score": 1.0
             },
             {
@@ -697,11 +699,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 1.28,
-              "share_pct": 20.9,
+              "odds": 2.27,
+              "share_pct": 20.1,
               "shoes": "F:S*/B:S",
               "form": "aK 1.13,3",
-              "model_prob": 0.209,
+              "model_prob": 0.201,
               "ev_score": 1.0
             },
             {
@@ -712,11 +714,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 28.4,
-              "share_pct": 6.4,
+              "odds": 50.4,
+              "share_pct": 6.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,8",
-              "model_prob": 0.064,
+              "model_prob": 0.068,
               "ev_score": 1.0
             },
             {
@@ -727,11 +729,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 9.29,
-              "share_pct": 1.4,
+              "odds": 16.49,
+              "share_pct": 1.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,3",
-              "model_prob": 0.014,
+              "model_prob": 0.015,
               "ev_score": 1.0
             },
             {
@@ -743,10 +745,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.1,
+              "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,6",
-              "model_prob": 0.011,
+              "model_prob": 0.01,
               "ev_score": 1.0
             }
           ]
@@ -780,11 +782,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 3.5,
+              "odds": 5.32,
+              "share_pct": 3.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.24,7",
-              "model_prob": 0.035,
+              "model_prob": 0.032,
               "ev_score": 1.0
             },
             {
@@ -796,10 +798,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.5,
+              "share_pct": 2.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.25,7",
-              "model_prob": 0.025,
+              "model_prob": 0.022,
               "ev_score": 1.0
             },
             {
@@ -811,10 +813,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.8,
+              "share_pct": 0.7,
               "shoes": "F:S*/B:S",
               "form": "aM 1.25,9",
-              "model_prob": 0.008,
+              "model_prob": 0.007,
               "ev_score": 1.0
             },
             {
@@ -825,11 +827,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 21.54,
-              "share_pct": 2.0,
+              "odds": 25.87,
+              "share_pct": 1.9,
               "shoes": "F:BF*/B:BF*",
               "form": "aK 1.26,0",
-              "model_prob": 0.02,
+              "model_prob": 0.019,
               "ev_score": 1.0
             },
             {
@@ -840,11 +842,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.19,
-              "share_pct": 2.2,
+              "odds": 4.79,
+              "share_pct": 2.1,
               "shoes": "F:BF/B:S",
               "form": "aM 1.26,0",
-              "model_prob": 0.022,
+              "model_prob": 0.021,
               "ev_score": 1.0
             },
             {
@@ -856,10 +858,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 10.8,
+              "share_pct": 11.7,
               "shoes": "F:BF/B:BF",
               "form": "aK 1.24,9",
-              "model_prob": 0.108,
+              "model_prob": 0.117,
               "ev_score": 1.0
             },
             {
@@ -870,11 +872,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.0,
-              "share_pct": 12.2,
+              "odds": 3.6,
+              "share_pct": 12.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.26,5",
-              "model_prob": 0.122,
+              "model_prob": 0.121,
               "ev_score": 1.0
             },
             {
@@ -885,11 +887,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 88.6,
-              "share_pct": 3.1,
+              "odds": 99.99,
+              "share_pct": 3.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.26,0",
-              "model_prob": 0.031,
+              "model_prob": 0.03,
               "ev_score": 1.0
             },
             {
@@ -900,11 +902,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.2,
-              "share_pct": 14.7,
+              "odds": 2.65,
+              "share_pct": 15.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.26,2",
-              "model_prob": 0.147,
+              "model_prob": 0.15,
               "ev_score": 1.0
             },
             {
@@ -915,11 +917,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 8.38,
-              "share_pct": 8.8,
+              "odds": 10.07,
+              "share_pct": 8.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.27,2",
-              "model_prob": 0.088,
+              "model_prob": 0.081,
               "ev_score": 1.0
             },
             {
@@ -930,11 +932,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 20.96,
-              "share_pct": 38.6,
+              "odds": 25.17,
+              "share_pct": 39.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.25,2",
-              "model_prob": 0.3859,
+              "model_prob": 0.391,
               "ev_score": 1.0
             }
           ]
@@ -4001,11 +4003,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 3.2,
-              "share_pct": 36.3,
+              "odds": 3.23,
+              "share_pct": 36.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,0",
-              "model_prob": 0.363,
+              "model_prob": 0.362,
               "ev_score": 1.0
             },
             {
@@ -4013,14 +4015,14 @@
               "name": "M.T.Tomorrows Hope",
               "driver": "Carl Johan Jepson",
               "trainer": "David Persson",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 8.84,
-              "share_pct": 12.0,
+              "odds": 9.21,
+              "share_pct": 11.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.09,5",
-              "model_prob": 0.12,
+              "model_prob": 0.119,
               "ev_score": 1.0
             },
             {
@@ -4028,14 +4030,14 @@
               "name": "Graces Bird",
               "driver": "Fredrik Plassen",
               "trainer": "Jörgen Westholm",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 6.28,
-              "share_pct": 12.4,
+              "odds": 5.72,
+              "share_pct": 12.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.09,6",
-              "model_prob": 0.124,
+              "model_prob": 0.129,
               "ev_score": 1.0
             },
             {
@@ -4061,11 +4063,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 5.69,
-              "share_pct": 1.1,
+              "odds": 5.61,
+              "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,4",
-              "model_prob": 0.011,
+              "model_prob": 0.01,
               "ev_score": 1.0
             },
             {
@@ -4076,11 +4078,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 62.71,
-              "share_pct": 4.8,
+              "odds": 64.55,
+              "share_pct": 4.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,5",
-              "model_prob": 0.048,
+              "model_prob": 0.045,
               "ev_score": 1.0
             },
             {
@@ -4106,11 +4108,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 7.87,
-              "share_pct": 19.9,
+              "odds": 7.99,
+              "share_pct": 20.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.09,4",
-              "model_prob": 0.199,
+              "model_prob": 0.2,
               "ev_score": 1.0
             },
             {
@@ -4121,7 +4123,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 5.56,
+              "odds": 5.8,
               "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,7",
@@ -4136,11 +4138,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 12.22,
-              "share_pct": 8.1,
+              "odds": 12.49,
+              "share_pct": 8.3,
               "shoes": "F:S*/B:S*",
               "form": "aK 1.10,8",
-              "model_prob": 0.081,
+              "model_prob": 0.083,
               "ev_score": 1.0
             },
             {
@@ -4174,7 +4176,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 27.08,
+              "odds": 28.7,
               "share_pct": 7.8,
               "shoes": "F:S/B:S",
               "form": "M 1.24,2",
@@ -4189,11 +4191,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 75.99,
-              "share_pct": 2.7,
+              "odds": 83.09,
+              "share_pct": 2.6,
               "shoes": "F:S/B:S",
               "form": "M 1.26,6",
-              "model_prob": 0.027,
+              "model_prob": 0.026,
               "ev_score": 1.0
             },
             {
@@ -4204,7 +4206,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 24.96,
+              "odds": 27.26,
               "share_pct": 1.2,
               "shoes": "F:S/B:S",
               "form": "M 1.25,1",
@@ -4219,11 +4221,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 43.79,
-              "share_pct": 2.6,
+              "odds": 39.38,
+              "share_pct": 2.5,
               "shoes": "F:S*/B:S",
               "form": "M 1.23,7",
-              "model_prob": 0.026,
+              "model_prob": 0.025,
               "ev_score": 1.0
             },
             {
@@ -4234,11 +4236,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 42.38,
-              "share_pct": 2.1,
+              "odds": 33.74,
+              "share_pct": 2.0,
               "shoes": "F:S/B:S",
               "form": "K 1.24,5",
-              "model_prob": 0.021,
+              "model_prob": 0.02,
               "ev_score": 1.0
             },
             {
@@ -4249,7 +4251,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.13,
+              "odds": 4.53,
               "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "M 1.26,4",
@@ -4265,10 +4267,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.2,
+              "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "M 1.24,1",
-              "model_prob": 0.022,
+              "model_prob": 0.021,
               "ev_score": 1.0
             },
             {
@@ -4279,7 +4281,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 21.2,
+              "odds": 23.14,
               "share_pct": 3.1,
               "shoes": "F:S/B:S",
               "form": "M 1.24,7",
@@ -4294,7 +4296,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 13.1,
+              "odds": 14.34,
               "share_pct": 1.2,
               "shoes": "F:S/B:S",
               "form": "K 1.26,0",
@@ -4309,11 +4311,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.66,
-              "share_pct": 48.4,
+              "odds": 2.34,
+              "share_pct": 49.0,
               "shoes": "F:S/B:S",
               "form": "M 1.26,0",
-              "model_prob": 0.484,
+              "model_prob": 0.49,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -4325,7 +4327,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 18.05,
+              "odds": 19.13,
               "share_pct": 5.6,
               "shoes": "F:S/B:S",
               "form": "M 1.25,6",
@@ -4340,7 +4342,7 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 16.2,
+              "odds": 17.39,
               "share_pct": 14.5,
               "shoes": "F:S/B:S",
               "form": "M 1.24,5",
@@ -4355,7 +4357,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 10.26,
+              "odds": 11.24,
               "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "L 1.24,6",
@@ -4370,7 +4372,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 29.12,
+              "odds": 31.81,
               "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "M 1.24,4",
@@ -4385,7 +4387,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 20.79,
+              "odds": 21.72,
               "share_pct": 5.5,
               "shoes": "F:S/B:S",
               "form": "M 1.24,1",
@@ -4408,11 +4410,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.77,
-              "share_pct": 23.4,
+              "odds": 3.0,
+              "share_pct": 23.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,6",
-              "model_prob": 0.234,
+              "model_prob": 0.232,
               "ev_score": 1.0
             },
             {
@@ -4423,11 +4425,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 8.77,
-              "share_pct": 31.3,
+              "odds": 5.56,
+              "share_pct": 31.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.09,7",
-              "model_prob": 0.313,
+              "model_prob": 0.312,
               "ev_score": 1.0
             },
             {
@@ -4438,11 +4440,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 56.04,
-              "share_pct": 3.0,
+              "odds": 55.86,
+              "share_pct": 2.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,1",
-              "model_prob": 0.03,
+              "model_prob": 0.028,
               "ev_score": 1.0
             },
             {
@@ -4453,7 +4455,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 12.41,
+              "odds": 13.6,
               "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7",
@@ -4468,11 +4470,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 7.26,
-              "share_pct": 19.8,
+              "odds": 7.25,
+              "share_pct": 20.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,5",
-              "model_prob": 0.198,
+              "model_prob": 0.205,
               "ev_score": 1.0
             },
             {
@@ -4483,11 +4485,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 28.57,
-              "share_pct": 2.5,
+              "odds": 31.29,
+              "share_pct": 2.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9",
-              "model_prob": 0.025,
+              "model_prob": 0.024,
               "ev_score": 1.0
             },
             {
@@ -4498,11 +4500,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 12.9,
-              "share_pct": 5.3,
+              "odds": 13.94,
+              "share_pct": 5.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,8",
-              "model_prob": 0.053,
+              "model_prob": 0.051,
               "ev_score": 1.0
             },
             {
@@ -4513,11 +4515,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.28,
-              "share_pct": 5.1,
+              "odds": 4.59,
+              "share_pct": 5.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,4",
-              "model_prob": 0.051,
+              "model_prob": 0.052,
               "ev_score": 1.0
             },
             {
@@ -4528,11 +4530,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 8.26,
-              "share_pct": 8.1,
+              "odds": 8.83,
+              "share_pct": 8.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.11,6",
-              "model_prob": 0.081,
+              "model_prob": 0.08,
               "ev_score": 1.0
             }
           ]
@@ -4551,11 +4553,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 44.75,
-              "share_pct": 15.5,
+              "odds": 47.29,
+              "share_pct": 15.6,
               "shoes": "F:S/B:S",
               "form": "M 1.14,9",
-              "model_prob": 0.155,
+              "model_prob": 0.156,
               "ev_score": 1.0
             },
             {
@@ -4566,11 +4568,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 30.48,
-              "share_pct": 2.1,
+              "odds": 31.44,
+              "share_pct": 2.0,
               "shoes": "F:S/B:S",
               "form": "M 1.14,8",
-              "model_prob": 0.021,
+              "model_prob": 0.02,
               "ev_score": 1.0
             },
             {
@@ -4596,11 +4598,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 44.75,
-              "share_pct": 2.6,
+              "odds": 37.16,
+              "share_pct": 2.5,
               "shoes": "F:S/B:S",
               "form": "M 1.15,6",
-              "model_prob": 0.026,
+              "model_prob": 0.025,
               "ev_score": 1.0
             },
             {
@@ -4611,11 +4613,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 23.36,
-              "share_pct": 1.4,
+              "odds": 21.47,
+              "share_pct": 1.3,
               "shoes": "F:S/B:S",
               "form": "M 1.15,8",
-              "model_prob": 0.014,
+              "model_prob": 0.013,
               "ev_score": 1.0
             },
             {
@@ -4626,11 +4628,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 29.75,
-              "share_pct": 1.4,
+              "odds": 28.42,
+              "share_pct": 1.3,
               "shoes": "F:S/B:S",
               "form": "M 1.14,4",
-              "model_prob": 0.014,
+              "model_prob": 0.013,
               "ev_score": 1.0
             },
             {
@@ -4641,11 +4643,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 6.79,
-              "share_pct": 4.4,
+              "odds": 6.94,
+              "share_pct": 4.3,
               "shoes": "F:S/B:S",
               "form": "M 1.15,9",
-              "model_prob": 0.044,
+              "model_prob": 0.043,
               "ev_score": 1.0
             },
             {
@@ -4656,11 +4658,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 9.7,
-              "share_pct": 1.8,
+              "odds": 9.51,
+              "share_pct": 1.7,
               "shoes": "F:S/B:S",
               "form": "M 1.13,1",
-              "model_prob": 0.018,
+              "model_prob": 0.017,
               "ev_score": 1.0
             },
             {
@@ -4671,11 +4673,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 56.26,
-              "share_pct": 2.5,
+              "odds": 57.84,
+              "share_pct": 2.4,
               "shoes": "F:S/B:S",
               "form": "M 1.14,2",
-              "model_prob": 0.025,
+              "model_prob": 0.024,
               "ev_score": 1.0
             },
             {
@@ -4686,7 +4688,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 59.61,
+              "odds": 49.91,
               "share_pct": 1.4,
               "shoes": "F:S/B:S",
               "form": "M 1.13,5",
@@ -4701,7 +4703,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.96,
+              "odds": 5.1,
               "share_pct": 4.4,
               "shoes": "F:S/B:S",
               "form": "M 1.12,8",
@@ -4716,11 +4718,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 7.45,
-              "share_pct": 6.5,
+              "odds": 7.65,
+              "share_pct": 6.6,
               "shoes": "F:S/B:S",
               "form": "M 1.15,2",
-              "model_prob": 0.065,
+              "model_prob": 0.066,
               "ev_score": 1.0
             },
             {
@@ -4731,11 +4733,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 71.66,
-              "share_pct": 6.3,
+              "odds": 71.58,
+              "share_pct": 6.1,
               "shoes": "F:S/B:S",
               "form": "M 1.14,2",
-              "model_prob": 0.063,
+              "model_prob": 0.061,
               "ev_score": 1.0
             },
             {
@@ -4746,11 +4748,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 21.29,
-              "share_pct": 4.1,
+              "odds": 21.88,
+              "share_pct": 4.0,
               "shoes": "F:S/B:S",
               "form": "M 1.13,6",
-              "model_prob": 0.041,
+              "model_prob": 0.04,
               "ev_score": 1.0
             },
             {
@@ -4761,12 +4763,13 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.92,
-              "share_pct": 44.4,
+              "odds": 2.91,
+              "share_pct": 45.3,
               "shoes": "F:S/B:S",
               "form": "L 1.14,1",
-              "model_prob": 0.444,
-              "ev_score": 1.0
+              "model_prob": 0.453,
+              "ev_score": 1.0,
+              "note": "Tung marknadsfavorit"
             }
           ]
         },
@@ -4784,7 +4787,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 17.18,
+              "odds": 17.09,
               "share_pct": 5.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,0",
@@ -4799,11 +4802,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 15.66,
-              "share_pct": 13.2,
+              "odds": 14.03,
+              "share_pct": 13.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,0",
-              "model_prob": 0.132,
+              "model_prob": 0.134,
               "ev_score": 1.0
             },
             {
@@ -4814,7 +4817,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 17.66,
+              "odds": 18.75,
               "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,5",
@@ -4829,11 +4832,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 30.65,
-              "share_pct": 1.7,
+              "odds": 27.06,
+              "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,6",
-              "model_prob": 0.017,
+              "model_prob": 0.016,
               "ev_score": 1.0
             },
             {
@@ -4844,11 +4847,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 5.97,
-              "share_pct": 45.2,
+              "odds": 5.76,
+              "share_pct": 45.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,9",
-              "model_prob": 0.452,
+              "model_prob": 0.45,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -4860,7 +4863,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 4.19,
+              "odds": 4.28,
               "share_pct": 4.7,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,0",
@@ -4875,11 +4878,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.97,
-              "share_pct": 1.7,
+              "odds": 4.18,
+              "share_pct": 1.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,4",
-              "model_prob": 0.017,
+              "model_prob": 0.016,
               "ev_score": 1.0
             },
             {
@@ -4890,11 +4893,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 6.65,
-              "share_pct": 1.3,
+              "odds": 7.05,
+              "share_pct": 1.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,8",
-              "model_prob": 0.013,
+              "model_prob": 0.012,
               "ev_score": 1.0
             },
             {
@@ -4905,11 +4908,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 19.7,
-              "share_pct": 2.3,
+              "odds": 18.39,
+              "share_pct": 2.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,5",
-              "model_prob": 0.023,
+              "model_prob": 0.022,
               "ev_score": 1.0
             },
             {
@@ -4935,11 +4938,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 9.71,
-              "share_pct": 23.6,
+              "odds": 9.2,
+              "share_pct": 24.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,6",
-              "model_prob": 0.236,
+              "model_prob": 0.24,
               "ev_score": 1.0
             }
           ]
@@ -4958,7 +4961,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 10.82,
+              "odds": 12.46,
               "share_pct": 5.9,
               "shoes": "F:S/B:S",
               "form": "K 1.13,5",
@@ -4973,11 +4976,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 89.44,
-              "share_pct": 2.8,
+              "odds": 99.99,
+              "share_pct": 2.7,
               "shoes": "F:S/B:S",
               "form": "L 1.15,9",
-              "model_prob": 0.0284,
+              "model_prob": 0.0274,
               "ev_score": 1.0
             },
             {
@@ -4988,11 +4991,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 13.89,
-              "share_pct": 3.6,
+              "odds": 8.62,
+              "share_pct": 3.5,
               "shoes": "F:S*/B:S",
               "form": "M 1.14,7",
-              "model_prob": 0.0366,
+              "model_prob": 0.0355,
               "ev_score": 1.0
             },
             {
@@ -5007,7 +5010,7 @@
               "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "K 1.14,3",
-              "model_prob": 0.0102,
+              "model_prob": 0.0101,
               "ev_score": 1.0
             },
             {
@@ -5018,11 +5021,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 16.16,
+              "odds": 16.36,
               "share_pct": 16.4,
               "shoes": "F:S/B:S",
               "form": "M 1.14,3",
-              "model_prob": 0.1666,
+              "model_prob": 0.1664,
               "ev_score": 1.0
             },
             {
@@ -5033,11 +5036,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.63,
-              "share_pct": 39.9,
+              "odds": 2.79,
+              "share_pct": 40.6,
               "shoes": "F:S/B:S",
               "form": "M 1.15,4",
-              "model_prob": 0.4054,
+              "model_prob": 0.4119,
               "ev_score": 1.0
             },
             {
@@ -5048,11 +5051,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 14.04,
-              "share_pct": 3.1,
+              "odds": 16.17,
+              "share_pct": 3.0,
               "shoes": "F:S/B:S",
               "form": "M 1.14,7",
-              "model_prob": 0.0315,
+              "model_prob": 0.0304,
               "ev_score": 1.0
             },
             {
@@ -5063,11 +5066,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 26.06,
-              "share_pct": 1.2,
+              "odds": 30.3,
+              "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "K 1.13,3",
-              "model_prob": 0.0122,
+              "model_prob": 0.0112,
               "ev_score": 1.0
             },
             {
@@ -5079,7 +5082,7 @@
               "rank": "C",
               "scratch": true,
               "odds": 22.7,
-              "share_pct": 1.6,
+              "share_pct": 1.4,
               "shoes": "",
               "form": "M 1.13,6",
               "_model_prob_raw": 0.0,
@@ -5095,11 +5098,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 9.82,
+              "odds": 9.99,
               "share_pct": 8.8,
               "shoes": "F:S/B:S",
               "form": "M 1.14,5",
-              "model_prob": 0.0894,
+              "model_prob": 0.0893,
               "ev_score": 1.0
             },
             {
@@ -5110,11 +5113,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 10.85,
-              "share_pct": 2.8,
+              "odds": 12.58,
+              "share_pct": 2.6,
               "shoes": "F:S/B:S",
               "form": "K 1.12,8",
-              "model_prob": 0.0284,
+              "model_prob": 0.0264,
               "ev_score": 1.0
             },
             {
@@ -5125,11 +5128,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 71.68,
+              "odds": 88.34,
               "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "M 1.11,9",
-              "model_prob": 0.0102,
+              "model_prob": 0.0101,
               "ev_score": 1.0
             },
             {
@@ -5155,11 +5158,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 14.06,
-              "share_pct": 3.4,
+              "odds": 16.2,
+              "share_pct": 3.3,
               "shoes": "F:S/B:S",
               "form": "M 1.14,3",
-              "model_prob": 0.0345,
+              "model_prob": 0.0335,
               "ev_score": 1.0
             },
             {
@@ -5170,11 +5173,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 5.82,
-              "share_pct": 8.3,
+              "odds": 4.86,
+              "share_pct": 8.6,
               "shoes": "F:S/B:S",
               "form": "K 1.13,0",
-              "model_prob": 0.0843,
+              "model_prob": 0.0872,
               "ev_score": 1.0
             }
           ]
@@ -5190,14 +5193,14 @@
               "name": "Monero L.L.",
               "driver": "Carl Johan Jepson",
               "trainer": "David Persson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.19,
-              "share_pct": 12.5,
+              "odds": 3.28,
+              "share_pct": 12.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,7",
-              "model_prob": 0.1264,
+              "model_prob": 0.1273,
               "ev_score": 1.0
             },
             {
@@ -5208,7 +5211,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 35.67,
+              "odds": 43.35,
               "share_pct": 1.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,5",
@@ -5220,14 +5223,14 @@
               "name": "Glenkinchie Grue",
               "driver": "Ole Johan Östre",
               "trainer": "Peter Eriksson",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 20.38,
-              "share_pct": 9.0,
+              "odds": 23.9,
+              "share_pct": 8.7,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,7",
-              "model_prob": 0.091,
+              "model_prob": 0.0879,
               "ev_score": 1.0
             },
             {
@@ -5253,11 +5256,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 2.26,
-              "share_pct": 24.4,
+              "odds": 2.6,
+              "share_pct": 24.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,1",
-              "model_prob": 0.2467,
+              "model_prob": 0.2475,
               "ev_score": 1.0
             },
             {
@@ -5268,11 +5271,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 6.5,
+              "odds": 17.49,
+              "share_pct": 6.7,
               "shoes": "F:S/B:S",
               "form": "aK 1.15,3",
-              "model_prob": 0.0657,
+              "model_prob": 0.0677,
               "ev_score": 1.0
             },
             {
@@ -5283,11 +5286,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 4.51,
-              "share_pct": 28.5,
+              "odds": 3.85,
+              "share_pct": 28.4,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,1",
-              "model_prob": 0.2882,
+              "model_prob": 0.287,
               "ev_score": 1.0
             },
             {
@@ -5298,7 +5301,7 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 15.39,
+              "odds": 17.1,
               "share_pct": 5.7,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,0",
@@ -5328,11 +5331,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 59.29,
-              "share_pct": 1.8,
+              "odds": 67.08,
+              "share_pct": 1.9,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,2",
-              "model_prob": 0.0182,
+              "model_prob": 0.0192,
               "ev_score": 1.0
             },
             {
@@ -5343,11 +5346,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 38.25,
-              "share_pct": 6.1,
+              "odds": 35.97,
+              "share_pct": 6.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,4",
-              "model_prob": 0.0617,
+              "model_prob": 0.0626,
               "ev_score": 1.0
             },
             {
@@ -5359,7 +5362,7 @@
               "rank": "C",
               "scratch": true,
               "odds": 99.99,
-              "share_pct": 1.1,
+              "share_pct": 1.0,
               "shoes": "",
               "form": "aM 1.13,6",
               "_model_prob_raw": 0.0,
@@ -5370,8 +5373,8 @@
           ]
         }
       ],
-      "optimizer_mode": "quant_ev:2x2x3x2x3x2x4",
-      "optimizer_strategy": "EV-reducering (2x2x3x2x3x2x4 = 576 rader, 345.60 kr)."
+      "optimizer_mode": "quant_ev:4x2x3x2x3x2x2",
+      "optimizer_strategy": "EV-reducering (4x2x3x2x3x2x2 = 576 rader, 345.60 kr)."
     },
     {
       "id": "v5-V5_2027-01-02_23_7",
@@ -8970,7 +8973,7 @@
       "start_time": "",
       "row_price": 1.0,
       "target_budget": 192.0,
-      "recommended_rows": 192,
+      "recommended_rows": 162,
       "note": "Quant EV-motor (trav.db + LightGBM/prior) · V64_2027-01-04_15_4",
       "legs": [
         {
@@ -8987,11 +8990,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 10.19,
-              "share_pct": 4.7,
+              "odds": 12.18,
+              "share_pct": 6.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,7",
-              "model_prob": 0.047,
+              "model_prob": 0.063,
               "ev_score": 1.0
             },
             {
@@ -9003,10 +9006,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.7,
+              "share_pct": 2.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,4",
-              "model_prob": 0.027,
+              "model_prob": 0.025,
               "ev_score": 1.0
             },
             {
@@ -9018,10 +9021,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.5,
+              "share_pct": 2.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,4",
-              "model_prob": 0.025,
+              "model_prob": 0.023,
               "ev_score": 1.0
             },
             {
@@ -9033,10 +9036,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.7,
+              "share_pct": 1.9,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,3",
-              "model_prob": 0.017,
+              "model_prob": 0.019,
               "ev_score": 1.0
             },
             {
@@ -9047,11 +9050,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 2.3,
+              "odds": 36.54,
+              "share_pct": 2.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,5",
-              "model_prob": 0.023,
+              "model_prob": 0.021,
               "ev_score": 1.0
             },
             {
@@ -9060,13 +9063,13 @@
               "driver": "André Eklundh",
               "trainer": "André Eklundh",
               "pick": true,
-              "rank": "B",
+              "rank": "A",
               "scratch": false,
-              "odds": 5.1,
-              "share_pct": 54.9,
+              "odds": 5.7,
+              "share_pct": 52.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,7",
-              "model_prob": 0.5491,
+              "model_prob": 0.5261,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -9078,11 +9081,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 2.18,
-              "share_pct": 10.2,
+              "odds": 2.3,
+              "share_pct": 9.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,6",
-              "model_prob": 0.102,
+              "model_prob": 0.093,
               "ev_score": 1.0
             },
             {
@@ -9108,11 +9111,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.06,
-              "share_pct": 1.1,
+              "odds": 3.22,
+              "share_pct": 1.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,0",
-              "model_prob": 0.011,
+              "model_prob": 0.01,
               "ev_score": 1.0
             },
             {
@@ -9120,14 +9123,14 @@
               "name": "Västerbo Snap",
               "driver": "Kajsa Frick",
               "trainer": "Kajsa Frick",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 10.19,
-              "share_pct": 11.0,
+              "odds": 10.74,
+              "share_pct": 10.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,3",
-              "model_prob": 0.11,
+              "model_prob": 0.1,
               "ev_score": 1.0
             },
             {
@@ -9138,11 +9141,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 2.3,
+              "odds": 36.54,
+              "share_pct": 4.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,5",
-              "model_prob": 0.023,
+              "model_prob": 0.041,
               "ev_score": 1.0
             },
             {
@@ -9153,11 +9156,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 6.5,
+              "odds": 36.54,
+              "share_pct": 7.9,
               "shoes": "F:S/B:S",
               "form": "aK 1.14,8",
-              "model_prob": 0.065,
+              "model_prob": 0.079,
               "ev_score": 1.0
             }
           ]
@@ -9177,10 +9180,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 3.4,
+              "share_pct": 3.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,2",
-              "model_prob": 0.034,
+              "model_prob": 0.031,
               "ev_score": 1.0
             },
             {
@@ -9191,11 +9194,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.4,
-              "share_pct": 5.0,
+              "odds": 2.38,
+              "share_pct": 4.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,4",
-              "model_prob": 0.05,
+              "model_prob": 0.045,
               "ev_score": 1.0
             },
             {
@@ -9206,11 +9209,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 3.4,
-              "share_pct": 21.0,
+              "odds": 2.38,
+              "share_pct": 19.1,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,0",
-              "model_prob": 0.21,
+              "model_prob": 0.191,
               "ev_score": 1.0
             },
             {
@@ -9222,10 +9225,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.7,
+              "share_pct": 1.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.15,7",
-              "model_prob": 0.017,
+              "model_prob": 0.015,
               "ev_score": 1.0
             },
             {
@@ -9237,10 +9240,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 4.9,
+              "share_pct": 4.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.15,3",
-              "model_prob": 0.049,
+              "model_prob": 0.048,
               "ev_score": 1.0
             },
             {
@@ -9252,10 +9255,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 22.6,
+              "share_pct": 20.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,3",
-              "model_prob": 0.226,
+              "model_prob": 0.206,
               "ev_score": 1.0
             },
             {
@@ -9267,10 +9270,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.2,
+              "share_pct": 2.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,8",
-              "model_prob": 0.022,
+              "model_prob": 0.02,
               "ev_score": 1.0
             },
             {
@@ -9282,10 +9285,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 4.8,
+              "share_pct": 4.7,
               "shoes": "F:S/B:S",
               "form": "aK 1.14,6",
-              "model_prob": 0.048,
+              "model_prob": 0.047,
               "ev_score": 1.0
             },
             {
@@ -9297,10 +9300,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 27.5,
+              "share_pct": 33.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,7",
-              "model_prob": 0.275,
+              "model_prob": 0.335,
               "ev_score": 1.0
             },
             {
@@ -9327,10 +9330,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.9,
+              "share_pct": 1.7,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,6",
-              "model_prob": 0.019,
+              "model_prob": 0.017,
               "ev_score": 1.0
             },
             {
@@ -9341,11 +9344,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 1.7,
-              "share_pct": 4.8,
+              "odds": 2.97,
+              "share_pct": 4.4,
               "shoes": "F:S/B:S",
               "form": "aM 1.17,5",
-              "model_prob": 0.048,
+              "model_prob": 0.044,
               "ev_score": 1.0
             }
           ]
@@ -9361,14 +9364,14 @@
               "name": "Maui Sun",
               "driver": "Niclas Benzon",
               "trainer": "Petter Karlsson",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": 1.19,
-              "share_pct": 10.6,
+              "share_pct": 9.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,6",
-              "model_prob": 0.106,
+              "model_prob": 0.096,
               "ev_score": 1.0
             },
             {
@@ -9380,10 +9383,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.0,
+              "share_pct": 4.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,7",
-              "model_prob": 0.05,
+              "model_prob": 0.045,
               "ev_score": 1.0
             },
             {
@@ -9395,10 +9398,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 4.7,
+              "share_pct": 4.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,1",
-              "model_prob": 0.047,
+              "model_prob": 0.043,
               "ev_score": 1.0
             },
             {
@@ -9409,11 +9412,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 10.8,
+              "odds": 28.89,
+              "share_pct": 10.5,
               "shoes": "F:S*/B:S*",
               "form": "aK 1.11,8",
-              "model_prob": 0.108,
+              "model_prob": 0.105,
               "ev_score": 1.0
             },
             {
@@ -9422,14 +9425,14 @@
               "driver": "Victor S Sundgren",
               "trainer": "Helena Edlund",
               "pick": false,
-              "rank": "C",
+              "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.0,
+              "share_pct": 0.2,
               "shoes": "F:S*/B:S",
               "form": "aK 1.12,0",
-              "model_prob": 0.0,
-              "ev_score": 0.5
+              "model_prob": 0.002,
+              "ev_score": 1.0
             },
             {
               "nr": 6,
@@ -9440,10 +9443,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,6",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -9455,10 +9458,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,2",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -9469,11 +9472,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 60.6,
+              "odds": 28.89,
+              "share_pct": 63.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7",
-              "model_prob": 0.606,
+              "model_prob": 0.634,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -9500,11 +9503,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 2.97,
-              "share_pct": 2.2,
+              "odds": 3.61,
+              "share_pct": 2.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,5",
-              "model_prob": 0.022,
+              "model_prob": 0.02,
               "ev_score": 1.0
             },
             {
@@ -9531,10 +9534,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.5,
+              "share_pct": 5.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,9",
-              "model_prob": 0.055,
+              "model_prob": 0.05,
               "ev_score": 1.0
             }
           ]
@@ -9553,11 +9556,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 1.7,
-              "share_pct": 0.7,
+              "odds": 2.27,
+              "share_pct": 0.6,
               "shoes": "F:S/B:S",
               "form": "K 1.28,2",
-              "model_prob": 0.007,
+              "model_prob": 0.006,
               "ev_score": 1.0
             },
             {
@@ -9584,10 +9587,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.5,
+              "share_pct": 0.4,
               "shoes": "F:S/B:S",
               "form": "M 1.28,2",
-              "model_prob": 0.005,
+              "model_prob": 0.004,
               "ev_score": 1.0
             },
             {
@@ -9599,10 +9602,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 13.9,
+              "share_pct": 15.0,
               "shoes": "F:S/B:S",
               "form": "M 1.27,3",
-              "model_prob": 0.139,
+              "model_prob": 0.15,
               "ev_score": 1.0
             },
             {
@@ -9614,10 +9617,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 51.9,
+              "share_pct": 49.9,
               "shoes": "F:S/B:S",
               "form": "K 1.27,9",
-              "model_prob": 0.519,
+              "model_prob": 0.499,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -9630,10 +9633,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.4,
+              "share_pct": 0.3,
               "shoes": "F:S/B:S",
               "form": "M 1.28,1",
-              "model_prob": 0.004,
+              "model_prob": 0.003,
               "ev_score": 1.0
             },
             {
@@ -9660,10 +9663,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.6,
+              "share_pct": 0.5,
               "shoes": "F:S/B:S",
               "form": "K 1.26,6",
-              "model_prob": 0.006,
+              "model_prob": 0.005,
               "ev_score": 1.0
             },
             {
@@ -9674,11 +9677,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 16.2,
+              "odds": 25.26,
+              "share_pct": 16.8,
               "shoes": "F:S/B:S",
               "form": "M 1.26,1",
-              "model_prob": 0.162,
+              "model_prob": 0.168,
               "ev_score": 1.0
             },
             {
@@ -9689,11 +9692,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 0.3,
+              "odds": 25.26,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "K 1.28,0",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -9705,10 +9708,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 3.0,
+              "share_pct": 2.7,
               "shoes": "F:S/B:S",
               "form": "K 1.27,4",
-              "model_prob": 0.03,
+              "model_prob": 0.027,
               "ev_score": 1.0
             },
             {
@@ -9716,14 +9719,14 @@
               "name": "Tora Viola",
               "driver": "Adam Ivarsson",
               "trainer": "Sarah Stengård",
-              "pick": true,
+              "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 1.7,
-              "share_pct": 6.3,
+              "odds": 1.51,
+              "share_pct": 7.8,
               "shoes": "F:S/B:S",
               "form": "M 1.26,9",
-              "model_prob": 0.063,
+              "model_prob": 0.078,
               "ev_score": 1.0
             },
             {
@@ -9750,10 +9753,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 4.7,
+              "share_pct": 4.3,
               "shoes": "F:S/B:S",
               "form": "M 1.27,0",
-              "model_prob": 0.047,
+              "model_prob": 0.043,
               "ev_score": 1.0
             }
           ]
@@ -9772,7 +9775,7 @@
               "pick": false,
               "rank": "C",
               "scratch": false,
-              "odds": 1.41,
+              "odds": 1.52,
               "share_pct": 0.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,4",
@@ -9787,11 +9790,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 2.12,
-              "share_pct": 4.7,
+              "odds": 3.83,
+              "share_pct": 4.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,1",
-              "model_prob": 0.047,
+              "model_prob": 0.043,
               "ev_score": 1.0
             },
             {
@@ -9803,10 +9806,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 8.0,
+              "share_pct": 7.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,2",
-              "model_prob": 0.08,
+              "model_prob": 0.072,
               "ev_score": 1.0
             },
             {
@@ -9818,10 +9821,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.7,
+              "share_pct": 2.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,7",
-              "model_prob": 0.027,
+              "model_prob": 0.025,
               "ev_score": 1.0
             },
             {
@@ -9832,11 +9835,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 0.1,
+              "odds": 10.63,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,9",
-              "model_prob": 0.001,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -9862,11 +9865,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 2.2,
+              "odds": 11.93,
+              "share_pct": 2.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,2",
-              "model_prob": 0.022,
+              "model_prob": 0.02,
               "ev_score": 1.0
             },
             {
@@ -9877,11 +9880,11 @@
               "pick": true,
               "rank": "B",
               "scratch": false,
-              "odds": 99.99,
-              "share_pct": 39.8,
+              "odds": 11.93,
+              "share_pct": 41.1,
               "shoes": "F:S/B:S",
               "form": "aL 1.13,8",
-              "model_prob": 0.398,
+              "model_prob": 0.411,
               "ev_score": 1.0
             },
             {
@@ -9889,14 +9892,14 @@
               "name": "Lucille",
               "driver": "Linda Sedström",
               "trainer": "Håkan Arvidsson",
-              "pick": false,
+              "pick": true,
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 10.2,
+              "share_pct": 13.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,2",
-              "model_prob": 0.102,
+              "model_prob": 0.133,
               "ev_score": 1.0
             },
             {
@@ -9908,10 +9911,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.0,
+              "share_pct": 6.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9",
-              "model_prob": 0.07,
+              "model_prob": 0.064,
               "ev_score": 1.0
             },
             {
@@ -9923,10 +9926,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 9.9,
+              "share_pct": 9.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,3",
-              "model_prob": 0.099,
+              "model_prob": 0.09,
               "ev_score": 1.0
             },
             {
@@ -9938,10 +9941,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 14.5,
+              "share_pct": 13.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9",
-              "model_prob": 0.145,
+              "model_prob": 0.132,
               "ev_score": 1.0
             }
           ]
@@ -9975,11 +9978,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 1.7,
-              "share_pct": 1.3,
+              "odds": 1.67,
+              "share_pct": 1.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,6",
-              "model_prob": 0.013,
+              "model_prob": 0.015,
               "ev_score": 1.0
             },
             {
@@ -9991,10 +9994,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 9.2,
+              "share_pct": 8.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,8",
-              "model_prob": 0.092,
+              "model_prob": 0.083,
               "ev_score": 1.0
             },
             {
@@ -10006,10 +10009,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.3,
+              "share_pct": 7.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,3",
-              "model_prob": 0.053,
+              "model_prob": 0.078,
               "ev_score": 1.0
             },
             {
@@ -10020,11 +10023,11 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.4,
-              "share_pct": 7.2,
+              "odds": 3.35,
+              "share_pct": 6.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,5",
-              "model_prob": 0.072,
+              "model_prob": 0.066,
               "ev_score": 1.0
             },
             {
@@ -10036,10 +10039,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 23.6,
+              "share_pct": 24.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,2",
-              "model_prob": 0.236,
+              "model_prob": 0.242,
               "ev_score": 1.0
             },
             {
@@ -10066,10 +10069,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 42.1,
+              "share_pct": 41.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.13,4",
-              "model_prob": 0.421,
+              "model_prob": 0.413,
               "ev_score": 1.0
             },
             {
@@ -10096,10 +10099,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.2,
+              "share_pct": 4.7,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,8",
-              "model_prob": 0.052,
+              "model_prob": 0.047,
               "ev_score": 1.0
             },
             {
@@ -10111,10 +10114,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 3.6,
+              "share_pct": 3.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,3",
-              "model_prob": 0.036,
+              "model_prob": 0.033,
               "ev_score": 1.0
             },
             {
@@ -10125,18 +10128,18 @@
               "pick": false,
               "rank": "B",
               "scratch": false,
-              "odds": 3.4,
-              "share_pct": 1.5,
+              "odds": 3.51,
+              "share_pct": 1.4,
               "shoes": "F:S*/B:S",
               "form": "aM 1.13,2",
-              "model_prob": 0.015,
+              "model_prob": 0.014,
               "ev_score": 1.0
             }
           ]
         }
       ],
-      "optimizer_mode": "quant_ev:2x3x2x4x2x2",
-      "optimizer_strategy": "EV-reducering (2x3x2x4x2x2 = 192 rader, 192.00 kr)."
+      "optimizer_mode": "quant_ev:1x3x3x3x3x2",
+      "optimizer_strategy": "EV-reducering (1x3x3x3x3x2 = 162 rader, 162.00 kr)."
     },
     {
       "id": "v65-V65_2027-01-04_54_1",
@@ -11011,10 +11014,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 13.3,
+              "share_pct": 14.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,6",
-              "model_prob": 0.133,
+              "model_prob": 0.141,
               "ev_score": 1.0
             },
             {
@@ -11041,10 +11044,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 10.8,
+              "share_pct": 11.1,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,8",
-              "model_prob": 0.108,
+              "model_prob": 0.111,
               "ev_score": 1.0
             },
             {
@@ -11056,10 +11059,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 2.6,
+              "share_pct": 2.5,
               "shoes": "F:S/B:S",
               "form": "aL 1.11,7",
-              "model_prob": 0.026,
+              "model_prob": 0.025,
               "ev_score": 1.0
             },
             {
@@ -11071,10 +11074,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 43.6,
+              "share_pct": 43.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,3",
-              "model_prob": 0.4361,
+              "model_prob": 0.432,
               "ev_score": 1.0
             },
             {
@@ -11086,10 +11089,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 6.9,
+              "share_pct": 6.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,3",
-              "model_prob": 0.069,
+              "model_prob": 0.068,
               "ev_score": 1.0
             },
             {
@@ -11101,10 +11104,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 11.8,
+              "share_pct": 11.6,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,9",
-              "model_prob": 0.118,
+              "model_prob": 0.116,
               "ev_score": 1.0
             },
             {
@@ -11116,10 +11119,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 6.9,
+              "share_pct": 6.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.11,4",
-              "model_prob": 0.069,
+              "model_prob": 0.068,
               "ev_score": 1.0
             },
             {
@@ -11131,10 +11134,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 8.0,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,0",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             }
           ]
@@ -11154,10 +11157,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.4,
+              "share_pct": 6.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.14,5",
-              "model_prob": 0.064,
+              "model_prob": 0.063,
               "ev_score": 1.0
             },
             {
@@ -11169,10 +11172,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 41.4,
+              "share_pct": 41.6,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,2",
-              "model_prob": 0.414,
+              "model_prob": 0.416,
               "ev_score": 1.0
             },
             {
@@ -11184,10 +11187,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 13.0,
+              "share_pct": 12.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,8",
-              "model_prob": 0.13,
+              "model_prob": 0.128,
               "ev_score": 1.0
             },
             {
@@ -11214,10 +11217,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 1.0,
-              "share_pct": 9.2,
+              "share_pct": 9.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,8",
-              "model_prob": 0.092,
+              "model_prob": 0.095,
               "ev_score": 1.0
             },
             {
@@ -11229,10 +11232,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 16.1,
+              "share_pct": 15.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,6",
-              "model_prob": 0.161,
+              "model_prob": 0.158,
               "ev_score": 1.0
             },
             {
@@ -11259,10 +11262,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.6,
+              "share_pct": 3.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.16,4",
-              "model_prob": 0.026,
+              "model_prob": 0.03,
               "ev_score": 1.0
             },
             {
@@ -11289,10 +11292,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.7,
+              "share_pct": 6.5,
               "shoes": "F:S/B:S",
               "form": "M 1.16,4",
-              "model_prob": 0.067,
+              "model_prob": 0.065,
               "ev_score": 1.0
             },
             {
@@ -11357,10 +11360,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 67.8,
+              "share_pct": 67.4,
               "shoes": "F:S/B:S",
               "form": "M 1.15,8",
-              "model_prob": 0.6781,
+              "model_prob": 0.6741,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -11373,10 +11376,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.8,
+              "share_pct": 1.8,
               "shoes": "F:S/B:S",
               "form": "M 1.15,9",
-              "model_prob": 0.008,
+              "model_prob": 0.018,
               "ev_score": 1.0
             },
             {
@@ -11418,10 +11421,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.2,
+              "share_pct": 7.0,
               "shoes": "F:S/B:S",
               "form": "M 1.15,4",
-              "model_prob": 0.072,
+              "model_prob": 0.07,
               "ev_score": 1.0
             },
             {
@@ -11448,10 +11451,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 1.27,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "K 1.15,1",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -11478,10 +11481,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 4.6,
+              "share_pct": 4.5,
               "shoes": "F:S/B:S",
               "form": "M 1.15,8",
-              "model_prob": 0.046,
+              "model_prob": 0.045,
               "ev_score": 1.0
             },
             {
@@ -11538,10 +11541,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 12.3,
+              "share_pct": 12.0,
               "shoes": "F:S/B:S",
               "form": "K 1.13,7",
-              "model_prob": 0.123,
+              "model_prob": 0.12,
               "ev_score": 1.0
             }
           ]
@@ -11576,10 +11579,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.3,
+              "share_pct": 1.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,4",
-              "model_prob": 0.013,
+              "model_prob": 0.012,
               "ev_score": 1.0
             },
             {
@@ -11591,10 +11594,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 1.0,
-              "share_pct": 7.4,
+              "share_pct": 7.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,9",
-              "model_prob": 0.074,
+              "model_prob": 0.073,
               "ev_score": 1.0
             },
             {
@@ -11606,10 +11609,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 1.8,
+              "share_pct": 2.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,8",
-              "model_prob": 0.018,
+              "model_prob": 0.023,
               "ev_score": 1.0
             },
             {
@@ -11621,10 +11624,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 2.6,
+              "share_pct": 3.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,4",
-              "model_prob": 0.026,
+              "model_prob": 0.035,
               "ev_score": 1.0
             },
             {
@@ -11636,10 +11639,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 16.1,
+              "share_pct": 15.8,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,6",
-              "model_prob": 0.161,
+              "model_prob": 0.158,
               "ev_score": 1.0
             },
             {
@@ -11651,10 +11654,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 35.5,
+              "share_pct": 35.3,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,9",
-              "model_prob": 0.355,
+              "model_prob": 0.3529,
               "ev_score": 1.0
             },
             {
@@ -11666,10 +11669,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.2,
+              "share_pct": 7.0,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,5",
-              "model_prob": 0.072,
+              "model_prob": 0.07,
               "ev_score": 1.0
             },
             {
@@ -11681,10 +11684,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.15,5",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -11696,10 +11699,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 10.7,
+              "share_pct": 10.5,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,1",
-              "model_prob": 0.107,
+              "model_prob": 0.105,
               "ev_score": 1.0
             },
             {
@@ -11711,10 +11714,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.7,
+              "share_pct": 7.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,2",
-              "model_prob": 0.077,
+              "model_prob": 0.075,
               "ev_score": 1.0
             },
             {
@@ -11726,10 +11729,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.1,
+              "share_pct": 6.0,
               "shoes": "F:S*/B:S",
               "form": "aK 1.13,0",
-              "model_prob": 0.061,
+              "model_prob": 0.06,
               "ev_score": 1.0
             }
           ]
@@ -11794,10 +11797,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 11.8,
+              "share_pct": 11.6,
               "shoes": "F:S*/B:S*",
               "form": "aK 1.12,5",
-              "model_prob": 0.118,
+              "model_prob": 0.116,
               "ev_score": 1.0
             },
             {
@@ -11809,10 +11812,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 8.5,
+              "share_pct": 9.3,
               "shoes": "F:S/B:S",
               "form": "aM 1.14,4",
-              "model_prob": 0.085,
+              "model_prob": 0.093,
               "ev_score": 1.0
             },
             {
@@ -11824,10 +11827,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.2,
+              "share_pct": 7.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,9",
-              "model_prob": 0.072,
+              "model_prob": 0.07,
               "ev_score": 1.0
             },
             {
@@ -11854,10 +11857,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 32.8,
+              "share_pct": 33.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,8",
-              "model_prob": 0.328,
+              "model_prob": 0.332,
               "ev_score": 1.0
             },
             {
@@ -11884,10 +11887,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 30.0,
+              "share_pct": 29.4,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,8",
-              "model_prob": 0.3,
+              "model_prob": 0.294,
               "ev_score": 1.0
             },
             {
@@ -11914,10 +11917,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.2,
+              "share_pct": 6.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.13,2",
-              "model_prob": 0.062,
+              "model_prob": 0.06,
               "ev_score": 1.0
             }
           ]
@@ -11952,10 +11955,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.5,
+              "share_pct": 1.5,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,9",
-              "model_prob": 0.005,
+              "model_prob": 0.015,
               "ev_score": 1.0
             },
             {
@@ -11967,10 +11970,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 47.1,
+              "share_pct": 46.1,
               "shoes": "F:S*/B:S*",
               "form": "aK 1.12,7",
-              "model_prob": 0.4709,
+              "model_prob": 0.461,
               "ev_score": 1.0,
               "note": "Tung marknadsfavorit"
             },
@@ -11983,10 +11986,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 7.9,
+              "share_pct": 8.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,6",
-              "model_prob": 0.079,
+              "model_prob": 0.088,
               "ev_score": 1.0
             },
             {
@@ -11998,10 +12001,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 6.9,
+              "share_pct": 6.8,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,1",
-              "model_prob": 0.069,
+              "model_prob": 0.068,
               "ev_score": 1.0
             },
             {
@@ -12043,10 +12046,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 23.0,
+              "share_pct": 22.6,
               "shoes": "F:S*/B:S",
               "form": "aK 1.11,8",
-              "model_prob": 0.2299,
+              "model_prob": 0.226,
               "ev_score": 1.0
             },
             {
@@ -12058,10 +12061,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aK 1.12,0",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -12073,10 +12076,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 0.3,
+              "share_pct": 0.2,
               "shoes": "F:S/B:S",
               "form": "aM 1.12,9",
-              "model_prob": 0.003,
+              "model_prob": 0.002,
               "ev_score": 1.0
             },
             {
@@ -12088,10 +12091,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.1,
+              "share_pct": 5.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.10,8",
-              "model_prob": 0.051,
+              "model_prob": 0.05,
               "ev_score": 1.0
             },
             {
@@ -12103,10 +12106,10 @@
               "rank": "B",
               "scratch": false,
               "odds": 99.99,
-              "share_pct": 5.1,
+              "share_pct": 5.0,
               "shoes": "F:S/B:S",
               "form": "aK 1.11,2",
-              "model_prob": 0.051,
+              "model_prob": 0.05,
               "ev_score": 1.0
             }
           ]
